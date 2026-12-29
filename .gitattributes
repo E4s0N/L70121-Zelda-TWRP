@@ -10,6 +10,7 @@
 *.bin binary
 *.img binary
 *.png binary
+*.sha256 text eol=lf
 zelda-twrp/eea-inputs/kernel binary
 zelda-twrp/row615-inputs/kernel binary
 zelda-twrp/test-twrp-eea/recovery-*.log -text
