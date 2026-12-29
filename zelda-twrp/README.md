@@ -2,6 +2,8 @@
 
 EEA 原厂固件 `Zelda_eea 14.0.693_210630` 的 A 槽已运行新版 [TWRP 镜像](./output/eea/twrp-Zelda-EEA-14.0.693-fbe-mtp.img)。新版已自动解锁用户 0，挂载 `/data`，并通过 MTP 读写及 sideload 回归。真机结果见 [测试记录](./test-twrp-eea/README.md)。
 
+另外已生成并通过真机刷入验证的当前系统卡刷包：[`output/eea/L70121-Zelda-EEA-14.0.693_210630-A-magisk-root-TWRP.zip`](./output/eea/L70121-Zelda-EEA-14.0.693_210630-A-magisk-root-TWRP.zip)（1,158,092,360 字节，SHA-256 `21a20557…`；仅 A 槽）。详见下文[卡刷包](#卡刷包twrp-可刷当前系统a-槽)和 [真机验证记录](./test-twrp-eea/flashable-package/README.md)。
+
 以下是保留作回退的 [基线镜像](./output/eea/twrp-Zelda-EEA-14.0.693-experimental.img)（SHA-256 `4e8334e1eb0c495a901768e1eb6d8c53a73053ef5d54db49c70c436d2c333c83`）的验证记录。
 
 **基线已验证**：
@@ -66,11 +68,45 @@ python -B zelda-twrp\verify_eea_image.py zelda-twrp\output\eea\twrp-Zelda-EEA-14
 
 # 校验保留的基线
 python -B zelda-twrp\verify_eea_image.py --baseline zelda-twrp\output\eea\twrp-Zelda-EEA-14.0.693-experimental.img
+
+# 构建卡刷包内的 TWRP updater（input: 已配置好的 EEA 构建树；应用 0008 补丁）
+wsl.exe -d Debian -u root -- bash /mnt/d/Code/Android/L70121-Zelda/zelda-twrp/build-updater-wsl.sh
+
+# 生成卡刷包（校验源镜像哈希、stage、7-Zip ZIP64 压缩并写 .sha256）
+python -B zelda-twrp\build-flashable.py
 ```
 
 - 构建脚本和日志见 [build-eea.sh](./build-eea.sh)、[run-eea-wsl.sh](./run-eea-wsl.sh) 和 [build-eea.log](./build-eea.log)。
 - 新版构建生成同名 `.img.sha256` 文件。基线校验值保存在 [output/eea/SHA256SUMS](./output/eea/SHA256SUMS)。
 - 完整技术文档：[docs/twrp-porting-troubleshooting.md](../docs/twrp-porting-troubleshooting.md)。
+
+## 卡刷包（TWRP 可刷当前系统，A 槽）
+
+**产物**：[`output/eea/L70121-Zelda-EEA-14.0.693_210630-A-magisk-root-TWRP.zip`](./output/eea/L70121-Zelda-EEA-14.0.693_210630-A-magisk-root-TWRP.zip)（1,158,092,360 字节，SHA-256 `21a205575949c8fc550587537e504f9af0a81ed1a6ae32fdcc7e893c13cd4bbb`；[校验文件](./output/eea/L70121-Zelda-EEA-14.0.693_210630-A-magisk-root-TWRP.zip.sha256)）。ZIP 本体由 `.gitignore` 排除，未提交进 Git。
+
+包内写入以下镜像；不写 `recovery_a`/`recovery_b`、`misc`、`data`、`metadata` 或 GPT：
+
+| ZIP 条目 | 目标块设备 | 来源 / 说明 |
+| --- | --- | --- |
+| `images/super.img` | `/dev/block/by-name/super` | EEA 原厂 `super`（6,442,450,944 字节，SHA-256 `e605de3c…`，与当前设备逐字节一致），包含 `system`/`system_ext`/`product`/`vendor` 及动态分区元数据 |
+| `images/boot.img` | `/dev/block/by-name/boot_a` | 当前 Magisk 30.6 修补版 `boot_a`（67,108,864 字节，SHA-256 `2ed08426…`） |
+| `images/dtbo.img` | `/dev/block/by-name/dtbo_a` | EEA 原厂 `dtbo_a`（25,165,824 字节，`5df194fc…`） |
+| `images/vbmeta.img` | `/dev/block/by-name/vbmeta_a` | EEA 原厂 `vbmeta_a`（65,536 字节，`fdae3413…`） |
+| `images/vbmeta_system.img` | `/dev/block/by-name/vbmeta_system_a` | EEA 原厂 `vbmeta_system_a`（65,536 字节，`bacc63cb…`） |
+
+另有 `META-INF/com/google/android/update-binary`（同源 TWRP `updater` 静态 AArch64 ELF，2,058,376 字节，SHA-256 `ec0f73e4…`）、`updater-script`、`META-INF/com/android/metadata`、`verify.sha256` 和 `flash-info.txt`。完整哈希见包内 `flash-info.txt` 或 [测试证据副本](./test-twrp-eea/flashable-package/flash-info.txt)。
+
+**限制**：
+
+- 仅适用于 `ro.product.device == "Zelda"` 且 `ro.boot.slot_suffix == "_a"` 的 A 槽；脚本开头断言，不满足即中止。
+- 需要支持 ZIP64/大条目的 TWRP；本次用当前 FBE/MTP/OTG 版（`6254e4dc…`）实测，6.4GB `super` 条目正常解压和校验。
+- 默认保留当前 Magisk root（`boot_a` 为修补版）。如需纯原厂未 root 的启动镜像，可把 `images/boot.img` 换成 `stock-partition-backup/14.0.693_210630/edl/boot_a.img`（SHA-256 `c1cdc01f…`，与备份的 `boot_b` 相同），同步更新 `verify.sha256` 的 `boot_a` 行后重建；不要误用当前修补版。
+
+**真机验证结果（2026-12-29）**：TWRP `twrp install` 返回 `RC=0`，安装耗时 91 秒；5 个目标镜像写入后 `sha256sum -c` 全部 `OK`；`adb reboot` 后 36 秒进入 Android，`sys.boot_completed=1`，Magisk `su` 正常，`recovery_a`/`misc` 未变，`/data` 和 ZIP 保留。日志、刷前/刷后哈希及说明见 [flashable-package/README.md](./test-twrp-eea/flashable-package/README.md)。
+
+**updater 构建说明**：TWRP `android-12.1` 源树的 `updater` 平时不被 `recoveryimage` 编译，存在源码损坏/旧 API 混用：`applypatch.cpp` 的校验循环被无关代码替换，`install.cpp` 混入旧 TWRP 重复函数与 `make_parents`/`uiPrintf`，`blockimg.cpp` 留有多余 `#endif`。[`patches/0008-fix-updater-build-and-legacy-code.patch`](./patches/0008-fix-updater-build-and-legacy-code.patch) 只修复这些构建问题；[build-updater-wsl.sh](./build-updater-wsl.sh) 负责应用补丁、构建并复制 `updater` 到 `flashable-work/updater-bin/`。
+
+**ZIP 结构**：主条目 `images/super.img` 的未压缩大小超过 4GB，7-Zip 用 ZIP64 extra field 记录 64 位大小；ZIP 总大小约 1.16GB，7-Zip 全量测试与 Python `zipfile` 校验均通过。`super` 写入时 TWRP 的 `/vendor`、`/apex` 仍处于只读挂载，脚本直接按块设备顺序写入；本次写入与现网内容逐字节一致，因此为无损回归。若以后用于内容差异较大的 `super`，建议先评估/测试 `Unmap Super Devices` 或相应 unmap 流程。
 
 ## 上机 / 恢复原厂 Recovery
 
@@ -130,11 +166,13 @@ python -B zelda-twrp\verify_eea_image.py --baseline zelda-twrp\output\eea\twrp-Z
 
 - 新版镜像（FBE/MTP/OTG，SHA-256 `6254e4dc…`）：[output/eea/twrp-Zelda-EEA-14.0.693-fbe-mtp.img](./output/eea/twrp-Zelda-EEA-14.0.693-fbe-mtp.img)、[校验文件](./output/eea/twrp-Zelda-EEA-14.0.693-fbe-mtp.img.sha256)
 - 回退用 ADB 基线（SHA-256 `4e8334e1…`）：[output/eea/twrp-Zelda-EEA-14.0.693-experimental.img](./output/eea/twrp-Zelda-EEA-14.0.693-experimental.img)、[output/eea/SHA256SUMS](./output/eea/SHA256SUMS)
+- 当前系统卡刷包（A 槽，Magisk boot）：[output/eea/L70121-Zelda-EEA-14.0.693_210630-A-magisk-root-TWRP.zip](./output/eea/L70121-Zelda-EEA-14.0.693_210630-A-magisk-root-TWRP.zip)、[校验文件](./output/eea/L70121-Zelda-EEA-14.0.693_210630-A-magisk-root-TWRP.zip.sha256)、[真机验证记录](./test-twrp-eea/flashable-package/README.md)
 - 测试记录与日志：[test-twrp-eea/README.md](./test-twrp-eea/README.md)
 - 完整适配与排障技术文档：[docs/twrp-porting-troubleshooting.md](../docs/twrp-porting-troubleshooting.md)
 - 构建脚本与日志：[build-eea.sh](./build-eea.sh)、[run-eea-wsl.sh](./run-eea-wsl.sh)、[build-eea.log](./build-eea.log)
+- 卡刷包构建：[build-flashable.py](./build-flashable.py)、[build-updater-wsl.sh](./build-updater-wsl.sh)、[build-updater.log](./build-updater.log)
 - 校验脚本：[verify_eea_image.py](./verify_eea_image.py)
-- 补丁：[patches/](./patches/)
+- 补丁：[patches/](./patches/)（含 updater 构建修复 `0008`）
 - 触摸文件提取脚本：[stage-touch-files.sh](./stage-touch-files.sh)
 - Magisk 修补后的 `boot_a` 备份：[../stock-partition-backup/14.0.693_210630/magisk-root/boot_a.magisk-patched.img](../stock-partition-backup/14.0.693_210630/magisk-root/boot_a.magisk-patched.img)（SHA-256 `2ed08426…`）
 - 原厂分区备份：[../stock-partition-backup/14.0.693_210630/edl/README.md](../stock-partition-backup/14.0.693_210630/edl/README.md)

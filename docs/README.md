@@ -19,7 +19,7 @@
 
 ## TWRP 适配结论
 
-新版 TWRP 3.7.1_12-0 已在 EEA A 槽验证 `/data` 解密、MTP 双向传输、ZIP 安装、ADB sideload 和 OTG 备份。Boot 和 Data 备份均通过校验，覆盖式恢复未执行。重启后原厂 Android 正常启动。 [修复复盘](./twrp-porting-troubleshooting.md#19-fbemtp-与-otg-修复复盘) · [真机测试记录](../zelda-twrp/test-twrp-eea/README.md#fbe-与-mtp-新版)
+新版 TWRP 3.7.1_12-0 已在 EEA A 槽验证 `/data` 解密、MTP 双向传输、ZIP 安装、ADB sideload 和 OTG 备份。Boot 和 Data 备份均通过校验，覆盖式恢复未执行。重启后原厂 Android 正常启动。此外，已基于当前 EEA `super` 和 Magisk 修补版 `boot_a` 生成 A 槽 TWRP 卡刷包，并完成真机安装、自动校验、重启及分区哈希回归。 [修复复盘](./twrp-porting-troubleshooting.md#19-fbemtp-与-otg-修复复盘) · [真机测试记录](../zelda-twrp/test-twrp-eea/README.md#fbe-与-mtp-新版)
 
 ## 本次产出
 
@@ -29,5 +29,6 @@
 - TWRP 完整适配与排障技术文档：[docs/twrp-porting-troubleshooting.md](./twrp-porting-troubleshooting.md)
 - 新版 TWRP 镜像（SHA-256 `6254e4dc…`）。 [新版镜像](../zelda-twrp/output/eea/twrp-Zelda-EEA-14.0.693-fbe-mtp.img) · [校验值](../zelda-twrp/output/eea/twrp-Zelda-EEA-14.0.693-fbe-mtp.img.sha256)
 - 用于回退的 ADB 基线（SHA-256 `4e8334e1…`）。 [基线镜像](../zelda-twrp/output/eea/twrp-Zelda-EEA-14.0.693-experimental.img)
+- 当前系统 TWRP 卡刷包（A 槽，保留 Magisk root；1,158,092,360 字节，SHA-256 `21a20557…`）。 [卡刷包](../zelda-twrp/output/eea/L70121-Zelda-EEA-14.0.693_210630-A-magisk-root-TWRP.zip) · [校验值](../zelda-twrp/output/eea/L70121-Zelda-EEA-14.0.693_210630-A-magisk-root-TWRP.zip.sha256) · [真机验证记录](../zelda-twrp/test-twrp-eea/flashable-package/README.md)
 - TWRP 真机测试记录、中间镜像与日志：[zelda-twrp/test-twrp-eea/README.md](../zelda-twrp/test-twrp-eea/README.md)
 - 大型产物/工具工作目录：`edl-readback/`（Firehose 工具、GPT 修复工作区、探测日志）

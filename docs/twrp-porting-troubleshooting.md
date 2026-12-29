@@ -1050,3 +1050,40 @@ FBE、MTP、sideload 和 USB OTG 备份的后续进展见 [第 19 节](#19-fbemt
 - 同一个 U 盘发现了 FAT 和 exFAT 两个分区。分区的枚举顺序不能用来判断备份目标，应按实际挂载点和可用空间选择。Recovery 的 shell 曾在计算 `可用块数 × 块大小 ÷ 1024` 时发生整数溢出，把约 11.6 GiB 算成了负数。测试脚本改用 `stat -f` 获取块数和块大小，再由 `awk` 计算 KiB。
 - 单独执行 `twrp set tw_storage_path` 时，Recovery 日志已显示命令结束，命令行客户端仍阻塞在读取 ORS 输出。把选择路径和 `backup BD` 放在同一份 OpenRecoveryScript，并以完成标记和实际备份文件判断结果。
 - 实测 Boot 备份的 SHA-256 与 `boot_a` 一致，`data.f2fs.win` 通过摘要校验。Data 备份按 TWRP 默认规则排除 `/data/media`。覆盖式恢复、带锁屏 PIN 或图案的解密、microSD 和正式 OTA 包仍未验证。 [备份与验收记录](../zelda-twrp/test-twrp-eea/README.md#fbe-与-mtp-新版)
+
+## 20. updater 构建、ZIP64 与卡刷包验证
+
+以下对应 2026-12-29 制作的当前系统 A 槽卡刷包：`L70121-Zelda-EEA-14.0.693_210630-A-magisk-root-TWRP.zip`（1,158,092,360 字节，SHA-256 `21a205575949c8fc550587537e504f9af0a81ed1a6ae32fdcc7e893c13cd4bbb`）。它只写入 `super`、`boot_a`、`dtbo_a`、`vbmeta_a`、`vbmeta_system_a`，不覆盖 `recovery`、`misc` 或 `data`。 [真机验证记录](../zelda-twrp/test-twrp-eea/flashable-package/README.md) · [生成脚本](../zelda-twrp/build-flashable.py) · [updater 构建脚本](../zelda-twrp/build-updater-wsl.sh)
+
+### 20.1 TWRP 怎样执行非 A/B ZIP
+
+- `twrpinstall/install.cpp` 的 `SetUpNonAbUpdateCommands()` 查找 `META-INF/com/google/android/update-binary`，解压到临时路径并以 `(RECOVERY_API_VERSION=3, status_fd, zip_path)` 执行；`updater-script` 由 updater 自己读取并解析。没有 `update-binary` 时 TWRP 才会按 A/B 包处理。因此卡刷包必须自带与 recovery 匹配的 `updater`。
+- `updater` 模块在 `bootable/recovery/updater/`，`recoveryimage` 正常不会编到它。本次以与 TWRP 同源的构建树执行 `m updater`，得到 2,058,376 字节的静态 AArch64 ELF（SHA-256 `ec0f73e4735f1adc559ca3ea730c8e9a5f8b661d085d4144ddd12660c52164e7`，无动态依赖）。`package_extract_file()` 直接以流式解压写目标 fd，适合 6.4GB `super` 且不占 `/tmp` 内存（TWRP 的 `/tmp` 仅 1.7GB）。
+
+### 20.2 android-12.1 updater 源树的构建问题
+
+当前 TWRP `android-12.1` 源树的 `updater` 存在与构建树状态无关的历史遗留问题；不修无法编出 `update-binary`：
+
+- `applypatch/applypatch.cpp`：`Android.bp` 未包含 recovery 根目录，找不到被 TWRP 加入的 `bmlutils/bmlutils.h`、`mtdutils/mtdutils.h`（实际也未使用这些符号）；`WriteBufferToPartition()` 的校验循环被无关的 `pieces[1]` 代码替换，缺了 `buffer`、`start = len` 和循环头部。补丁依据 AOSP 同版本逻辑恢复校验循环并移除无用 include。
+- `updater/install.cpp`：混入旧 TWRP 的 `PackageExtractDirFn` 与第二个 `PackageExtractFileFn`，仍引用旧 `UpdaterInfo`/`state->cookie`/`VAL_BLOB`/`ota_open`；`make_parents`、`uiPrintf` 在新框架中已无定义。删除旧重复块及 `package_extract_dir` 注册（本包不使用），改用 `mkdir_recursively()`，同时补充一个 `uiPrintf()` 包装并处理 `-Werror` 的未使用参数。
+- `updater/blockimg.cpp`：`PerformCommandComputeHashTree()` 中多出一个 `#endif`。
+- 配置时沿用 `ALLOW_MISSING_DEPENDENCIES=true`；否则 Soong 会因源码树里其他未同步的测试模块依赖而停下。修复集中为 [0008-fix-updater-build-and-legacy-code.patch](../zelda-twrp/patches/0008-fix-updater-build-and-legacy-code.patch)，不改变 recovery 的运行逻辑。
+
+### 20.3 ZIP64、校验和与动态分区写入
+
+- 7-Zip 使用 Deflate 压缩 ZIP，主条目 `images/super.img` 的未压缩大小为 6,442,450,944（>4GB）。该条目的本地文件头和中央目录都使用 ZIP64 extra field（`0x0001`）保存 64 位未压缩大小/压缩大小；因为总 ZIP 只有约 1.16GB，不需要 ZIP64 EOCD。TWRP 的 `system/libziparchive`（`ZipEntry64`/`ZipArchive`）实际成功解压了该条目；`7z t` 和 Python `zipfile.testzip()` 也通过。 [ZIP 测试证据](../zelda-twrp/test-twrp-eea/flashable-package/zip-validation.txt)
+- `updater-script` 先用 `getprop` 断言 `ro.product.device == "Zelda"`、`ro.boot.slot_suffix == "_a"`，依次用 `package_extract_file()` 写入 5 个块设备，再把包内 `verify.sha256` 解到 `/tmp`，执行 `run_program("/system/bin/sha256sum", "-c", ...)` 并断言返回 0。`RunProgram` 返回原始 `waitpid` 状态，成功为 `0`；错误哈希会使 `sha256sum` 退出 1，`assert` 令 updater 失败（已用故意写错哈希的小包验证）。
+- TWRP 启动 FBE 后 `/vendor`（`dm-3`）与 `/apex`（`dm-0` 上的 `system_a`）仍处于只读挂载，且 `/vendor` 上有 `qseecomd`、Keymaster、Gatekeeper、Boot Control 服务运行，因此不能直接依赖 `unmap_partition("vendor")` 成功。本包不改写与原系统有差异的 super：直接顺序写 `/dev/block/by-name/super`（实测可写），写入内容就是设备当前完全一致的 6.4GB `super.img`，然后再做全量 SHA-256 读回校验。若将来制作内容不同的 super 镜像，应先验证 TWRP 下的 unmap/重映射流程，或用 `Unmap Super Devices` 后重启等更稳妥的路径。
+
+### 20.4 真机验收摘要
+
+| 项目 | 结果 |
+| --- | --- |
+| 主机/设备 ZIP 哈希 | `21a20557…` 一致；push 到 `/sdcard/Download/`，设备端 1,158,092,360 字节 |
+| 安装 | `twrp install` → updater `RC=0`，`Install took 91 second(s)`；5 个 `sha256sum -c` 均 `OK` |
+| 重启 | `adb reboot` 后 36 秒回到 Android，`sys.boot_completed=1`，A 槽指纹不变 |
+| 启动链/系统 | `super`、`boot_a`、`dtbo_a`、`vbmeta_a`、`vbmeta_system_a` 哈希与目标一致 |
+| Root | `su -c id` 为 `uid=0(root)`、`context=u:r:magisk:s0` |
+| 未改动数据 | `recovery_a`（TWRP `6254e4dc…`）、`misc`（`e8ec860e…`）、`/data` 以及 Download 中 ZIP 均保持 |
+
+本次是“原样回归”：包内镜像与刷前设备逐字节相同，因此重点验证的是入口、ZIP64 大条目、块设备直写、校验门禁、重启和未覆盖分区，而不是不同固件版本之间的升级。 [详细日志与哈希](../zelda-twrp/test-twrp-eea/flashable-package/README.md)
