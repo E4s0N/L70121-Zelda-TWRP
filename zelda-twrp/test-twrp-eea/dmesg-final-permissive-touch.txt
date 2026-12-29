@@ -1,0 +1,2432 @@
+﻿[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 4.14.190-perf+ (jenkins@jenkins-localhost) (clang version 10.0.7 for Android NDK, GNU ld (binutils-2.27-bd24d23f) 2.27.0.20170315) #1 SMP PREEMPT Wed Jun 30 18:57:55 CST 2021
+[    0.000000] Boot CPU: AArch64 Processor [51df805e]
+[    0.000000] memblock_reserve: 0x806a9 setup_arch+0xb0/0x598
+[    0.000000] Machine: Qualcomm Technologies, Inc. ATOLL-AB PM6150 IDP
+[    0.000000] mem-offline: no memory to offline for DDR size:4258267136
+[    0.000000] OF: reserved mem: OVERLAP DETECTED!\x0adisp_rdump_region@9c000000 (0x000000009c000000--0x000000009d700000) overlaps with cont_splash_region@9c000000 (0x000000009c000000--0x000000009d700000)
+[    0.000000] Reserved memory: created CMA memory pool at 0x00000000fd800000, size 36 MiB
+[    0.000000] OF: reserved mem: initialized node mem_dump_region, compatible id shared-dma-pool
+[    0.000000] Reserved memory: created CMA memory pool at 0x00000000fb800000, size 32 MiB
+[    0.000000] OF: reserved mem: initialized node linux,cma, compatible id shared-dma-pool
+[    0.000000] Reserved memory: created CMA memory pool at 0x00000000fa800000, size 16 MiB
+[    0.000000] OF: reserved mem: initialized node qseecom_ta_region, compatible id shared-dma-pool
+[    0.000000] Reserved memory: created CMA memory pool at 0x00000000fa000000, size 8 MiB
+[    0.000000] OF: reserved mem: initialized node adsp_region, compatible id shared-dma-pool
+[    0.000000] Reserved memory: created CMA memory pool at 0x00000000f1400000, size 140 MiB
+[    0.000000] OF: reserved mem: initialized node secure_display_region, compatible id shared-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000080000000, size 6 MiB
+[    0.000000] OF: reserved mem: initialized node hyp_region@80000000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000080700000, size 1 MiB
+[    0.000000] OF: reserved mem: initialized node xbl_aop_mem@80700000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x00000000808ff000, size 0 MiB
+[    0.000000] OF: reserved mem: initialized node sec_apps_region@808ff000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000080900000, size 2 MiB
+[    0.000000] OF: reserved mem: initialized node smem@80900000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000080b00000, size 57 MiB
+[    0.000000] OF: reserved mem: initialized node removed_region@80b00000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000086000000, size 132 MiB
+[    0.000000] OF: reserved mem: initialized node modem_region@86000000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x000000008e400000, size 5 MiB
+[    0.000000] OF: reserved mem: initialized node camera_region@8e400000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x000000008e900000, size 5 MiB
+[    0.000000] OF: reserved mem: initialized node pil_npu_region@8e900000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x000000008ee00000, size 5 MiB
+[    0.000000] OF: reserved mem: initialized node pil_video_region@8ee00000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x000000008f300000, size 30 MiB
+[    0.000000] OF: reserved mem: initialized node cdsp_regions@8f300000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000091100000, size 40 MiB
+[    0.000000] OF: reserved mem: initialized node pil_adsp_region@91100000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000093900000, size 2 MiB
+[    0.000000] OF: reserved mem: initialized node wlan_fw_region@93900000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000093b00000, size 0 MiB
+[    0.000000] OF: reserved mem: initialized node ipa_fw_region@93b00000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000093b10000, size 0 MiB
+[    0.000000] OF: reserved mem: initialized node ipa_gsi_region@93b10000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000093b15000, size 0 MiB
+[    0.000000] OF: reserved mem: initialized node gpu_region@93b15000, compatible id removed-dma-pool
+[    0.000000] Reserved memory: created DMA memory pool at 0x000000009e000000, size 20 MiB
+[    0.000000] OF: reserved mem: initialized node qseecom_region@9e000000, compatible id shared-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x000000009f400000, size 30 MiB
+[    0.000000] OF: reserved mem: initialized node cdsp_sec_regions@0x9f400000, compatible id removed-dma-pool
+[    0.000000] cma: dma_contiguous_reserve(limit 100000000)
+[    0.000000] On node 0 totalpages: 953768
+[    0.000000] DMA zone: 6711 pages used for memmap
+[    0.000000] DMA zone: 0 pages reserved
+[    0.000000] DMA zone: 429480 pages, LIFO batch:31
+[    0.000000] Normal zone: 8192 pages used for memmap
+[    0.000000] Normal zone: 524288 pages, LIFO batch:31
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: MIGRATE_INFO_TYPE not supported.
+[    0.000000] psci: SMC Calling Convention v1.1
+[    0.000000] random: fast init done
+[    0.000000] random: get_random_bytes called from start_kernel+0x94/0x560 with crng_init=1
+[    0.000000] percpu: Embedded 22 pages/cpu s49560 r8192 d32360 u90112
+[    0.000000] pcpu-alloc: s49560 r8192 d32360 u90112 alloc=22*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 [0] 4 [0] 5 [0] 6 [0] 7 
+[    0.000000] CPU features: kernel page table isolation forced ON by KASLR
+[    0.000000] CPU features: detected: Kernel page table isolation (KPTI)
+[    0.000000] CPU features: detected: Hardware dirty bit management
+[    0.000000] CPU features: detected: Speculative Store Bypassing Safe (SSBS)
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 938865
+[    0.000000] Kernel command line: rcupdate.rcu_expedited=1 rcu_nocbs=0-7 console=ttyMSM0,115200n8 androidboot.hardware=qcom androidboot.console=ttyMSM0 androidboot.memcg=1 lpm_levels.sleep_disabled=1 video=vfb:640x400,bpp=32,memsize=3072000 msm_rtb.filter=0x237 service_locator.enable=1 swiotlb=1 androidboot.usbcontroller=a600000.dwc3 androidboot.selinux=permissive earlycon=msm_geni_serial,0xa88000 loop.max_part=7 buildvariant=user buildvariant=eng androidboot.verifiedbootstate=orange androidboot.keymaster=1 androidboot.vbmeta.device=PARTUUID=29614738-ca79-74f9-b4a1-719b3f031cb4 androidboot.vbmeta.avb_version=1.0 androidboot.vbmeta.device_state=unlocked androidboot.vbmeta.hash_alg=sha256 androidboot.vbmeta.size=7424 androidboot.vbmeta.digest=85d238b2856e52b2587ba8910d1fa852abdc08042329bd238b1ace95dd596868 androidboot.vbmeta.invalidate_on_error=yes androidboot.veritymode=enforcing androidboot.bootdevice=1d84000.ufshc androidboot.fstab_suffix=default androidboot.boot_devices=soc/1d84000.ufs
+[    0.000000] log_buf_len individual max cpu contribution: 131072 bytes
+[    0.000000] log_buf_len total cpu_extra contributions: 917504 bytes
+[    0.000000] log_buf_len min size: 131072 bytes
+[    0.000000] log_buf_len: 1048576 bytes
+[    0.000000] early log buf free: 123416(94%)
+[    0.000000] PID hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.000000] Dentry cache hash table entries: 524288 (order: 10, 4194304 bytes)
+[    0.000000] Inode-cache hash table entries: 262144 (order: 9, 2097152 bytes)
+[    0.000000] mem auto-init: stack:off, heap alloc:off, heap free:off
+[    0.000000] software IO TLB: mapped [mem 0xfffbf000-0xfffff000] (0MB)
+[    0.000000] Memory: 3416112K/3815072K available (17918K kernel code, 2112K rwdata, 9528K rodata, 4096K init, 4828K bss, 161392K reserved, 237568K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=8, Nodes=1
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] \x09RCU dyntick-idle grace-period acceleration is enabled.
+[    0.000000] \x09All grace periods are expedited (rcu_expedited).
+[    0.000000] \x09Tasks RCU enabled.
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: no VLPI support, no direct LPI support
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x0000000017a60000
+[    0.000000] \x09Offload RCU callbacks from CPUs: 0-7.
+[    0.000000] arch_timer: cp15 and mmio timer(s) running at 19.20MHz (virt/virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x46d987e47, max_idle_ns: 440795202767 ns
+[    0.000003] sched_clock: 56 bits at 19MHz, resolution 52ns, wraps every 4398046511078ns
+[    0.000016] clocksource: Switched to clocksource arch_sys_counter
+[    0.001756] Console: colour dummy device 80x25
+[    0.001775] Calibrating delay loop (skipped), value calculated using timer frequency.. 38.40 BogoMIPS (lpj=192000)
+[    0.001784] pid_max: default: 32768 minimum: 301
+[    0.001878] Security Framework initialized
+[    0.001890] SELinux:  Initializing.
+[    0.001971] SELinux:  Starting in permissive mode
+[    0.002007] Mount-cache hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.002018] Mountpoint-cache hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.014351] ASID allocator initialised with 32768 entries
+[    0.016466] Hierarchical SRCU implementation.
+[    0.020999] MSM Memory Dump base table set up
+[    0.021015] MSM Memory Dump apps data table set up
+[    0.023420] smp: Bringing up secondary CPUs ...
+[    0.033062] GICv3: CPU1: found redistributor 100 region 0:0x0000000017a80000
+[    0.033107] CPU1: Booted secondary processor [51df805e]
+[    0.042865] GICv3: CPU2: found redistributor 200 region 0:0x0000000017aa0000
+[    0.042903] CPU2: Booted secondary processor [51df805e]
+[    0.052692] GICv3: CPU3: found redistributor 300 region 0:0x0000000017ac0000
+[    0.052724] CPU3: Booted secondary processor [51df805e]
+[    0.062606] GICv3: CPU4: found redistributor 400 region 0:0x0000000017ae0000
+[    0.062639] CPU4: Booted secondary processor [51df805e]
+[    0.072614] GICv3: CPU5: found redistributor 500 region 0:0x0000000017b00000
+[    0.072644] CPU5: Booted secondary processor [51df805e]
+[    0.083424] CPU features: enabling workaround for Mismatched cache type
+[    0.083429] CPU features: enabling workaround for ARM erratum 1188873
+[    0.083442] CPU features: Unsupported CPU feature variation detected.
+[    0.083463] GICv3: CPU6: found redistributor 600 region 0:0x0000000017b20000
+[    0.083480] arch_timer: Enabling local workaround for ARM erratum 1188873
+[    0.083493] arch_timer: CPU6: Trapping CNTVCT access
+[    0.083500] CPU6: Booted secondary processor [51ff804f]
+[    0.093831] GICv3: CPU7: found redistributor 700 region 0:0x0000000017b40000
+[    0.093848] arch_timer: Enabling local workaround for ARM erratum 1188873
+[    0.093862] arch_timer: CPU7: Trapping CNTVCT access
+[    0.093869] CPU7: Booted secondary processor [51ff804f]
+[    0.094030] smp: Brought up 1 node, 8 CPUs
+[    0.094070] SMP: Total of 8 processors activated.
+[    0.094075] CPU features: detected: GIC system register CPU interface
+[    0.094079] CPU features: detected: Privileged Access Never
+[    0.094082] CPU features: detected: User Access Override
+[    0.094086] CPU features: detected: 32-bit EL0 Support
+[    0.144981] CPU: All CPU(s) started at EL1
+[    0.145030] alternatives: patching kernel code
+[    0.192081] Registered cp15_barrier emulation handler
+[    0.192100] Registered setend emulation handler
+[    0.192447] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.192460] futex hash table entries: 2048 (order: 6, 262144 bytes)
+[    0.195266] pinctrl core: initialized pinctrl subsystem
+[    0.195698] NET: Registered protocol family 16
+[    0.196833] schedtune: configured to support 6 boost groups
+[    0.197307] cpuidle: using governor menu
+[    0.197325] cpuidle: using governor qcom
+[    0.197397] NET: Registered protocol family 42
+[    0.200228] vdso: 2 pages (1 code @         (ptrval), 1 data @         (ptrval))
+[    0.200236] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.200435] cma: cma_alloc(cma         (ptrval), count 64, align 6)
+[    0.200852] cma: cma_alloc(): returned         (ptrval)
+[    0.200935] DMA: preallocated 256 KiB pool for atomic allocations
+[    0.204343] msm-dcc 10a2000.dcc_v2: DCC list passed 3
+[    0.204640] msm-dcc 10a2000.dcc_v2: All values written to enable
+[    0.205475] unable to find DT imem DLOAD mode node
+[    0.206059] unable to find DT imem EDLOAD mode node
+[    0.206423] platform 82200000.qseecom: assigned reserved memory node qseecom_region@9e000000
+[    0.207110] msm_watchdog 17c10000.qcom,wdt: wdog absent resource not present
+[    0.207262] cma: cma_alloc(cma         (ptrval), count 17, align 5)
+[    0.207311] cma: cma_alloc(): returned         (ptrval)
+[    0.207350] cma: cma_alloc(cma         (ptrval), count 17, align 5)
+[    0.207370] cma: cma_alloc(): returned         (ptrval)
+[    0.207399] cma: cma_alloc(cma         (ptrval), count 17, align 5)
+[    0.207458] cma: cma_alloc(): returned         (ptrval)
+[    0.207485] cma: cma_alloc(cma         (ptrval), count 17, align 5)
+[    0.207507] cma: cma_alloc(): returned         (ptrval)
+[    0.207535] cma: cma_alloc(cma         (ptrval), count 17, align 5)
+[    0.207571] cma: cma_alloc(): returned         (ptrval)
+[    0.207598] cma: cma_alloc(cma         (ptrval), count 17, align 5)
+[    0.207623] cma: cma_alloc(): returned         (ptrval)
+[    0.207651] cma: cma_alloc(cma         (ptrval), count 38, align 6)
+[    0.207760] cma: cma_alloc(): returned         (ptrval)
+[    0.207819] cma: cma_alloc(cma         (ptrval), count 38, align 6)
+[    0.207854] cma: cma_alloc(): returned         (ptrval)
+[    0.207948] msm_watchdog 17c10000.qcom,wdt: MSM Watchdog Initialized
+[    0.208410] platform 4080000.qcom,mss: assigned reserved memory node modem_region@86000000
+[    0.208469] platform 9800000.qcom,npu: assigned reserved memory node pil_npu_region@8e900000
+[    0.208568] platform 8300000.qcom,turing: assigned reserved memory node cdsp_regions@8f300000
+[    0.208666] platform soc:qcom,msm-adsprpc-mem: assigned reserved memory node adsp_region
+[    0.208810] platform 62400000.qcom,lpass: assigned reserved memory node pil_adsp_region@91100000
+[    0.209150] platform soc:mem_dump: assigned reserved memory node mem_dump_region
+[    0.209195] cma: cma_alloc(cma         (ptrval), count 8192, align 8)
+[    0.209736] cma: cma_alloc(): returned         (ptrval)
+[    0.219464] cma: cma_alloc(cma         (ptrval), count 40, align 6)
+[    0.219882] cma: cma_alloc(): returned         (ptrval)
+[    0.219948] cma: cma_alloc(cma         (ptrval), count 128, align 7)
+[    0.219965] cma: cma_alloc(): returned         (ptrval)
+[    0.220164] cma: cma_alloc(cma         (ptrval), count 9, align 4)
+[    0.220190] cma: cma_alloc(): returned         (ptrval)
+[    0.220209] cma: cma_alloc(cma         (ptrval), count 16, align 4)
+[    0.220248] cma: cma_alloc(): returned         (ptrval)
+[    0.220276] cma: cma_alloc(cma         (ptrval), count 1, align 0)
+[    0.220299] cma: cma_alloc(): returned         (ptrval)
+[    0.220310] cma: cma_alloc(cma         (ptrval), count 1, align 0)
+[    0.220330] cma: cma_alloc(): returned         (ptrval)
+[    0.220339] cma: cma_alloc(cma         (ptrval), count 1, align 0)
+[    0.220359] cma: cma_alloc(): returned         (ptrval)
+[    0.220368] cma: cma_alloc(cma         (ptrval), count 4, align 2)
+[    0.220389] cma: cma_alloc(): returned         (ptrval)
+[    0.220402] cma: cma_alloc(cma         (ptrval), count 1, align 0)
+[    0.220423] cma: cma_alloc(): returned         (ptrval)
+[    0.221325] sps:sps is ready.
+[    0.221355] platform soc:qcom,smem: assigned reserved memory node smem@80900000
+[    0.223392] spmi spmi-0: PMIC arbiter version v5 (0x50000000)
+[    0.223492] platform soc:qcom,ipa_fws: assigned reserved memory node ipa_fw_region@93b00000
+[    0.226585] platform aae0000.qcom,venus: assigned reserved memory node pil_video_region@8ee00000
+[    0.228973] LCDB: qpnp_lcdb_regulator_probe: Failed to parse dt rc=-517
+[    0.233944] atoll-pinctrl 3400000.pinctrl: invalid resource
+[    0.264569] gpu_cx_gdsc: supplied by pm6150l_s1_level
+[    0.265463] clk: add_opp: Set OPP pair (300000000 Hz, 596000 uv) on cpu0
+[    0.265476] clk: add_opp: Set OPP pair (1804800000 Hz, 876000 uv) on cpu0
+[    0.265487] clk: add_opp: Set OPP pair (300000000 Hz, 596000 uv) on cpu1
+[    0.265498] clk: add_opp: Set OPP pair (1804800000 Hz, 876000 uv) on cpu1
+[    0.265508] clk: add_opp: Set OPP pair (300000000 Hz, 596000 uv) on cpu2
+[    0.265517] clk: add_opp: Set OPP pair (1804800000 Hz, 876000 uv) on cpu2
+[    0.265527] clk: add_opp: Set OPP pair (300000000 Hz, 596000 uv) on cpu3
+[    0.265536] clk: add_opp: Set OPP pair (1804800000 Hz, 876000 uv) on cpu3
+[    0.265546] clk: add_opp: Set OPP pair (300000000 Hz, 596000 uv) on cpu4
+[    0.265556] clk: add_opp: Set OPP pair (1804800000 Hz, 876000 uv) on cpu4
+[    0.265566] clk: add_opp: Set OPP pair (300000000 Hz, 596000 uv) on cpu5
+[    0.265575] clk: add_opp: Set OPP pair (1804800000 Hz, 876000 uv) on cpu5
+[    0.265585] clk: add_opp: Set OPP pair (652800000 Hz, 596000 uv) on cpu6
+[    0.265597] clk: add_opp: Set OPP pair (2323200000 Hz, 920000 uv) on cpu6
+[    0.265608] clk: add_opp: Set OPP pair (652800000 Hz, 596000 uv) on cpu7
+[    0.265619] clk: add_opp: Set OPP pair (2323200000 Hz, 920000 uv) on cpu7
+[    0.265713] clk: add_opp: Set OPP pair (300000000 Hz, 580000 uv) on soc:qcom,cpu0-cpu-l3-lat
+[    0.265717] clk: add_opp: Set OPP pair (300000000 Hz, 580000 uv) on soc:qcom,cpu6-cpu-l3-lat
+[    0.265721] clk: add_opp: Set OPP pair (300000000 Hz, 580000 uv) on soc:qcom,cdsp-cdsp-l3-lat
+[    0.265744] clk: add_opp: Set OPP pair (1459200000 Hz, 816000 uv) on soc:qcom,cpu0-cpu-l3-lat
+[    0.265748] clk: add_opp: Set OPP pair (1459200000 Hz, 816000 uv) on soc:qcom,cpu6-cpu-l3-lat
+[    0.265752] clk: add_opp: Set OPP pair (1459200000 Hz, 816000 uv) on soc:qcom,cdsp-cdsp-l3-lat
+[    0.266228] sched-energy: Sched-energy-costs installed from DT
+[    0.266918] cpufreq: driver osm-cpufreq up and running
+[    0.266924] clk: clk_cpu_osm_driver_probe: OSM CPUFreq driver inited
+[    0.267829] qmp-aop-clk soc:qcom,aopclk: Registered clocks with AOP
+[    0.268901] clk-rpmh soc:qcom,rpmh: Registered RPMh clocks
+[    0.269874] gpu_cc_gmu_clk_src: set OPP pair(19200000 Hz: 49 uV) on 506a000.qcom,gmu
+[    0.269878] gpu_cc_gmu_clk_src: set OPP pair(200000000 Hz: 49 uV) on 506a000.qcom,gmu
+[    0.269908] gpu_cc_gx_gfx3d_clk_src: set OPP pair(180000000 Hz: 49 uV) on 5000000.qcom,kgsl-3d0
+[    0.269913] gpu_cc_gx_gfx3d_clk_src: set OPP pair(700000000 Hz: 385 uV) on 5000000.qcom,kgsl-3d0
+[    0.269915] gpu_cc_gx_gfx3d_clk_src: set OPP pair(825000000 Hz: 417 uV) on 5000000.qcom,kgsl-3d0
+[    0.269926] gpu_cc-sdmmagpie 5090000.qcom,gpucc: Registered GPU CC clocks
+[    0.271542] atoll-camcc ad00000.qcom,camcc: Registered Camera CC clocks
+[    0.272054] atoll-dispcc af00000.qcom,dispcc: Registered Display CC clocks
+[    0.275003] atoll-gcc 100000.qcom,gcc: Registered GCC clocks
+[    0.275792] atoll-npucc 9980000.qcom,npucc: Registered NPU CC clocks
+[    0.276136] atoll-videocc ab00000.qcom,videocc: Registered Video CC clocks
+[    0.276275] cma: cma_alloc(cma         (ptrval), count 17, align 5)
+[    0.276315] cma: cma_alloc(): returned         (ptrval)
+[    0.276357] cma: cma_alloc(cma         (ptrval), count 17, align 5)
+[    0.276368] cma: cma_alloc(): returned         (ptrval)
+[    0.276388] cma: cma_alloc(cma         (ptrval), count 17, align 5)
+[    0.276402] cma: cma_alloc(): returned         (ptrval)
+[    0.276420] cma: cma_alloc(cma         (ptrval), count 17, align 5)
+[    0.276431] cma: cma_alloc(): returned         (ptrval)
+[    0.276449] cma: cma_alloc(cma         (ptrval), count 17, align 5)
+[    0.276516] cma: cma_alloc(): returned         (ptrval)
+[    0.276535] cma: cma_alloc(cma         (ptrval), count 17, align 5)
+[    0.276547] cma: cma_alloc(): returned         (ptrval)
+[    0.276565] cma: cma_alloc(cma         (ptrval), count 34, align 6)
+[    0.276579] cma: cma_alloc(): returned         (ptrval)
+[    0.276613] cma: cma_alloc(cma         (ptrval), count 34, align 6)
+[    0.276635] cma: cma_alloc(): returned         (ptrval)
+[    0.276669] cma: cma_alloc(cma         (ptrval), count 9, align 4)
+[    0.276682] cma: cma_alloc(): returned         (ptrval)
+[    0.276697] cma: cma_alloc(cma         (ptrval), count 9, align 4)
+[    0.276710] cma: cma_alloc(): returned         (ptrval)
+[    0.276722] cma: cma_alloc(cma         (ptrval), count 9, align 4)
+[    0.276736] cma: cma_alloc(): returned         (ptrval)
+[    0.276748] cma: cma_alloc(cma         (ptrval), count 9, align 4)
+[    0.276761] cma: cma_alloc(): returned         (ptrval)
+[    0.276773] cma: cma_alloc(cma         (ptrval), count 9, align 4)
+[    0.276793] cma: cma_alloc(): returned         (ptrval)
+[    0.276804] cma: cma_alloc(cma         (ptrval), count 9, align 4)
+[    0.276819] cma: cma_alloc(): returned         (ptrval)
+[    0.276830] cma: cma_alloc(cma         (ptrval), count 18, align 5)
+[    0.276846] cma: cma_alloc(): returned         (ptrval)
+[    0.276865] cma: cma_alloc(cma         (ptrval), count 18, align 5)
+[    0.276906] cma: cma_alloc(): returned         (ptrval)
+[    0.276925] cma: cma_alloc(cma         (ptrval), count 1, align 0)
+[    0.276940] cma: cma_alloc(): returned         (ptrval)
+[    0.276946] cma: cma_alloc(cma         (ptrval), count 1, align 0)
+[    0.276961] cma: cma_alloc(): returned         (ptrval)
+[    0.276965] cma: cma_alloc(cma         (ptrval), count 1, align 0)
+[    0.276980] cma: cma_alloc(): returned         (ptrval)
+[    0.276985] cma: cma_alloc(cma         (ptrval), count 1, align 0)
+[    0.276999] cma: cma_alloc(): returned         (ptrval)
+[    0.277005] cma: cma_alloc(cma         (ptrval), count 72, align 7)
+[    0.277027] cma: cma_alloc(): returned         (ptrval)
+[    0.277095] cma: cma_alloc(cma         (ptrval), count 72, align 7)
+[    0.277210] cma: cma_alloc(): returned         (ptrval)
+[    0.277275] cma: cma_alloc(cma         (ptrval), count 6, align 3)
+[    0.277291] cma: cma_alloc(): returned         (ptrval)
+[    0.277304] cma: cma_alloc(cma         (ptrval), count 6, align 3)
+[    0.277321] cma: cma_alloc(): returned         (ptrval)
+[    0.277332] cma: cma_alloc(cma         (ptrval), count 6, align 3)
+[    0.277349] cma: cma_alloc(): returned         (ptrval)
+[    0.277360] cma: cma_alloc(cma         (ptrval), count 6, align 3)
+[    0.277377] cma: cma_alloc(): returned         (ptrval)
+[    0.277386] cma: cma_alloc(cma         (ptrval), count 6, align 3)
+[    0.277403] cma: cma_alloc(): returned         (ptrval)
+[    0.277412] cma: cma_alloc(cma         (ptrval), count 6, align 3)
+[    0.277429] cma: cma_alloc(): returned         (ptrval)
+[    0.277438] cma: cma_alloc(cma         (ptrval), count 8, align 3)
+[    0.277455] cma: cma_alloc(): returned         (ptrval)
+[    0.277466] cma: cma_alloc(cma         (ptrval), count 8, align 3)
+[    0.277483] cma: cma_alloc(): returned         (ptrval)
+[    0.277494] cma: cma_alloc(cma         (ptrval), count 108, align 7)
+[    0.277502] cma: cma_alloc(): returned         (ptrval)
+[    0.277763] KPI: Bootloader start count = 70985
+[    0.277765] KPI: Bootloader end count = 434707
+[    0.277767] KPI: Bootloader load kernel count = 155135304
+[    0.277769] KPI: Kernel MPM timestamp = 449000
+[    0.277770] KPI: Kernel MPM Clock frequency = 32768
+[    0.277776] socinfo_print: v0.15, id=443, ver=1.1, raw_id=329, raw_ver=1, hw_plat=34, hw_plat_ver=65536\x0a accessory_chip=0, hw_plat_subtype=0, pmic_model=65576, pmic_die_revision=131072 foundry_id=3 serial_number=4113072004 num_pmics=2 chip_family=0x67 raw_device_family=0x6 raw_device_number=0xe nproduct_id=0x416 num_clusters=0x1 ncluster_array_offset=0xb0 num_defective_parts=0xc ndefective_parts_array_offset=0xb4 nmodem_supported=0xff
+[    0.277833] Minidump: Enabled with max number of regions 200
+[    0.278204] Unable to find DT property: qcom,msm-imem-minidump-debug
+[    0.278226] msm_bus_fabric_rpmh_init_driver
+[    0.278375] msm_bus: Probe started
+[    0.278609] msm_bus_device 16e0000.ad-hoc-bus: Bus type is missing
+[    0.278616] msm_bus_device 16e0000.ad-hoc-bus: Bus type is missing
+[    0.278629] msm_bus_device 16e0000.ad-hoc-bus: Bus type is missing
+[    0.278642] msm_bus_device 16e0000.ad-hoc-bus: Bus type is missing
+[    0.278652] msm_bus_device 16e0000.ad-hoc-bus: Bus type is missing
+[    0.279273] msm_bus: DT Parsing complete
+[    0.281416] msm_bus_fab_init_noc_ops: Invalid Bus type
+[    0.281431] msm_bus_fab_init_noc_ops: Invalid Bus type
+[    0.281466] msm_bus_fab_init_noc_ops: Invalid Bus type
+[    0.281501] msm_bus_fab_init_noc_ops: Invalid Bus type
+[    0.281526] msm_bus_fab_init_noc_ops: Invalid Bus type
+[    0.287001] mem-offline: System booted with no zone movable memory blocks. Cannot perform memory offlining
+[    0.287465] arm-smmu 5040000.arm,smmu-kgsl: \x09non-coherent table walk
+[    0.287469] arm-smmu 5040000.arm,smmu-kgsl: \x09(IDR0.CTTW overridden by FW configuration)
+[    0.287471] arm-smmu 5040000.arm,smmu-kgsl: \x09stream matching with 5 register groups
+[    0.288810] register_client_adhoc:find path.src 161 dest 627
+[    0.288900] register_client_adhoc:Client handle 1 apps_smmu
+[    0.288998] arm-smmu 15000000.apps-smmu: \x09non-coherent table walk
+[    0.289001] arm-smmu 15000000.apps-smmu: \x09(IDR0.CTTW overridden by FW configuration)
+[    0.289003] arm-smmu 15000000.apps-smmu: \x09stream matching with 71 register groups
+[    0.289543] register_client_adhoc:find path.src 161 dest 627
+[    0.289603] register_client_adhoc:Client handle 2 apps_smmu
+[    0.289663] register_client_adhoc:find path.src 161 dest 627
+[    0.289718] register_client_adhoc:Client handle 3 apps_smmu
+[    0.289786] register_client_adhoc:find path.src 22 dest 773
+[    0.289814] register_client_adhoc:Client handle 4 mnoc_hf_0_tbu
+[    0.289875] register_client_adhoc:find path.src 137 dest 772
+[    0.289904] register_client_adhoc:Client handle 5 mnoc_sf_0_tbu
+[    0.289954] register_client_adhoc:find path.src 161 dest 627
+[    0.290010] register_client_adhoc:Client handle 6 apps_smmu
+[    0.290095] register_client_adhoc:find path.src 154 dest 10076
+[    0.290115] register_client_adhoc:Client handle 7 apps_smmu
+[    0.290427] vgaarb: loaded
+[    0.290545] qcom,qpnp-misc c440000.qcom,spmi:qcom,pm6150@0:qcom,misc@900: probe successful
+[    0.290806] SCSI subsystem initialized
+[    0.290839] usbcore: registered new interface driver usbfs
+[    0.290847] usbcore: registered new interface driver hub
+[    0.290966] usbcore: registered new device driver usb
+[    0.291255] qcom,qpnp-power-on c440000.qcom,spmi:qcom,pm6150@0:qcom,power-on@800: PMIC@SID0 Power-on reason: Triggered from Hard Reset and 'cold' boot
+[    0.291277] qcom,qpnp-power-on c440000.qcom,spmi:qcom,pm6150@0:qcom,power-on@800: PMIC@SID0: Power-off reason: Triggered from PS_HOLD (PS_HOLD/MSM Controlled Shutdown)
+[    0.291370] input: qpnp_pon as /devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-00/c440000.qcom,spmi:qcom,pm6150@0:qcom,power-on@800/input/input0
+[    0.291633] qcom,qpnp-power-on c440000.qcom,spmi:qcom,pm6150l@4:qcom,power-on@800: PMIC@SID4 Power-on reason: Triggered from PON1 (Secondary PMIC) and 'cold' boot
+[    0.291654] qcom,qpnp-power-on c440000.qcom,spmi:qcom,pm6150l@4:qcom,power-on@800: PMIC@SID4: Power-off reason: Triggered from SOFT (Software)
+[    0.291775] media: Linux media interface: v0.10
+[    0.291780] Linux video capture interface: v2.00
+[    0.291793] pps_core: LinuxPPS API ver. 1 registered
+[    0.291794] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.291797] PTP clock support registered
+[    0.295272] EDAC MC: Ver: 3.0.0
+[    0.295959] platform soc:qcom,ion:qcom,ion-heap@27: assigned reserved memory node qseecom_region@9e000000
+[    0.295994] platform soc:qcom,ion:qcom,ion-heap@19: assigned reserved memory node qseecom_ta_region
+[    0.296041] platform soc:qcom,ion:qcom,ion-heap@10: assigned reserved memory node secure_display_region
+[    0.296102] ION heap system created
+[    0.296218] ION heap qsecom created at 0x000000009e000000 with size 1400000
+[    0.296220] ION heap qsecom_ta created at 0x00000000fa800000 with size 1000000
+[    0.296221] ION heap secure_heap created
+[    0.296223] ION heap secure_display created at 0x00000000f1400000 with size 8c00000
+[    0.307631] platform soc:qcom,ion:qcom,ion-heap@14: ion_secure_carveout: creating heap@0x9f400000, size 0x1e00000
+[    0.307633] ION heap secure_carveout created
+[    0.308402] iommu: Adding device 8c0000.qcom,qupv3_0_geni_se:qcom,iommu_qupv3_0_geni_se_cb to group 0
+[    0.308566] iommu: Adding device ac0000.qcom,qupv3_1_geni_se:qcom,iommu_qupv3_1_geni_se_cb to group 1
+[    0.308805] PMIC@SID0: PM6150 v2.0 options: 0, 0, 0, 0
+[    0.308904] PMIC@SID4: PM8150L v3.0 options: 0, 0, 0, 0
+[    0.309331] Advanced Linux Sound Architecture Driver Initialized.
+[    0.309447] Bluetooth: Core ver 2.22
+[    0.309452] NET: Registered protocol family 31
+[    0.309454] Bluetooth: HCI device and connection manager initialized
+[    0.309457] Bluetooth: HCI socket layer initialized
+[    0.309459] Bluetooth: L2CAP socket layer initialized
+[    0.309461] Bluetooth: SCO socket layer initialized
+[    0.309691] NetLabel: Initializing
+[    0.309693] NetLabel:  domain hash size = 128
+[    0.309694] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    0.309710] NetLabel:  unlabeled traffic allowed by default
+[    0.309731] pcie:pcie_init.
+[    0.310795] register_client_adhoc:find path.src 22 dest 512
+[    0.310907] register_client_adhoc:Client handle 8 bus-proxy-client
+[    0.311790] LCDB: qpnp_lcdb_regulator_probe: LCDB module successfully registered! lcdb_en=1 ldo_voltage=5500mV ncp_voltage=5500mV bst_voltage=5650mV
+[    0.311844] sched-energy energy-costs: cpu=0 eff=1024 [freq=300000 cap=78 power_d0=10] -> [freq=1804800 cap=469 power_d0=119]
+[    0.311846] sched-energy energy-costs: cpu=1 eff=1024 [freq=300000 cap=78 power_d0=10] -> [freq=1804800 cap=469 power_d0=119]
+[    0.311848] sched-energy energy-costs: cpu=2 eff=1024 [freq=300000 cap=78 power_d0=10] -> [freq=1804800 cap=469 power_d0=119]
+[    0.311851] sched-energy energy-costs: cpu=3 eff=1024 [freq=300000 cap=78 power_d0=10] -> [freq=1804800 cap=469 power_d0=119]
+[    0.311853] sched-energy energy-costs: cpu=4 eff=1024 [freq=300000 cap=78 power_d0=10] -> [freq=1804800 cap=469 power_d0=119]
+[    0.311856] sched-energy energy-costs: cpu=5 eff=1024 [freq=300000 cap=78 power_d0=10] -> [freq=1804800 cap=469 power_d0=119]
+[    0.311858] sched-energy energy-costs: cpu=6 eff=1740 [freq=652800 cap=288 power_d0=242] -> [freq=2400000 cap=1024 power_d0=2568]
+[    0.311862] sched-energy energy-costs: cpu=7 eff=1740 [freq=652800 cap=288 power_d0=242] -> [freq=2400000 cap=1024 power_d0=2568]
+[    0.311863] sched-energy energy-costs: Sched-energy-costs capacity updated
+[    0.311946] gpu_gx_gdsc: supplied by pm6150_s2_level
+[    0.312197] clocksource: Switched to clocksource arch_sys_counter
+[    0.328441] VFS: Disk quotas dquot_6.6.0
+[    0.328464] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.329368] atoll-debugcc soc:qcom,cc-debug: Registered debug mux successfully
+[    0.329868] mdss_pll_probe: MDSS pll label = MDSS DSI 0 PLL
+[    0.329872] mdss_pll_probe: mdss_pll_probe: label=MDSS DSI 0 PLL PLL SSC enabled
+[    0.330361] dsi_pll_clock_register_10nm: Registered DSI PLL ndx=0, clocks successfully
+[    0.330504] mdss_pll_probe: MDSS pll label = MDSS DP PLL
+[    0.331512] NET: Registered protocol family 2
+[    0.331680] TCP established hash table entries: 32768 (order: 6, 262144 bytes)
+[    0.331771] TCP bind hash table entries: 32768 (order: 7, 524288 bytes)
+[    0.331964] TCP: Hash tables configured (established 32768 bind 32768)
+[    0.332019] UDP hash table entries: 2048 (order: 4, 65536 bytes)
+[    0.332052] UDP-Lite hash table entries: 2048 (order: 4, 65536 bytes)
+[    0.332135] NET: Registered protocol family 1
+[    0.332144] PCI: CLS 0 bytes, default 128
+[    0.332246] Trying to unpack rootfs image as initramfs...
+[    0.623339] Freeing initrd memory: 20512K
+[    0.624235] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    0.628758] audit: initializing netlink subsys (disabled)
+[    0.628871] audit: type=2000 audit(0.619:1): state=initialized audit_enabled=0 res=1
+[    0.628955] Initialise system trusted keyrings
+[    0.629043] workingset: timestamp_bits=45 max_order=20 bucket_order=0
+[    0.630128] Registering sdcardfs 0.1
+[    0.630188] fuse init (API version 7.26)
+[    0.630315] SELinux:  Registering netfilter hooks
+[    0.634044] Key type asymmetric registered
+[    0.634048] Asymmetric key parser 'x509' registered
+[    0.634068] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 244)
+[    0.634070] io scheduler noop registered
+[    0.634072] io scheduler deadline registered
+[    0.634083] io scheduler cfq registered (default)
+[    0.634084] io scheduler mq-deadline registered
+[    0.634085] io scheduler kyber registered
+[    0.639812] iommu: Adding device 800000.qcom,gpi-dma to group 2
+[    0.640652] iommu: Adding device a00000.qcom,gpi-dma to group 3
+[    0.642757] iommu: Adding device 18800000.qcom,icnss to group 4
+[    0.642778] icnss: Recursive recovery allowed for WLAN
+[    0.647323] icnss 18800000.qcom,icnss: for wcss_msa0 segments only will be dumped.
+[    0.647384] icnss: Unable to create debugfs -19
+[    0.647415] icnss: Platform driver probed successfully
+[    0.648483] memshare_child soc:qcom,memshare:qcom,client_1: for memshare_GPS segments only will be dumped.
+[    0.648515] memshare_child soc:qcom,memshare:qcom,client_2: for memshare_FTM segments only will be dumped.
+[    0.648536] memshare_child soc:qcom,memshare:qcom,client_3: for memshare_DIAG segments only will be dumped.
+[    0.648671] register_client_adhoc:find path.src 129 dest 512
+[    0.648740] register_client_adhoc:Client handle 9 pil-modem
+[    0.648747] register_client_adhoc:find path.src 125 dest 512
+[    0.648876] register_client_adhoc:Client handle 10 scm_pas
+[    0.649112] minidump-id not found for npu
+[    0.649117] subsys-pil-tz 9800000.qcom,npu: for npu segments only will be dumped.
+[    0.649130] subsys-pil-tz 9800000.qcom,npu: for md_npu segments only will be dumped.
+[    0.649159] subsys-restart: __get_smem_state(): Could not get smem-states qcom,force-stop
+[    0.649328] register_client_adhoc:find path.src 154 dest 10076
+[    0.649351] register_client_adhoc:Client handle 11 pil-cdsp
+[    0.649726] minidump-id not found for ipa_fws
+[    0.649730] subsys-pil-tz soc:qcom,ipa_fws: for ipa_fws segments only will be dumped.
+[    0.649741] subsys-pil-tz soc:qcom,ipa_fws: for md_ipa_fws segments only will be dumped.
+[    0.649849] register_client_adhoc:find path.src 63 dest 512
+[    0.649955] register_client_adhoc:Client handle 12 pil-venus
+[    0.649958] minidump-id not found for venus
+[    0.649962] subsys-pil-tz aae0000.qcom,venus: for venus segments only will be dumped.
+[    0.649973] subsys-pil-tz aae0000.qcom,venus: for md_venus segments only will be dumped.
+[    0.650117] minidump-id not found for a615_zap
+[    0.650120] subsys-pil-tz soc:qcom,kgsl-hyp: for a615_zap segments only will be dumped.
+[    0.650132] subsys-pil-tz soc:qcom,kgsl-hyp: for md_a615_zap segments only will be dumped.
+[    0.651372] smp2p_sleepstate soc:qcom,smp2p_sleepstate: got smp2p-sleepstate-in irq 426
+[    0.652472] register_client_adhoc:find path.src 183 dest 816
+[    0.652550] register_client_adhoc:find path.src 151 dest 512
+[    0.652676] register_client_adhoc:Client handle 13 8c0000.qcom,qupv3_0_geni_se
+[    0.652958] msm_geni_serial 88c000.qcom,qup_uart: Wakeup byte 0xfd
+[    0.653064] msm_geni_serial 88c000.qcom,qup_uart: Serial port0 added.FifoSize 64 is_console0
+[    0.653071] msm_geni_serial 88c000.qcom,qup_uart: Failed to create dbg dir
+[    0.653420] 88c000.qcom,qup_uart: ttyHS0 at MMIO 0x88c000 (irq = 205, base_baud = 0) is a MSM
+[    0.653646] msm_geni_serial_init: Driver initialized
+[    0.653770] register_client_adhoc:find path.src 1 dest 618
+[    0.653900] register_client_adhoc:Client handle 14 msm-rng-noc
+[    0.655857] random: crng init done
+[    0.656523] diag: Pcie registration initiated for id: 0
+[    0.656683] diag: diag_pcie_register: failed registering pcie channels
+[    0.656685] diag: MUX: unable to register pcie operations for proc: 0, err: -22
+[    0.656687] diag: MUX: unable to register PCIe operations, continuing with USB registrations for proc: 0, err: -22
+[    0.661148] iommu: Adding device soc:kgsl_iommu_test_device to group 5
+[    0.661313] iommu: Adding device soc:apps_iommu_test_device to group 6
+[    0.661333] iommu: Adding device soc:apps_iommu_coherent_test_device to group 7
+[    0.662400] register_client_adhoc:find path.src 20003 dest 20515
+[    0.662483] register_client_adhoc:Client handle 15 disp_rsc_mnoc
+[    0.662497] register_client_adhoc:find path.src 20001 dest 20513
+[    0.662528] register_client_adhoc:Client handle 16 disp_rsc_llcc
+[    0.662539] register_client_adhoc:find path.src 20000 dest 20512
+[    0.662569] register_client_adhoc:Client handle 17 disp_rsc_ebi
+[    0.662764] [sde_rsc_hw:rsc_hw_init_v3:520]: sde rsc init successfully done
+[    0.662798] [sde_rsc:sde_rsc_probe:1888]: sde rsc index:0 probed successfully
+[    0.663151] dsi_phy ae94400.qcom,mdss_dsi_phy0: ae94400.qcom,mdss_dsi_phy0 supply gdsc not found, using dummy regulator
+[    0.663165] msm-dsi-phy:[dsi_phy_driver_probe] Probe successful for dsi-phy-0
+[    0.663419] AXI: get_pdata(): Error: Client name not found
+[    0.663421] AXI: msm_bus_cl_get_pdata(): client has to provide missing entry for successful registration
+[    0.663422] dsi-ctrl:[dsi_ctrl_dev_probe] Probe successful for dsi-ctrl-0
+[    0.663616] OF: graph: no port node found in /soc/qcom,dsi-display
+[    0.663628] msm-dsi-panel:[dsi_panel_parse_triggers:1234] [nt36672c tianma dphy video mode dsi panel] fallback to default te-pin-select
+[    0.663640] msm-dsi-panel:[dsi_panel_parse_panel_mode:1752] dsi_panel_parse_panel_mode: panel operating mode switch feature disabled
+[    0.663653] msm-dsi-panel:[dsi_panel_parse_qsync_caps:1435] [nt36672c tianma dphy video mode dsi panel] qsync min fps not defined rc:-22
+[    0.663669] msm-dsi-panel:[dsi_panel_parse_reset_sequence:2110] RESET SEQ LENGTH = 24
+[    0.663690] msm-dsi-panel:[dsi_panel_parse_misc_features:2160] dsi_panel_parse_misc_features: ulps feature enabled
+[    0.663693] msm-dsi-panel:[dsi_panel_parse_misc_features:2166] dsi_panel_parse_misc_features: ulps during suspend feature disabled
+[    0.663711] msm-dsi-panel:[dsi_panel_parse_esd_config:3373] ESD enabled with mode: register_read
+[    0.663715] IRIS_LOG I iris_parse_param(1755), enter.
+[    0.663718] IRIS_LOG I _iris_parse_split_pkt_info(), pkt payload size: 228
+[    0.663720] IRIS_LOG I _iris_parse_split_pkt_info(), parse add last for split pkt: 1
+[    0.663722] IRIS_LOG I _iris_parse_split_pkt_info()1134: lightup using non-embedded mode, 
+[    0.663723] IRIS_LOG I _iris_parse_split_pkt_info()1136: pq update using embedded mode, 
+[    0.663725] IRIS_LOG I _iris_parse_split_pkt_info(), parse non embedded mode transfer length: lightup 0, pq update 1024
+[    0.663727] IRIS_LOG I _iris_parse_color_temp_range(), parse min color temp: 2500
+[    0.663729] IRIS_LOG I _iris_parse_color_temp_range(), parse max color temp: 10000
+[    0.663730] IRIS_LOG I pxlw,P3_color_temp: 7500\x0a
+[    0.663732] IRIS_LOG I pxlw,sRGB-color-temp: 7500\x0a
+[    0.663734] IRIS_LOG I pxlw,vivid-color-temp: 6500\x0a
+[    0.663736] IRIS_LOG I pxlw,hdr-color-temp: 7500\x0a
+[    0.663830] IRIS_LOG I _iris_alloc_desc_buf(), alloc 000000006f51a933, count 309
+[    0.663926] IRIS_LOG E _iris_parse_cmd_seq_data(), pxlw,iris-mode-switch-sequence is invalid
+[    0.663927] IRIS_LOG I _iris_parse_mode_switch_seq, [optional] without mode switch sequence, seq count: -22
+[    0.663931] IRIS_LOG I _iris_parse_platform_type(), pxlw platform type: 0x1
+[    0.663933] IRIS_LOG W _iris_parse_panel_type(), failed to parse panel dimming brightness, return: -22
+[    0.663936] IRIS_LOG E _iris_parse_lut_mode(), failed to parse lut mode
+[    0.663937] IRIS_LOG I _iris_parse_lut_mode(), lut mode: 0
+[    0.663939] IRIS_LOG I _iris_parse_chip_ver: pxlw,iris-chip-enable enable
+[    0.663940] IRIS_LOG I _iris_parse_chip_ver: pxlw,iris-soft-enable disable
+[    0.663942] IRIS_LOG I _iris_parse_chip_ver: pxlw,iris-default-modt-pt enable
+[    0.663943] IRIS_LOG I _iris_parse_chip_ver(), chip version: 0x6936
+[    0.663945] IRIS_LOG I _iris_parse_lp_ctrl(), pxlw esd-ctrl : 0x7
+[    0.663946] IRIS_LOG I _iris_parse_lp_ctrl(), pxlw qsync-mode : 0x0
+[    0.663948] IRIS_LOG I _iris_parse_lp_ctrl(), parse pxlw,low-power [0 1 1]
+[    0.663949] IRIS_LOG I _iris_parse_path_sel(), parse pxlw, path sel [0 0 0]
+[    0.663951] IRIS_LOG I _iris_parse_virtual_channel_id: pxlw,virtual-channel-enable disable
+[    0.663953] IRIS_LOG I _iris_parse_virtual_channel_id(), parse pxlw,virtual-channel-id [0 0 0]
+[    0.663955] IRIS_LOG I _iris_parse_dpp_only(), pxlw dpp-only-enable : 0x1
+[    0.663966] IRIS_LOG I iris_parse_param(1975), exit.
+[    0.663967] IRIS_LOG I iris_init(75)
+[    0.663969] IRIS_LOG E debugfs_create_dir for iris_debug failed, error -19
+[    0.664197] IRIS_LOG I _iris_dev_probe()
+[    0.664227] IRIS_LOG I iris_parse_gpio()
+[    0.664231] IRIS_LOG I iris_parse_gpio(), abyp gpio 92
+[    0.664232] IRIS_LOG I iris_parse_gpio(), abyp status gpio 93
+[    0.664234] IRIS_LOG I iris_parse_gpio(), iris reset gpio 90
+[    0.664732] iommu: Adding device ae00000.qcom,mdss_mdp to group 8
+[    0.666416] iommu: Adding device 506a000.qcom,gmu:gmu_user to group 9
+[    0.666993] iommu: Adding device 506a000.qcom,gmu:gmu_kernel to group 10
+[    0.667418] cma: cma_alloc(cma 0000000064195586, count 1, align 0)
+[    0.667548] cma: cma_alloc(): returned 000000000a95e65d
+[    0.667595] cma: cma_alloc(cma 0000000064195586, count 60, align 6)
+[    0.667616] cma: cma_alloc(): returned 00000000ec906cd2
+[    0.667747] cma: cma_alloc(cma 0000000064195586, count 60, align 6)
+[    0.667780] cma: cma_alloc(): returned 00000000bbebaaee
+[    0.667861] cma: cma_alloc(cma 0000000064195586, count 5, align 3)
+[    0.667881] cma: cma_alloc(): returned 00000000713da27a
+[    0.667899] cma: cma_alloc(cma 0000000064195586, count 4, align 2)
+[    0.667918] cma: cma_alloc(): returned 0000000041534b86
+[    0.667929] cma: cma_alloc(cma 0000000064195586, count 1, align 0)
+[    0.667947] cma: cma_alloc(): returned 00000000da53f5e3
+[    0.668082] register_client_adhoc:find path.src 26 dest 512
+[    0.668184] register_client_adhoc:Client handle 18 grp3d
+[    0.668194] register_client_adhoc:find path.src 26 dest 10036
+[    0.668257] register_client_adhoc:Client handle 19 cnoc
+[    0.668259] query_client_usecase_all: query_start
+[    0.668276] query_client_usecase_all: query_start
+[    0.669554] iommu: Adding device 5040000.qcom,kgsl-iommu:gfx3d_user to group 11
+[    0.669743] iommu: Adding device 5040000.qcom,kgsl-iommu:gfx3d_secure to group 12
+[    0.669870] cma: cma_alloc(cma 0000000064195586, count 1, align 0)
+[    0.669923] cma: cma_alloc(): returned 000000004658190e
+[    0.687619] cma: cma_alloc(cma 0000000064195586, count 8, align 3)
+[    0.687671] cma: cma_alloc(): returned 000000003e57c8ee
+[    0.694256] brd: module loaded
+[    0.695916] loop: module loaded
+[    0.695983] zram: Added device: zram0
+[    0.696645] QSEECOM: qseecom_probe: qseecom.qsee_version = 0x1400000
+[    0.696653] QSEECOM: qseecom_retrieve_ce_data: Device does not support PFE
+[    0.696655] QSEECOM: qseecom_probe: no-clock-support=0x1
+[    0.696657] QSEECOM: qseecom_probe: qseecom.qsee_reentrancy_support = 2
+[    0.696661] AXI: get_pdata(): Error: Client name not found
+[    0.696662] AXI: msm_bus_cl_get_pdata(): client has to provide missing entry for successful registration
+[    0.696692] QSEECOM: qseecom_probe: qseecom.whitelist_support = 1
+[    0.697118] QSEECOM: qseecom_probe: Unable to register bus client
+[    0.697477] fpc1020_init OK
+[    0.697713] aw8697 driver version v1.4.17
+[    0.697722] aw8697x driver version v1.4.17
+[    0.697784] iommu: Adding device 1de0000.qcedev to group 13
+[    0.697866] register_client_adhoc:find path.src 125 dest 512
+[    0.698043] register_client_adhoc:Client handle 20 qcedev-noc
+[    0.698219] QCE50: __qce_get_device_tree_data: CE operating frequency is not defined, setting to default 100MHZ
+[    0.698866] qce 1de0000.qcedev: QTI Crypto 5.5.1 device found @0x1de0000
+[    0.698937] sps:BAM 0x0000000001dc4000 is registered.
+[    0.699009] sps:BAM 0x0000000001dc4000 (va:0x00000000c6181a61) enabled: ver:0x27, number of pipes:16
+[    0.699080] QCE50: qce_sps_init:  QTI MSM CE-BAM at 0x0000000001dc4000 irq 9
+[    0.699429] iommu: Adding device 1de0000.qcedev:qcom_cedev_ns_cb to group 14
+[    0.699738] qcedev_setup_context_bank Attached 1de0000.qcedev:qcom_cedev_ns_cb and create mapping
+[    0.699741] qcedev_setup_context_bank Context Bank name:ns_context, is_secure:0, start_addr:0x60000000
+[    0.699843] iommu: Adding device 1de0000.qcedev:qcom_cedev_s_cb to group 15
+[    0.700707] qcedev_setup_context_bank Attached 1de0000.qcedev:qcom_cedev_s_cb and create mapping
+[    0.700710] qcedev_setup_context_bank Context Bank name:secure_context, is_secure:1, start_addr:0xa0000000
+[    0.701321] iommu: Adding device 1de0000.qcrypto to group 16
+[    0.701373] register_client_adhoc:find path.src 125 dest 512
+[    0.701553] register_client_adhoc:Client handle 21 qcrypto-noc
+[    0.701703] QCE50: __qce_get_device_tree_data: CE operating frequency is not defined, setting to default 100MHZ
+[    0.702334] qcrypto 1de0000.qcrypto: QTI Crypto 5.5.1 device found @0x1de0000
+[    0.702457] QCE50: qce_sps_init:  QTI MSM CE-BAM at 0x0000000001dc4000 irq 9
+[    0.702746] qcrypto 1de0000.qcrypto: qcrypto-ecb-aes
+[    0.702869] qcrypto 1de0000.qcrypto: qcrypto-cbc-aes
+[    0.702966] qcrypto 1de0000.qcrypto: qcrypto-ctr-aes
+[    0.703060] qcrypto 1de0000.qcrypto: qcrypto-ecb-des
+[    0.703167] qcrypto 1de0000.qcrypto: qcrypto-cbc-des
+[    0.703261] qcrypto 1de0000.qcrypto: qcrypto-ecb-3des
+[    0.703356] qcrypto 1de0000.qcrypto: qcrypto-cbc-3des
+[    0.703453] qcrypto 1de0000.qcrypto: qcrypto-xts-aes
+[    0.703556] qcrypto 1de0000.qcrypto: qcrypto-sha1
+[    0.703659] qcrypto 1de0000.qcrypto: qcrypto-sha256
+[    0.703753] qcrypto 1de0000.qcrypto: qcrypto-aead-hmac-sha1-cbc-aes
+[    0.703855] qcrypto 1de0000.qcrypto: qcrypto-aead-hmac-sha1-cbc-des
+[    0.703957] qcrypto 1de0000.qcrypto: qcrypto-aead-hmac-sha1-cbc-3des
+[    0.704053] qcrypto 1de0000.qcrypto: qcrypto-aead-hmac-sha256-cbc-aes
+[    0.704145] qcrypto 1de0000.qcrypto: qcrypto-aead-hmac-sha256-cbc-des
+[    0.704239] qcrypto 1de0000.qcrypto: qcrypto-aead-hmac-sha256-cbc-3des
+[    0.704337] qcrypto 1de0000.qcrypto: qcrypto-hmac-sha1
+[    0.704430] qcrypto 1de0000.qcrypto: qcrypto-hmac-sha256
+[    0.704532] qcrypto 1de0000.qcrypto: qcrypto-aes-ccm
+[    0.704627] qcrypto 1de0000.qcrypto: qcrypto-rfc4309-aes-ccm
+[    0.705124] qcom_ice_get_device_tree_data: No vdd-hba-supply regulator, assuming not needed
+[    0.705473] SCSI Media Changer driver v0.25 
+[    0.706067] ufshcd-qcom 1d84000.ufshc: ufshcd_populate_vreg: Unable to find vccq-supply regulator, assuming enabled
+[    0.707083] register_client_adhoc:find path.src 123 dest 512
+[    0.707506] register_client_adhoc:find path.src 1 dest 757
+[    0.707730] register_client_adhoc:Client handle 22 ufshc_mem
+[    0.708002] ufshcd-qcom 1d84000.ufshc: ufs_qcom_parse_reg_info: Unable to find qcom,vccq-parent-supply regulator, assuming enabled
+[    0.708242] cma: cma_alloc(cma 0000000064195586, count 24, align 5)
+[    0.708396] cma: cma_alloc(): returned 00000000765072f7
+[    0.708497] cma: cma_alloc(cma 0000000064195586, count 1, align 0)
+[    0.708590] cma: cma_alloc(): returned 000000009721d478
+[    0.708607] cma: cma_alloc(cma 0000000064195586, count 1, align 0)
+[    0.708693] cma: cma_alloc(): returned 000000001d863a4e
+[    0.708914] scsi host0: ufshcd
+[    0.730530] register_client_adhoc:find path.src 184 dest 817
+[    0.730583] register_client_adhoc:find path.src 152 dest 512
+[    0.730711] register_client_adhoc:Client handle 23 ac0000.qcom,qupv3_1_geni_se
+[    0.731396] Ethernet Channel Bonding Driver: v3.7.1 (April 27, 2011)
+[    0.731934] libphy: Fixed MDIO Bus: probed
+[    0.731979] tun: Universal TUN/TAP device driver, 1.6
+[    0.731996] sky2: driver version 1.30
+[    0.732325] PPP generic driver version 2.4.2
+[    0.732347] PPP BSD Compression module registered
+[    0.732349] PPP Deflate Compression module registered
+[    0.732370] PPP MPPE Compression module registered
+[    0.732372] NET: Registered protocol family 24
+[    0.732378] PPTP driver version 0.8.5
+[    0.732603] wcnss_pre_alloc_init: Failed to create debugfs dir
+[    0.732605] cnss_utils: Unable to create debugfs -19
+[    0.732606] CLD80211: Initializing
+[    0.732643] usbcore: registered new interface driver r8152
+[    0.732650] usbcore: registered new interface driver asix
+[    0.732671] usbcore: registered new interface driver ax88179_178a
+[    0.732676] usbcore: registered new interface driver cdc_ether
+[    0.732682] usbcore: registered new interface driver net1080
+[    0.732687] usbcore: registered new interface driver cdc_subset
+[    0.732692] usbcore: registered new interface driver zaurus
+[    0.732797] usbcore: registered new interface driver cdc_ncm
+[    0.732886] cma: cma_alloc(cma 0000000064195586, count 514, align 8)
+[    0.733055] cma: cma_alloc(): returned 000000005fb76ab9
+[    0.735283] msm_sharedmem: msm_sharedmem_probe: Device created for client 'rmtfs'
+[    0.735985] msm-usb-ssphy-qmp 88e8000.ssphy: failed to get phandle for msm_ssphy_qmp
+[    0.736413] msm-qusb-phy-v2 88e3000.qusb: can't create debugfs root for 88e3000.qusb
+[    0.736919] iommu: Adding device a600000.ssusb to group 17
+[    0.738318] dwc3 a600000.dwc3: changing max_speed on rev 00000000
+[    0.738778] msm-dwc3 a600000.ssusb: unable to get ssphy device
+[    0.740221] ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+[    0.740225] ehci-pci: EHCI PCI platform driver
+[    0.740232] ehci-platform: EHCI generic platform driver
+[    0.740448] ohci_hcd: USB 1.1 'Open' Host Controller (OHCI) Driver
+[    0.740450] ohci-pci: OHCI PCI platform driver
+[    0.740462] ohci-platform: OHCI generic platform driver
+[    0.740870] usbcore: registered new interface driver usb-storage
+[    0.740883] usbcore: registered new interface driver usb_ehset_test
+[    0.740891] usbcore: registered new interface driver lvs
+[    0.742097] qpnp-pdphy c440000.qcom,spmi:qcom,pm6150@0:qcom,usb-pdphy@1700: usbpd_create failed: -517
+[    0.742480] usbcore: registered new interface driver xpad
+[    0.742731] input: Gamepad_Zelda as /devices/virtual/input/input1
+[    0.742748] gamepad_module_init device Successed 
+[    0.760249] spi_geni a80000.spi: proto 1
+[    0.760286] spi_geni a80000.spi: tx_fifo 16 rx_fifo 16 tx_width 32
+[    0.760439] adc124s051 spi0.0: adc124s051_probe joystick set enable channel0[2102] channel1[2066] channel2[2110] channel3[2095]
+[    0.760598] adc124s051 spi0.0: adc124s051_probe Successed
+[    0.761238] genirq: irq_chip msmgpio-dc did not update eff. affinity mask of irq 291
+[    0.762246] qcom,qpnp-rtc c440000.qcom,spmi:qcom,pm6150@0:qcom,pm6150_rtc: rtc core: registered qpnp_rtc as rtc0
+[    0.762495] i2c /dev entries driver
+[    0.762772] i2c_geni 880000.i2c: Bus frequency is set to 400000Hz.
+[    0.762850] ufshcd-qcom 1d84000.ufshc: ufshcd_print_pwr_info:[RX, TX]: gear=[1, 1], lane[1, 1], pwr[SLOWAUTO_MODE, SLOWAUTO_MODE], rate = 0
+[    0.763094] IRIS_LOG I iris_i2c_probe,494: 00000000794b4e56\x0a
+[    0.763098] IRIS_LOG I iris_i2c_probe,503: 000000006a3f31a0\x0a
+[    0.763186] m1120_right 0-000d: Use client->dev.of_node
+[    0.763196] m1120_right 0-000d: [M1120-INFO-RIGHT] m1120_i2c_drv_probe(L1648) : gpio_request was success
+[    0.763199] m1120_right 0-000d: [M1120-INFO-RIGHT] m1120_i2c_drv_probe(L1654) : gpio_direction_input was success
+[    0.800062] m1120_right 0-000d: Power on=1. enabled=1
+[    0.862910] ufshcd_read_string_desc: len=34 data=22 05 00 4D 00 54 00 30 00 36 00 34 00 47 00 41 00 53 00 41 00 4F 00 32 00 55 00 32 00 31 00 20 00 20 
+[    0.862921] utf16s_to_utf8s: len=17 data=4D 54 30 36 34 47 41 53 41 4F 32 55 32 31 20 20 00 
+[    0.862929] ufshcd_remove_non_printable: len=17 data=4D 54 30 36 34 47 41 53 41 4F 32 55 32 31 20 20 00 
+[    0.869728] ufshcd-qcom 1d84000.ufshc: ufshcd_print_pwr_info:[RX, TX]: gear=[3, 3], lane[1, 1], pwr[FAST MODE, FAST MODE], rate = 2
+[    0.871926] ufshcd_get_max_icc_level: Couldn't find valid icc_level = 0
+[    0.871929] ufshcd_get_max_icc_level: Couldn't find valid icc_level = 0
+[    0.874748] scsi 0:0:0:49488: Well-known LUN    MICRON   MT064GASAO2U21   0109 PQ: 0 ANSI: 6
+[    0.876949] scsi 0:0:0:49456: Well-known LUN    MICRON   MT064GASAO2U21   0109 PQ: 0 ANSI: 6
+[    0.877601] scsi 0:0:0:49476: Well-known LUN    MICRON   MT064GASAO2U21   0109 PQ: 0 ANSI: 6
+[    0.878400] scsi 0:0:0:0: Direct-Access     MICRON   MT064GASAO2U21   0109 PQ: 0 ANSI: 6
+[    0.878965] scsi 0:0:0:1: Direct-Access     MICRON   MT064GASAO2U21   0109 PQ: 0 ANSI: 6
+[    0.879441] scsi 0:0:0:2: Direct-Access     MICRON   MT064GASAO2U21   0109 PQ: 0 ANSI: 6
+[    0.879917] scsi 0:0:0:3: Direct-Access     MICRON   MT064GASAO2U21   0109 PQ: 0 ANSI: 6
+[    0.880425] scsi 0:0:0:4: Direct-Access     MICRON   MT064GASAO2U21   0109 PQ: 0 ANSI: 6
+[    0.880927] scsi 0:0:0:5: Direct-Access     MICRON   MT064GASAO2U21   0109 PQ: 0 ANSI: 6
+[    0.881529] sd 0:0:0:0: [sda] physical block alignment offset: 131072
+[    0.881946] sd 0:0:0:1: [sdb] physical block alignment offset: 131072
+[    0.882027] sd 0:0:0:0: [sda] 67108864-byte physical blocks
+[    0.882236] sd 0:0:0:0: [sda] Write Protect is off
+[    0.882244] sd 0:0:0:0: [sda] Mode Sense: 00 32 00 10
+[    0.882537] sd 0:0:0:1: [sdb] Write Protect is off
+[    0.882543] sd 0:0:0:1: [sdb] Mode Sense: 00 32 00 10
+[    0.882570] sd 0:0:0:0: [sda] Optimal transfer size 131072 bytes not a multiple of physical block size (67108864 bytes)
+[    0.882847] sd 0:0:0:1: [sdb] Optimal transfer size 131072 bytes
+[    0.883066] sd 0:0:0:2: [sdc] Write Protect is off
+[    0.883072] sd 0:0:0:2: [sdc] Mode Sense: 00 32 00 10
+[    0.883383] sd 0:0:0:2: [sdc] Optimal transfer size 131072 bytes
+[    0.884224] sd 0:0:0:3: [sdd] Write Protect is off
+[    0.884230] sd 0:0:0:3: [sdd] Mode Sense: 00 32 00 10
+[    0.884459] sd 0:0:0:3: [sdd] Optimal transfer size 131072 bytes
+[    0.885066] sd 0:0:0:4: [sde] physical block alignment offset: 131072
+[    0.885381] sdb: sdb1 sdb2
+[    0.885413] sda: sda1 sda2 sda3 sda4 sda5 sda6 sda7 sda8 sda9 sda10 sda11 sda12 sda13 sda14
+[    0.885613] sd 0:0:0:4: [sde] Write Protect is off
+[    0.885619] sd 0:0:0:4: [sde] Mode Sense: 00 32 00 10
+[    0.885656] sdc: sdc1 sdc2
+[    0.885849] sd 0:0:0:4: [sde] Optimal transfer size 131072 bytes
+[    0.886325] sdd: sdd1 sdd2 sdd3
+[    0.887574] sd 0:0:0:5: [sdf] Write Protect is off
+[    0.887581] sd 0:0:0:5: [sdf] Mode Sense: 00 32 00 10
+[    0.888008] sd 0:0:0:5: [sdf] Optimal transfer size 131072 bytes
+[    0.888805] sde: sde1 sde2 sde3 sde4 sde5 sde6 sde7 sde8 sde9 sde10 sde11 sde12 sde13 sde14 sde15 sde16 sde17 sde18 sde19 sde20 sde21 sde22 sde23 sde24 sde25 sde26 sde27 sde28 sde29 sde30 sde31 sde32 sde33 sde34 sde35 sde36 sde37 sde38 sde39 sde40 sde41 sde42 sde43 sde44 sde45 sde46 sde47 sde48 sde49 sde50 sde51 sde52 sde53 sde54 sde55 sde56
+[    0.890493] sdf: sdf1 sdf2 sdf3 sdf4 sdf5
+[    0.950272] m1120_right 0-000d: [M1120-ERR-RIGHT] m1120_reset_device(L0797) : current device id(0x9C) is MXM1120 device id(0x9C)
+[    0.951567] m1120_right 0-000d: [M1120-INFO-RIGHT] m1120_set_operation_mode(L0663) : operation mode was chnaged to OPERATION_MODE_POWERDOWN
+[    0.951574] m1120_right 0-000d: [M1120-INFO-RIGHT] m1120_init_device(L0759) : initializing device was success
+[    0.952201] i2c_geni 884000.i2c: Bus frequency is set to 400000Hz.
+[    0.952680] i2c_geni 888000.i2c: Bus frequency is set to 400000Hz.
+[    0.953058] aw8697_i2c_probe enter
+[    0.953069] aw8697_haptic 2-005a: aw8697_parse_dt: reset gpio provided ok
+[    0.953074] aw8697_haptic 2-005a: aw8697_parse_dt: irq gpio provided ok.
+[    0.953129] aw8697_haptic 2-005a: i2cvdd regulator is on
+[    0.953140] aw8697_haptic 2-005a: othervdd regulator is on
+[    0.953143] aw8697_hw_reset enter
+[    0.959390] aw8697_read_chipid aw8697 detected
+[    0.963070] aw8697_interrupt_setup enter
+[    0.963271] aw8697_interrupt_setup: reg SYSINT=0x0
+[    0.965610] aw8697_vibrator_init enter
+[    0.965698] aw8697_haptic_init enter
+[    0.965730] aw8697_op_clean_status enter
+[    0.976105] aw8697_i2c_probe probe completed successfully!
+[    0.976472] i2c_geni 890000.i2c: Bus frequency is set to 400000Hz.
+[    0.976708] aw8697x_i2c_probe enter
+[    0.976717] aw8697x_haptic 3-005a: aw8697x_parse_dt: reset gpio provided ok
+[    0.976722] aw8697x_haptic 3-005a: aw8697x_parse_dt: irq gpio provided ok.
+[    0.976758] aw8697x_haptic 3-005a: i2cvdd regulator is on
+[    0.976769] aw8697x_haptic 3-005a: othervdd regulator is on
+[    0.976771] aw8697x_hw_reset enter
+[    0.983042] aw8697x_read_chipid aw8697x detected
+[    0.986695] aw8697x_interrupt_setup enter
+[    0.986895] aw8697x_interrupt_setup: reg SYSINT=0x0
+[    0.989098] aw8697x_vibrator_init enter
+[    0.989169] aw8697x_haptic_init enter
+[    0.989200] aw8697x_op_clean_status enter
+[    0.999578] aw8697x_i2c_probe probe completed successfully!
+[    0.999848] i2c_geni a84000.i2c: Bus frequency is set to 400000Hz.
+[    1.000393] m1120_left 4-000c: Use client->dev.of_node
+[    1.000408] m1120_left 4-000c: [M1120-INFO-LEFT] m1120_i2c_drv_probe(L1648) : gpio_request was success
+[    1.000415] m1120_left 4-000c: [M1120-INFO-LEFT] m1120_i2c_drv_probe(L1654) : gpio_direction_input was success
+[    1.040144] m1120_left 4-000c: Power on=1. enabled=1
+[    1.190298] m1120_left 4-000c: [M1120-ERR-LEFT] m1120_reset_device(L0797) : current device id(0x9C) is MXM1120 device id(0x9C)
+[    1.191621] m1120_left 4-000c: [M1120-INFO-LEFT] m1120_set_operation_mode(L0663) : operation mode was chnaged to OPERATION_MODE_POWERDOWN
+[    1.191627] m1120_left 4-000c: [M1120-INFO-LEFT] m1120_init_device(L0759) : initializing device was success
+[    1.192050] i2c_geni a8c000.i2c: Bus frequency is set to 400000Hz.
+[    1.193028] IR NEC protocol handler initialized
+[    1.193033] IR RC5(x/sz) protocol handler initialized
+[    1.193036] IR RC6 protocol handler initialized
+[    1.193040] IR JVC protocol handler initialized
+[    1.193043] IR Sony protocol handler initialized
+[    1.193046] IR SANYO protocol handler initialized
+[    1.193049] IR Sharp protocol handler initialized
+[    1.193052] IR MCE Keyboard/mouse protocol handler initialized
+[    1.193055] IR XMP protocol handler initialized
+[    1.194287] iommu: Adding device 9900000.qcom,msm_npu to group 18
+[    1.194696] register_client_adhoc:find path.src 154 dest 512
+[    1.194962] register_client_adhoc:find path.src 154 dest 620
+[    1.195242] register_client_adhoc:Client handle 24 9900000.qcom,msm_npu
+[    1.195247] NPU_INFO: npu_parse_dt_bw: 1698 NPU BW client sets up successfully
+[    1.196334] NPU_INFO: npu_adjust_max_power_level: 1797 Adjust max_pwrlevel to 3[29]
+[    1.197309] NPU_ERR: npu_debugfs_init: 367 debugfs_create_dir for npu failed, error -19
+[    1.198782] msm_vidc:  err: Failed to create debugfs for msm_vidc
+[    1.200554] msm_vidc:  err: Failed to create debugfs for msm_vidc
+[    1.201669] iommu: Adding device aa00000.qcom,vidc:non_secure_cb to group 19
+[    1.202215] iommu: Adding device aa00000.qcom,vidc:secure_bitstream_cb to group 20
+[    1.203824] iommu: Adding device aa00000.qcom,vidc:secure_pixel_cb to group 21
+[    1.205035] iommu: Adding device aa00000.qcom,vidc:secure_non_pixel_cb to group 22
+[    1.209281] iommu: Adding device soc:qcom,cam_smmu:msm_cam_smmu_ife to group 23
+[    1.209496] iommu: Adding device soc:qcom,cam_smmu:msm_cam_smmu_lrme to group 24
+[    1.209845] iommu: Adding device soc:qcom,cam_smmu:msm_cam_smmu_jpeg to group 25
+[    1.209905] platform soc:qcom,cam_smmu:msm_cam_icp_fw: assigned reserved memory node camera_region@8e400000
+[    1.210285] iommu: Adding device soc:qcom,cam_smmu:msm_cam_smmu_icp to group 26
+[    1.210493] iommu: Adding device soc:qcom,cam_smmu:msm_cam_smmu_cpas_cdm to group 27
+[    1.211838] register_client_adhoc:find path.src 1 dest 589
+[    1.212144] register_client_adhoc:Client handle 25 cam_ahb
+[    1.212325] register_client_adhoc:find path.src 136 dest 512
+[    1.212530] register_client_adhoc:Client handle 26 cam_hf_1_mnoc
+[    1.212670] register_client_adhoc:find path.src 146 dest 778
+[    1.212720] register_client_adhoc:Client handle 27 cam_hf_1_camnoc
+[    1.212827] register_client_adhoc:find path.src 145 dest 512
+[    1.213030] register_client_adhoc:Client handle 28 cam_hf_2_mnoc
+[    1.213160] register_client_adhoc:find path.src 147 dest 778
+[    1.213204] register_client_adhoc:Client handle 29 cam_hf_2_camnoc
+[    1.213305] register_client_adhoc:find path.src 137 dest 512
+[    1.213507] register_client_adhoc:Client handle 30 cam_sf_1_mnoc
+[    1.213631] register_client_adhoc:find path.src 148 dest 778
+[    1.213675] register_client_adhoc:Client handle 31 cam_sf_1_camnoc
+[    1.217757] CAM_INFO: CAM-CPAS: cam_cpas_hw_start: 1021 AXI client=[15][cpas-cdm][0] comp[1024], comp_ab[1024], uncomp[1024]
+[    1.221482] CAM_WARN: CAM-ISP: cam_vfe_top_ver2_init: 1020 Invalid mux type: 0
+[    1.221489] CAM_WARN: CAM-ISP: cam_vfe_top_ver2_init: 1020 Invalid mux type: 0
+[    1.221531] CAM_ERR: CAM-ISP: cam_vfe_bus_rd_ver1_init: 1082 Inval_prms soc_info:00000000f56e63ea hw_intf:00000000fbee00b2 hw_info0000000021c94020
+[    1.221535] CAM_ERR: CAM-ISP: cam_vfe_bus_rd_ver1_init: 1083 controller: 000000007246e029
+[    1.221540] CAM_ERR: CAM-ISP: cam_vfe_core_init: 875 Error! RD cam_vfe_bus_init failed
+[    1.221684] CAM_INFO: CAM-CPAS: cam_cpas_hw_start: 1021 AXI client=[9][ife][0] comp[10640000000], comp_ab[10640000000], uncomp[10640000000]
+[    1.223176] CAM_WARN: CAM-ISP: cam_vfe_top_ver2_init: 1020 Invalid mux type: 0
+[    1.223180] CAM_WARN: CAM-ISP: cam_vfe_top_ver2_init: 1020 Invalid mux type: 0
+[    1.223215] CAM_ERR: CAM-ISP: cam_vfe_bus_rd_ver1_init: 1082 Inval_prms soc_info:00000000c2bd4de3 hw_intf:000000003190ff89 hw_info0000000021c94020
+[    1.223218] CAM_ERR: CAM-ISP: cam_vfe_bus_rd_ver1_init: 1083 controller: 000000001c13a766
+[    1.223222] CAM_ERR: CAM-ISP: cam_vfe_core_init: 875 Error! RD cam_vfe_bus_init failed
+[    1.223338] CAM_INFO: CAM-CPAS: cam_cpas_hw_start: 1021 AXI client=[10][ife][1] comp[10640000000], comp_ab[10640000000], uncomp[10640000000]
+[    1.224458] CAM_ERR: CAM-UTIL: cam_soc_util_get_option_clk_by_name: 525 No clk named ife_dsp_clk found. Dev vfe2
+[    1.224463] CAM_WARN: CAM-ISP: cam_vfe_init_soc_resources: 109 Option clk get failed with rc -14
+[    1.224591] CAM_WARN: CAM-ISP: cam_vfe_top_ver2_init: 1020 Invalid mux type: 0
+[    1.224595] CAM_WARN: CAM-ISP: cam_vfe_top_ver2_init: 1020 Invalid mux type: 0
+[    1.224728] CAM_INFO: CAM-CPAS: cam_cpas_hw_start: 1021 AXI client=[11][ife][2] comp[10640000000], comp_ab[10640000000], uncomp[10640000000]
+[    1.227112] CAM_INFO: CAM-ISP: cam_isp_dev_probe: 171 Camera ISP probe complete
+[    1.229354] CAM_INFO: CAM-CCI: cam_cci_platform_probe: 428 Device Type :0
+[    1.229677] CAM_ERR: CAM-UTIL: cam_soc_util_request_gpio_table: 1071 gpio 27:CCI_I2C_DATA2 request fails
+[    1.229683] CAM_ERR: CAM-UTIL: cam_soc_util_request_gpio_table: 1071 gpio 28:CCI_I2C_CLK2 request fails
+[    1.229688] CAM_ERR: CAM-UTIL: cam_soc_util_request_platform_resource: 1528 Failed in request gpio table, rc=-16
+[    1.229708] unbalanced disables for titan_top_gdsc
+[    1.229734] ------------[ cut here ]------------
+[    1.229750] WARNING: CPU: 0 PID: 1 at drivers/regulator/core.c:2285 _regulator_disable+0x180/0x188
+[    1.229753] Modules linked in:
+[    1.229764] CPU: 0 PID: 1 Comm: swapper/0 Tainted: G S              4.14.190-perf+ #1
+[    1.229767] Hardware name: Qualcomm Technologies, Inc. ATOLL-AB PM6150 IDP (DT)
+[    1.229772] task: 00000000c8a25dc1 task.stack: 00000000b113e4f0
+[    1.229776] pc : _regulator_disable+0x180/0x188
+[    1.229780] lr : _regulator_disable+0x17c/0x188
+[    1.229783] sp : ffffff800805b930 pstate : 60800045
+[    1.229785] x29: ffffff800805b930 x28: ffffff82ae413510 
+[    1.229790] x27: ffffffed2fea01a8 x26: 0000000000000018 
+[    1.229795] x25: ffffff82ae413000 x24: ffffffed2fea0000 
+[    1.229800] x23: 0000000000000001 x22: 0000000000000000 
+[    1.229805] x21: ffffffed3a25c878 x20: 00000000fffffffb 
+[    1.229809] x19: ffffffed3a25c800 x18: ffffff82ae237000 
+[    1.229814] x17: 00000000fffee048 x16: 000000000000003a 
+[    1.229818] x15: ffffff82ad2dc058 x14: 0000000000003038 
+[    1.229823] x13: 0000000000000038 x12: 0000000000000000 
+[    1.229828] x11: 0000000000000000 x10: ffffffffffffffff 
+[    1.229832] x9 : 69b2134418e69500 x8 : 69b2134418e69500 
+[    1.229837] x7 : 6261736964206465 x6 : ffffff82ae43b89a 
+[    1.229841] x5 : 0000000000000000 x4 : 0000000000000008 
+[    1.229846] x3 : 0000000000006373 x2 : 000000000000001e 
+[    1.229850] x1 : 00000000000000c0 x0 : 0000000000000026 
+[    1.229856] \x0aPC: 0xffffff82ac7ec1f8:
+[    1.229860] c1f8  97ebf516 17ffffd7 f941ce68 b4000068 f9400101 b50000e1 f9400268 d000a6a9
+[    1.229874] c218  913a7529 f9400108 f100011f 9a880121 b0009b20 913eac00 97ed576a 12800094
+[    1.229886] c238  d4210000 17ffffc7 a9bc7bfd f9000bf7 910003fd a90257f6 a9034ff4 f9402c17
+[    1.229897] c258  aa0003f3 9101e2f4 aa1403e0 942be9eb f9402e76 52808401 aa1f03e2 b9001e7f
+[    1.229909] \x0aLR: 0xffffff82ac7ec1f4:
+[    1.229912] c1f4  aa1f03e2 97ebf516 17ffffd7 f941ce68 b4000068 f9400101 b50000e1 f9400268
+[    1.229923] c214  d000a6a9 913a7529 f9400108 f100011f 9a880121 b0009b20 913eac00 97ed576a
+[    1.229934] c234  12800094 d4210000 17ffffc7 a9bc7bfd f9000bf7 910003fd a90257f6 a9034ff4
+[    1.229945] c254  f9402c17 aa0003f3 9101e2f4 aa1403e0 942be9eb f9402e76 52808401 aa1f03e2
+[    1.229957] \x0aSP: 0xffffff800805b8f0:
+[    1.229960] b8f0  ac7ec238 ffffff82 60800045 00000000 ffffffc8 ffffff80 18e69500 69b21344
+[    1.229971] b910  ffffffff ffffffff ac7ec234 ffffff82 0805b930 ffffff80 ac7ec238 ffffff82
+[    1.229982] b930  0805b960 ffffff80 ac7ec06c ffffff82 3a25c878 ffffffed 2fea0000 ffffffed
+[    1.229994] b950  392bdd00 ffffffed 3a25c800 ffffffed 0805b9a0 ffffff80 acda210c ffffff82
+[    1.230005] 
+[    1.230008] Call trace:
+[    1.230013] _regulator_disable+0x180/0x188
+[    1.230017] regulator_disable+0x34/0x80
+[    1.230027] cam_soc_util_request_platform_resource+0x5c4/0x650
+[    1.230034] cam_cci_parse_dt_info+0x5c/0x6f8
+[    1.230038] cam_cci_platform_probe+0x74/0x2b8
+[    1.230045] platform_drv_probe+0x64/0xb8
+[    1.230050] driver_probe_device+0x43c/0x478
+[    1.230054] __driver_attach+0xd0/0x100
+[    1.230058] bus_for_each_dev+0x80/0xc8
+[    1.230062] driver_attach+0x20/0x28
+[    1.230065] bus_add_driver+0x120/0x1e8
+[    1.230070] driver_register+0xa4/0xf0
+[    1.230073] __platform_driver_register+0x40/0x48
+[    1.230082] cam_cci_init_module+0x18/0x20
+[    1.230090] do_one_initcall+0xe0/0x1a0
+[    1.230098] kernel_init_freeable+0x1ac/0x240
+[    1.230106] kernel_init+0x10/0x1f8
+[    1.230110] ret_from_fork+0x10/0x1c
+[    1.230115] ---[ end trace 75ae6b823b78d658 ]---
+[    1.230183] CAM_ERR: CAM-CCI: cam_cci_parse_dt_info: 360 requesting platform resources failed:-16
+[    1.230188] CAM_ERR: CAM-CCI: cam_cci_platform_probe: 394 Resource get Failed: -22
+[    1.230204] cam-cci-driver: probe of ac4b000.qcom,cci failed with error -22
+[    1.240628] CAM_INFO: CAM-JPEG: cam_jpeg_dev_probe: 170 Camera JPEG probe complete
+[    1.242986] CAM_INFO: CAM-CPAS: cam_cpas_hw_start: 1021 AXI client=[20][lrmecpas][0] comp[7200000], comp_ab[7200000], uncomp[7200000]
+[    1.243592] CAM_INFO: CAM-CPAS: cam_cpas_hw_start: 1021 AXI client=[14][cam-cdm-intf][0] comp[1024], comp_ab[1024], uncomp[1024]
+[    1.245033] uvcvideo: Unable to create debugfs directory
+[    1.245078] usbcore: registered new interface driver uvcvideo
+[    1.245081] USB Video Class driver (1.1.1)
+[    1.246370] Couldn't parse device tree rc=-517
+[    1.247219] irq: type mismatch, failed to map hwirq-28 for /soc/pinctrl@3400000!
+[    1.254931] at bq_fg_probe line 2063 ret = 0
+[    1.260877] power_supply bq2589x-usb: driver failed to report `status' property: -22
+[    1.270052] at bq2589x_thermal_callback line 1709  otg is running  
+[    1.271263] at bq2589x_charger_irq_workfunc line 1641  bq->vbus_type =0x3  
+[    1.271267] at bq2589x_charger_irq_workfunc line 1650  in work  
+[    1.272532] at bq2589x_adjust_absolute_vindpm line 1301 disable
+[    1.310760] bq27426- fg_get_seal_state: control_status = 0x208C
+[    1.310764] bq27426- fg_unseal: :key - 0x80008000
+[    1.440754] bq27426- fg_get_seal_state: control_status = 0x008C
+[    1.460756] bq27426- fg_update_bqfs: Fuel Gauge parameter update, reason:New Version, version:1, batt_id=0 Start...
+[    2.320711] at bq2589x_adjust_absolute_vindpm line 1310 enable
+[    5.188198] bq27426- fg_update_bqfs: Done!
+[    5.310670] bq27426- fg_get_seal_state: control_status = 0x000C
+[    5.350728] bq27426- fg_get_seal_state: control_status = 0x200C
+[    5.354276] (NULL device *): hwmon_device_register() is deprecated. Please convert the driver to use hwmon_device_register_with_info().
+[    5.370699] bq27426- fg_dump_registers: Reg[00] = 0x0202
+[    5.390729] bq27426- fg_dump_registers: Reg[02] = 0x0B94
+[    5.410697] bq27426- fg_dump_registers: Reg[04] = 0x109C
+[    5.430696] bq27426- fg_dump_registers: Reg[06] = 0x01C8
+[    5.450697] bq27426- fg_dump_registers: Reg[08] = 0x0C24
+[    5.470697] bq27426- fg_dump_registers: Reg[0A] = 0x0DC8
+[    5.490714] bq27426- fg_dump_registers: Reg[0C] = 0x0BBC
+[    5.510699] bq27426- fg_dump_registers: Reg[0E] = 0x0D60
+[    5.530699] bq27426- fg_dump_registers: Reg[10] = 0x0170
+[    5.550697] bq27426- fg_dump_registers: Reg[16] = 0x0E11
+[    5.570699] bq27426- fg_dump_registers: Reg[18] = 0x061D
+[    5.590715] bq27426- fg_dump_registers: Reg[1A] = 0x0778
+[    5.610698] bq27426- fg_dump_registers: Reg[1C] = 0x0058
+[    5.630696] bq27426- fg_dump_registers: Reg[1E] = 0x0B94
+[    5.650696] bq27426- fg_dump_registers: Reg[20] = 0x0063
+[    5.670696] bq27426- fg_dump_registers: Reg[28] = 0x0BBC
+[    5.690714] bq27426- fg_dump_registers: Reg[2A] = 0x0BBC
+[    5.710697] bq27426- fg_dump_registers: Reg[2C] = 0x0D60
+[    5.730697] bq27426- fg_dump_registers: Reg[2E] = 0x0D60
+[    5.750696] bq27426- fg_dump_registers: Reg[30] = 0x0058
+[    5.770697] bq27426- fg_dump_registers: Reg[66] = 0x0740
+[    5.790703] bq27426- fg_dump_registers: Reg[68] = 0x0280
+[    5.810691] bq27426- fg_dump_registers: Reg[6C] = 0x0000
+[    5.830688] bq27426- fg_dump_registers: Reg[6E] = 0x010B
+[    5.850694] bq27426- fg_dump_registers: Reg[70] = 0x3CD1
+[    5.850698] bq27426- fg_irq_thread: itpor=0, cfg_mode = 0, seal_state=2, batt_present=1
+[    5.850700] bq27426- fg_irq_thread: Battery inserted
+[    5.852035] lxf_ontim: soc = 88, vol = 4252
+[    5.854542] bq27426- fg_irq_thread: RSOC:88, Volt:4252, Current:368, Temperature:234
+[    5.854555] bq27426- bq_fg_probe: bq fuel gauge probe successfully, bq27426 FW ver:514
+[    5.857065] lxf_ontim: qcom_current
+[    5.857069] lxf_ontim: qcom_current is 0
+[    5.859538] lxf_ontim: soc = 88, vol = 4252
+[    5.862312] lxf_ontim: qcom_current
+[    5.862316] lxf_ontim: qcom_current is 0
+[    5.864830] lxf_ontim: soc = 88, vol = 4252
+[    5.868810] device-mapper: uevent: version 1.0.3
+[    5.868935] device-mapper: ioctl: 4.37.0-ioctl (2017-09-20) initialised: dm-devel@redhat.com
+[    5.869385] bt_dt_parse_vreg_info: qca,bt-vdd-vl: is not provided in device tree
+[    5.869390] bt_dt_parse_vreg_info: qca,bt-vdd-vm: is not provided in device tree
+[    5.869394] bt_dt_parse_vreg_info: qca,bt-vdd-5c: is not provided in device tree
+[    5.869398] bt_dt_parse_vreg_info: qca,bt-vdd-5a: is not provided in device tree
+[    5.869402] bt_dt_parse_vreg_info: qca,bt-vdd-vh: is not provided in device tree
+[    5.869418] bt_dt_parse_vreg_info: qca,bt-vdd-ldo: is not provided in device tree
+[    5.869422] bt_dt_parse_vreg_info: qca,bt-chip-pwd: is not provided in device tree
+[    5.869426] bt_power_populate_dt_pinfo: bt-reset-gpio not provided in device tree
+[    5.869430] bt_power_populate_dt_pinfo: bt-3P3-gpio not provided in devicetree
+[    5.869433] bt_power_populate_dt_pinfo: bt-1P3-gpio not provided in devicetree
+[    5.869437] bt_dt_parse_clk_info: clocks is not provided in device tree
+[    5.869440] bt_power_populate_dt_pinfo: clock not provided in device tree
+[    5.870409] EDAC DEVICE0: Giving out device to module soc:kryo-erp controller cache: DEV soc:kryo-erp (INTERRUPT)
+[    5.871921] sdhci: Secure Digital Host Controller Interface driver
+[    5.871925] sdhci: Copyright(c) Pierre Ossman
+[    5.871928] sdhci-pltfm: SDHCI platform and OF driver helper
+[    5.873750] usbcore: registered new interface driver usbhid
+[    5.873756] usbhid: USB HID core driver
+[    5.873941] ashmem: initialized
+[    5.874128] register_client_adhoc:find path.src 81 dest 512
+[    5.874553] register_client_adhoc:find path.src 1 dest 608
+[    5.874778] register_client_adhoc:Client handle 32 sdhc2
+[    5.886087] cma: cma_alloc(cma 0000000064195586, count 1, align 0)
+[    5.886237] cma: cma_alloc(): returned 000000007a37e58f
+[    5.886799] mmc0: SDHCI controller on 8804000.sdhci [8804000.sdhci] using 64-bit ADMA in legacy mode
+[    5.916419] bimc-bwmon 90b6300.qcom,cpu-cpu-llcc-bwmon: BW HWmon governor registered.
+[    5.916482] bimc-bwmon 90cd000.qcom,cpu-llcc-ddr-bwmon: BW HWmon governor registered.
+[    5.916685] bimc-bwmon 60400.qcom,npu-npu-ddr-bwmon: BW HWmon governor registered.
+[    5.916806] bimc-bwmon 70300.qcom,npudsp-npu-ddr-bwmon: BW HWmon governor registered.
+[    5.917485] arm-memlat-mon soc:qcom,cpu0-cpu-l3-latmon: Memory Latency governor registered.
+[    5.917529] arm-memlat-mon soc:qcom,cpu6-cpu-l3-latmon: Memory Latency governor registered.
+[    5.917572] arm-memlat-mon soc:qcom,cpu0-cpu-llcc-latmon: Memory Latency governor registered.
+[    5.917613] arm-memlat-mon soc:qcom,cpu6-cpu-llcc-latmon: Memory Latency governor registered.
+[    5.917654] arm-memlat-mon soc:qcom,cpu0-llcc-ddr-latmon: Memory Latency governor registered.
+[    5.917692] arm-memlat-mon soc:qcom,cpu6-llcc-ddr-latmon: Memory Latency governor registered.
+[    5.917733] arm-memlat-mon soc:qcom,cpu0-computemon: Compute governor registered.
+[    5.917770] arm-memlat-mon soc:qcom,cpu6-computemon: Compute governor registered.
+[    5.918953] register_client_adhoc:find path.src 1 dest 770
+[    5.919057] register_client_adhoc:Client handle 33 soc:qcom,cpu-cpu-llcc-bw
+[    5.919455] register_client_adhoc:find path.src 129 dest 512
+[    5.919534] register_client_adhoc:Client handle 34 soc:qcom,cpu-llcc-ddr-bw
+[    5.919946] register_client_adhoc:find path.src 1 dest 770
+[    5.920009] register_client_adhoc:Client handle 35 soc:qcom,cpu0-cpu-llcc-lat
+[    5.920242] register_client_adhoc:find path.src 1 dest 770
+[    5.920303] register_client_adhoc:Client handle 36 soc:qcom,cpu6-cpu-llcc-lat
+[    5.920497] register_client_adhoc:find path.src 129 dest 512
+[    5.920558] register_client_adhoc:Client handle 37 soc:qcom,cpu0-llcc-ddr-lat
+[    5.920750] register_client_adhoc:find path.src 129 dest 512
+[    5.920810] register_client_adhoc:Client handle 38 soc:qcom,cpu6-llcc-ddr-lat
+[    5.921023] register_client_adhoc:find path.src 129 dest 512
+[    5.921087] register_client_adhoc:Client handle 39 soc:qcom,cpu0-cpu-ddr-latfloor
+[    5.921276] register_client_adhoc:find path.src 129 dest 512
+[    5.921337] register_client_adhoc:Client handle 40 soc:qcom,cpu6-cpu-ddr-latfloor
+[    5.921543] register_client_adhoc:find path.src 154 dest 512
+[    5.921727] register_client_adhoc:Client handle 41 soc:qcom,npu-npu-ddr-bw
+[    5.921993] register_client_adhoc:find path.src 154 dest 512
+[    5.922172] register_client_adhoc:Client handle 42 soc:qcom,npudsp-npu-ddr-bw
+[    5.922487] register_client_adhoc:find path.src 1 dest 627
+[    5.922709] register_client_adhoc:Client handle 43 soc:qcom,snoc_cnoc_keepalive
+[    5.923008] register_client_adhoc:find path.src 26 dest 512
+[    5.923134] register_client_adhoc:Client handle 44 soc:qcom,gpubw
+[    5.926550] qcom-llcc-pmu 90cc000.llcc-pmu: Registered llcc_pmu, type: 7
+[    5.927049] coresight-tmc 6b05000.tmc: invalid cti data
+[    5.927120] iommu: Adding device 6048000.tmc to group 28
+[    5.927501] coresight-tmc 6048000.tmc: failed to get flush cti, defer probe
+[    5.928414] coresight-dynamic-funnel 6846000.funnel: FUNNEL initialized
+[    5.928618] coresight-dynamic-funnel 6c44000.funnel: FUNNEL initialized
+[    5.928800] coresight-dynamic-funnel 6802000.funnel: FUNNEL initialized
+[    5.928991] coresight-dynamic-funnel 6ac5000.funnel: FUNNEL initialized
+[    5.929668] coresight-dynamic-funnel 6c2d000.funnel: FUNNEL initialized
+[    5.929835] coresight-dynamic-funnel 6f85000.funnel: FUNNEL initialized
+[    5.930157] coresight-dynamic-funnel 6983000.funnel: FUNNEL initialized
+[    5.930322] coresight-dynamic-funnel 6c39000.funnel: FUNNEL initialized
+[    5.930503] coresight-dynamic-funnel 7800000.funnel: FUNNEL initialized
+[    5.930669] coresight-dynamic-funnel 7810000.funnel: FUNNEL initialized
+[    5.930833] coresight-dynamic-funnel 6005000.funnel: FUNNEL initialized
+[    5.930995] coresight-dynamic-funnel 6041000.funnel: FUNNEL initialized
+[    5.931154] coresight-dynamic-funnel 6042000.funnel: FUNNEL initialized
+[    5.931312] coresight-dynamic-funnel 6045000.funnel: FUNNEL initialized
+[    5.931478] coresight-dynamic-funnel 6b04000.funnel: FUNNEL initialized
+[    5.932561] coresight-stm 6002000.stm: stm_register_device failed, probing deffered
+[    5.942698] coresight-csr 6001000.csr: CSR initialized: coresight-csr
+[    5.942731] coresight-csr 6b0c000.csr: CSR initialized: coresight-swao-csr
+[    5.942972] coresight-hwevent soc:hwevent: Hardware Event driver initialized
+[    5.943181] coresight-dummy soc:tpdm@6b26000: Dummy device initialized
+[    5.943243] coresight-dummy soc:tpdm@69a4000: Dummy device initialized
+[    5.943268] coresight-dummy soc:dummy_sink: Dummy device initialized
+[    5.943502] coresight-remote-etm soc:audio_etm0: Remote ETM initialized
+[    5.943576] coresight-remote-etm soc:npu_etm0: Remote ETM initialized
+[    5.943641] coresight-remote-etm soc:modem_etm0: Remote ETM initialized
+[    5.943705] coresight-remote-etm soc:turing_etm0: Remote ETM initialized
+[    5.944319] usbcore: registered new interface driver snd-usb-audio
+[    5.944419] iommu: Adding device soc:usb_audio_qmi_dev to group 29
+[    5.945257] GACT probability NOT on
+[    5.945265] Mirror/redirect action on
+[    5.945269] u32 classifier
+[    5.945269] Actions configured
+[    5.945276] Netfilter messages via NETLINK v0.30.
+[    5.945344] nf_conntrack version 0.5.0 (16384 buckets, 65536 max)
+[    5.945399] ctnetlink v0.93: registering with nfnetlink.
+[    5.945493] xt_time: kernel timezone is -0000
+[    5.945536] gre: GRE over IPv4 demultiplexor driver
+[    5.945538] IPv4 over IPsec tunneling driver
+[    5.945663] ip_tables: (C) 2000-2006 Netfilter Core Team
+[    5.945832] arp_tables: arp_tables: (C) 2002 David S. Miller
+[    5.945861] Initializing XFRM netlink socket
+[    5.945866] IPsec XFRM device driver
+[    5.945939] NET: Registered protocol family 10
+[    5.946304] Segment Routing with IPv6
+[    5.946324] mip6: Mobile IPv6
+[    5.946328] ip6_tables: (C) 2000-2006 Netfilter Core Team
+[    5.946550] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    5.946696] NET: Registered protocol family 17
+[    5.946701] NET: Registered protocol family 15
+[    5.946709] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[    5.946711] Ebtables v2.0 registered
+[    5.946816] l2tp_core: L2TP core driver, V2.0
+[    5.946819] l2tp_ppp: PPPoL2TP kernel driver, V2.0
+[    5.946820] l2tp_ip: L2TP IP encapsulation support (L2TPv3)
+[    5.946826] l2tp_netlink: L2TP netlink interface
+[    5.946833] l2tp_eth: L2TP ethernet pseudowire support (L2TPv3)
+[    5.946834] l2tp_ip6: L2TP IP encapsulation support for IPv6 (L2TPv3)
+[    5.946864] sctp: Hash tables configured (bind 256/256)
+[    5.947270] minidump-id not found for npu
+[    5.947276] subsys-pil-tz 9800000.qcom,npu: for npu segments only will be dumped.
+[    5.947297] subsys-pil-tz 9800000.qcom,npu: for md_npu segments only will be dumped.
+[    5.947526] msm-usb-ssphy-qmp 88e8000.ssphy: failed to get phandle for msm_ssphy_qmp
+[    5.947716] NPU_WARN: npu_bridge_mbox_work: 1165 NPU fw is not loaded
+[    5.948600] dwc3 a600000.dwc3: changing max_speed on rev 00000000
+[    5.948999] msm-dwc3 a600000.ssusb: unable to get ssphy device
+[    5.949233] usb_bam_init: setting SPS_BAM_SMMU_EN flag with (a704000.qcom,usbbam)
+[    5.949315] sps:BAM 0x000000000a704000 is registered.
+[    5.949585] usb_bam_ipa_delete_resources: Failed to delete USB_PROD resource
+[    5.949587] usb_bam_ipa_delete_resources: Failed to delete USB_CONS resource
+[    5.950624] qpnp-pdphy c440000.qcom,spmi:qcom,pm6150@0:qcom,usb-pdphy@1700: usbpd_create failed: -517
+[    5.964611] of_batterydata_get_best_profile: 4908262_Ontim_Q7203_3500mAH_averaged_MasterSlave_Dec24th2020 found
+[    5.964746] QG-K: qg_batterydata_init: QG Battery-profile loaded
+[    5.967050] QG-K: qg_determine_pon_soc: using S7_PON_SOC @ PON ocv_uv=4353445uV soc=99
+[    5.967140] (NULL device *): hwmon_device_register() is deprecated. Please convert the driver to use hwmon_device_register_with_info().
+[    5.967852] QG-K: qpnp_qg_probe: QG initialized! battery_profile=4908262_Ontim_Q7203_3500mAH_averaged_MasterSlave_Dec24th2020 SOC=99 QG_subtype=4
+[    5.968884] (NULL device *): hwmon_device_register() is deprecated. Please convert the driver to use hwmon_device_register_with_info().
+[    5.968908] at usb_plugin_irq_handler line 5365
+[    5.970285] power_supply main: driver failed to report `flash_trigger' property: -1
+[    5.971972] of_batterydata_get_best_profile: 4908262_Ontim_Q7203_3500mAH_averaged_MasterSlave_Dec24th2020 found
+[    5.972011] pm6150_charger: jeita_update_work: Incorrect FCC value [2500000 2500000] max: 2300000
+[    5.974079] of_batterydata_get_best_profile: 4908262_Ontim_Q7203_3500mAH_averaged_MasterSlave_Dec24th2020 found
+[    5.974120] pm6150_charger: jeita_update_work: Incorrect FCC value [2500000 2500000] max: 2300000
+[    5.978195] SMB5 status - usb:present=1 type=4 batt:present = 1 health = 1 charge = 4
+[    5.978225] QPNP SMB5 probed successfully
+[    5.990322] power_supply main: driver failed to report `flash_trigger' property: -1
+[    6.000064] aw8697x_ram_work_routine enter
+[    6.000073] aw8697_ram_work_routine enter
+[    6.010274] coresight-tmc 6b05000.tmc: invalid cti data
+[    6.010797] tmc_etr_bam_init: setting SPS_BAM_SMMU_EN flag with (6048000.tmc)
+[    6.010852] sps:BAM 0x0000000006064000 is registered.
+[    6.011345] coresight-stm 6002000.stm: STM32 initialized with master Enabled
+[    6.011500] msm-usb-ssphy-qmp 88e8000.ssphy: failed to get phandle for msm_ssphy_qmp
+[    6.012625] dwc3 a600000.dwc3: changing max_speed on rev 00000000
+[    6.013049] msm-dwc3 a600000.ssusb: unable to get ssphy device
+[    6.013282] usb_bam_init: setting SPS_BAM_SMMU_EN flag with (a704000.qcom,usbbam)
+[    6.013367] sps:BAM 0x000000000a704000 is registered.
+[    6.013627] usb_bam_ipa_delete_resources: Failed to delete USB_PROD resource
+[    6.013630] usb_bam_ipa_delete_resources: Failed to delete USB_CONS resource
+[    6.014648] usbpd usbpd0: Type-C Source (default) connected
+[    6.014876] msm-usb-ssphy-qmp 88e8000.ssphy: No separate ID extcon device
+[    6.015255] power_supply main: driver failed to report `flash_trigger' property: -1
+[    6.015808] dwc3 a600000.dwc3: changing max_speed on rev 00000000
+[    6.016216] register_client_adhoc:find path.src 61 dest 512
+[    6.016381] register_client_adhoc:find path.src 61 dest 676
+[    6.016424] usb_bam_init: setting SPS_BAM_SMMU_EN flag with (a704000.qcom,usbbam)
+[    6.016458] register_client_adhoc:find path.src 1 dest 583
+[    6.016509] sps:BAM 0x000000000a704000 is registered.
+[    6.016541] register_client_adhoc:Client handle 45 usb0
+[    6.017327] core_ctl: Creating CPU group 0
+[    6.017333] core_ctl: Init CPU0 state
+[    6.017336] core_ctl: Init CPU1 state
+[    6.017338] core_ctl: Init CPU2 state
+[    6.017341] core_ctl: Init CPU3 state
+[    6.017344] core_ctl: Init CPU4 state
+[    6.017346] core_ctl: Init CPU5 state
+[    6.017467] core_ctl: Creating CPU group 6
+[    6.017470] core_ctl: Init CPU6 state
+[    6.017473] core_ctl: Init CPU7 state
+[    6.017868] registered taskstats version 1
+[    6.017872] Loading compiled-in X.509 certificates
+[    6.018815] msm-usb-ssphy-qmp 88e8000.ssphy: USB DP QMP PHY: Update TYPEC CTRL(3)
+[    6.019839] msm-dwc3 a600000.ssusb: DWC3 exited from low power mode
+[    6.019945] Loaded X.509 cert 'Build time autogenerated kernel key: 004df2d385a53474c3fef23abfd4c61cdbcd988d'
+[    6.020098] Key type ._fscrypt registered
+[    6.020102] Key type .fscrypt registered
+[    6.020105] Key type fscrypt-provisioning registered
+[    6.020462] Error: swapper/0: fastrpc_device_init: failed to create debugfs root dir
+[    6.020960] ADSPRPC: Secure VMID = 22
+[    6.020962] ADSPRPC: Secure VMID = 37
+[    6.021420] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb1 to group 30
+[    6.021997] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb2 to group 31
+[    6.022505] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb3 to group 32
+[    6.023001] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb4 to group 33
+[    6.023481] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb5 to group 34
+[    6.023952] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb6 to group 35
+[    6.024417] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb7 to group 36
+[    6.024881] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb8 to group 37
+[    6.025350] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb9 to group 38
+[    6.026686] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb10 to group 39
+[    6.027192] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb11 to group 40
+[    6.027671] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb12 to group 41
+[    6.029612] [drm-dp] dp_display_init_aux_switch: cannot parse qcom,dp-aux-switch handle
+[    6.030350] register_client_adhoc:find path.src 1 dest 590
+[    6.030625] register_client_adhoc:Client handle 46 mdss_reg
+[    6.030656] register_client_adhoc:find path.src 22 dest 512
+[    6.030861] register_client_adhoc:Client handle 47 mdss_sde
+[    6.030909] [drm:sde_dbg_init:5222] evtlog_status: enable:3, panic:1, dump:2
+[    6.030927] msm_drm ae00000.qcom,mdss_mdp: bound soc:qcom,wb-display@0 (ops sde_wb_comp_ops)
+[    6.030945] dsi_panel_drv_init(3540) start
+[    6.031147] IRIS_LOG I iris_request_gpio()
+[    6.031158] IRIS_LOG E iris_request_gpio(), request for iris reset gpio failed, return -16
+[    6.031259] msm-dsi-display:[dsi_display_bind] Successfully bind display panel 'dsi_nt36672c_tianma_dphy_video_display'
+[    6.031471] msm_drm ae00000.qcom,mdss_mdp: bound soc:qcom,dsi-display (ops dsi_display_comp_ops)
+[    6.031480] msm_drm ae00000.qcom,mdss_mdp: bound ae90000.qcom,dp_display (ops dp_display_comp_ops)
+[    6.031489] msm_drm ae00000.qcom,mdss_mdp: bound af20000.qcom,sde_rscc (ops sde_rsc_comp_ops)
+[    6.031511] [drm] mapped mdp address space @000000000e76ec81
+[    6.031669] msm_drm ae00000.qcom,mdss_mdp: failed to get memory resource: vbif_nrt_phys
+[    6.031721] [drm:_sde_kms_get_splash_data:3313] splash mem num_regions:1
+[    6.031737] [drm:_sde_kms_get_splash_data:3348] splash mem for disp:1 add:9c000000 size:1700000
+[    6.032207] [drm:sde_kms_hw_init:3494] sde hardware revision:0x60020000
+[    6.033151] [drm] Created domain mdp_ns [80000000,80000000] secure=0
+[    6.034403] iommu: Adding device ae00000.qcom,mdss_mdp:qcom,smmu_sde_sec_cb to group 42
+[    6.034425] [drm] probing device qcom,smmu_sde_sec
+[    6.034432] [drm] Created domain mdp_s [80000000,80000000] secure=1
+[    6.037251] i2c i2c-6: of_i2c: modalias failure on /soc/qcom,dp_display@ae90000/qcom,ctrl-supply-entries
+[    6.037260] i2c i2c-6: Failed to create I2C device for /soc/qcom,dp_display@ae90000/qcom,ctrl-supply-entries
+[    6.037265] i2c i2c-6: of_i2c: modalias failure on /soc/qcom,dp_display@ae90000/qcom,phy-supply-entries
+[    6.037270] i2c i2c-6: Failed to create I2C device for /soc/qcom,dp_display@ae90000/qcom,phy-supply-entries
+[    6.037275] i2c i2c-6: of_i2c: modalias failure on /soc/qcom,dp_display@ae90000/qcom,core-supply-entries
+[    6.037280] i2c i2c-6: Failed to create I2C device for /soc/qcom,dp_display@ae90000/qcom,core-supply-entries
+[    6.040536] [drm-dp] dp_debug_init: Not creating debug root dir
+[    6.040589] [drm:reg_dmav1_init_sspp_op_v4] *ERROR* invalid feature map 12 for feature 31
+[    6.041551] [drm:reg_dmav1_init_sspp_op_v4] *ERROR* invalid feature map 12 for feature 31
+[    6.042354] [drm] Supports vblank timestamp caching Rev 2 (21.10.2013).
+[    6.042359] [drm] No driver support for vblank timestamp query.
+[    6.042640] [drm] Initialized msm_drm 1.2.0 20130625 for ae00000.qcom,mdss_mdp on minor 0
+[    6.042696] msm-dsi-panel:[dsi_panel_parse_topology:2973] default topology: lm: 1 comp_enc:0 intf: 1
+[    6.042742] msm-dsi-panel:[dsi_panel_parse_partial_update_caps:3063] partial update disabled as the property is not set
+[    6.042867] dsi-ctrl:[_dsi_ctrl_setup_isr] [DSI_0] IRQ 492 registered
+[    6.071155] sde_mdp_parse_dt_prop_len: <SDEROT_INFO> prop qcom,mdss-inline-rot-qos-lut : doesn't exist in device tree
+[    6.071164] sde_mdp_parse_dt_prop_len: <SDEROT_INFO> prop qcom,mdss-inline-rot-danger-lut : doesn't exist in device tree
+[    6.071168] sde_mdp_parse_dt_prop_len: <SDEROT_INFO> prop qcom,mdss-inline-rot-safe-lut : doesn't exist in device tree
+[    6.071219] register_client_adhoc:find path.src 1 dest 590
+[    6.071489] register_client_adhoc:Client handle 48 sde_reg
+[    6.071733] iommu: Adding device ae00000.qcom,mdss_rotator:qcom,smmu_rot_unsec_cb to group 43
+[    6.071771] sde_smmu_probe: <SDEROT_INFO> iommu v2 domain[0] mapping and clk register successful!
+[    6.071947] iommu: Adding device ae00000.qcom,mdss_rotator:qcom,smmu_rot_sec_cb to group 44
+[    6.071967] sde_smmu_probe: <SDEROT_INFO> iommu v2 domain[1] mapping and clk register successful!
+[    6.072043] register_client_adhoc:find path.src 25 dest 512
+[    6.072238] register_client_adhoc:Client handle 49 mdss_rotator
+[    6.072252] register_client_adhoc:find path.src 1 dest 590
+[    6.072442] register_client_adhoc:Client handle 51 mdss_rot_reg
+[    6.072738] No change in context(0==0), skip
+[    6.074979] sde_rotator ae00000.qcom,mdss_rotator: <SDEROT_INFO> SDE v4l2 rotator probe success
+[    6.075766] iommu: Adding device 62ec0000.slim:qcom,iommu_slim_ctrl_cb to group 45
+[    6.078132] input: gpio-keys as /devices/platform/soc/soc:gpio_keys/input/input2
+[    6.078428] qcom,qpnp-rtc c440000.qcom,spmi:qcom,pm6150@0:qcom,pm6150_rtc: setting system clock to 1970-01-01 00:19:19 UTC (1159)
+[    6.078707] CAM_ERR: CAM-CCI: cam_cci_assign_fops: 501 Invalid dev node:0000000021c94020 offset: 0
+[    6.099435] cma: cma_alloc(cma 0000000064195586, count 2, align 1)
+[    6.099622] cma: cma_alloc(): returned 0000000031bc0c09
+[    6.099817] lpm_levels: Cluster (L3) stats not registered
+[    6.099823] lpm_levels: register_cluster_lpm_stats()
+[    6.099828] lpm_levels: register_cluster_lpm_stats()
+[    6.102633] msm_bus_late_init: Remove handoff bw requests
+[    6.103367] regulator_proxy_consumer_remove_all: removing regulator proxy consumer requests
+[    6.103378] ALSA device list:
+[    6.103380] No soundcards found.
+[    6.103407] Warning: unable to open an initial console.
+[    6.104435] Freeing unused kernel memory: 4096K
+[    6.128870] init: init first stage started!
+[    6.128912] init: Unable to open /lib/modules, skipping module loading.
+[    6.128927] init: First stage mount skipped (recovery mode)
+[    6.129099] init: [libfs_mgr]dt_fstab: Skip disabled entry for partition vendor
+[    6.129108] init: [libfs_mgr]ReadFstabFromDt(): failed to read fstab from dt
+[    6.129148] init: [libfs_mgr]dt_fstab: Skip disabled entry for partition vendor
+[    6.129190] init: [libfs_mgr]Error parsing fs_mgr_options
+[    6.129196] init: [libfs_mgr]ReadFstabFromFile(): failed to load fstab from : '/etc/recovery.fstab'
+[    6.129203] init: [libfs_mgr]ReadDefaultFstab(): failed to find device default fstab
+[    6.129209] init: failed to read default fstab for first stage mount
+[    6.153461] init: [libfs_mgr]dt_fstab: Skip disabled entry for partition vendor
+[    6.153506] init: [libfs_mgr]Error parsing fs_mgr_options
+[    6.153512] init: [libfs_mgr]ReadFstabFromFile(): failed to load fstab from : '/etc/recovery.fstab'
+[    6.153519] init: [libfs_mgr]ReadDefaultFstab(): failed to find device default fstab
+[    6.153523] init: Could not read default fstab
+[    6.153612] init: Could not find mount entry for /system
+[    6.153620] init: Opening SELinux policy
+[    6.154186] init: Loading SELinux policy
+[    6.155739] SELinux: 8192 avtab hash slots, 28372 rules.
+[    6.159402] SELinux: 8192 avtab hash slots, 28372 rules.
+[    6.159418] SELinux:  1 users, 2 roles, 1896 types, 0 bools, 1 sens, 1024 cats
+[    6.159420] SELinux:  102 classes, 28372 rules
+[    6.160761] SELinux:  policy capability network_peer_controls=1
+[    6.160765] SELinux:  policy capability open_perms=1
+[    6.160767] SELinux:  policy capability extended_socket_class=1
+[    6.160769] SELinux:  policy capability always_check_network=0
+[    6.160770] SELinux:  policy capability cgroup_seclabel=0
+[    6.160772] SELinux:  policy capability nnp_nosuid_transition=1
+[    6.160775] SELinux:  Completing initialization.
+[    6.160776] SELinux:  Setting up existing superblocks.
+[    6.180794] audit: type=1403 audit(1159.599:2): policy loaded auid=4294967295 ses=4294967295
+[    6.181952] selinux: SELinux: Loaded file_contexts
+[    6.181956] selinux: 
+[    6.207130] init: init second stage started!
+[    6.217070] init: Using Android DT directory /proc/device-tree/firmware/android/
+[    6.218269] init: Overriding previous property 'persist.sys.usb.config':'adb' with new value 'none'
+[    6.218479] init: Couldn't load property file '/system/build.prop': open() failed: No such file or directory: No such file or directory
+[    6.218491] init: Couldn't load property file '/system_ext/etc/build.prop': open() failed: No such file or directory: No such file or directory
+[    6.218500] init: Couldn't load property file '/system_ext/default.prop': open() failed: No such file or directory: No such file or directory
+[    6.218508] init: Couldn't load property file '/system_ext/build.prop': open() failed: No such file or directory: No such file or directory
+[    6.218516] init: Couldn't load property file '/system_ext/default.prop': open() failed: No such file or directory: No such file or directory
+[    6.218523] init: Couldn't load property file '/system_ext/build.prop': open() failed: No such file or directory: No such file or directory
+[    6.218532] init: Couldn't load property file '/vendor/default.prop': open() failed: No such file or directory: No such file or directory
+[    6.271967] audit: type=1400 audit(1159.689:3): avc:  denied  { sys_nice } for  pid=510 comm="ueventd" capability=23  scontext=u:r:ueventd:s0 tcontext=u:r:ueventd:s0 tclass=capability permissive=1
+[    6.272058] ueventd: ueventd started!
+[    6.272912] selinux: SELinux: Loaded file_contexts
+[    6.272915] selinux: 
+[    6.272971] ueventd: Parsing file /system/etc/ueventd.rc...
+[    6.272997] ueventd: Added '/vendor/etc/ueventd.rc' to import list
+[    6.273002] ueventd: Added '/odm/etc/ueventd.rc' to import list
+[    6.273117] ueventd: Parsing file /vendor/etc/ueventd.rc...
+[    6.273134] ueventd: Unable to read config file '/vendor/etc/ueventd.rc': open() failed: No such file or directory
+[    6.273141] ueventd: Parsing file /odm/etc/ueventd.rc...
+[    6.273149] ueventd: Unable to read config file '/odm/etc/ueventd.rc': open() failed: No such file or directory
+[    6.286249] lxf_ontim: qcom_current
+[    6.286253] lxf_ontim: qcom_current is -253000
+[    6.288618] lxf_ontim: soc = 92, vol = 4252
+[    6.291881] power_supply bq2589x-usb: driver failed to report `status' property: -22
+[    6.291884] synth uevent: /devices/platform/soc/a8c000.i2c/i2c-5/5-006a/power_supply/bq2589x-usb: failed to send uevent
+[    6.291886] power_supply bq2589x-usb: uevent: failed to send synthetic uevent
+[    6.326145] power_supply main: driver failed to report `flash_trigger' property: -1
+[    6.326150] synth uevent: /devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-00/c440000.qcom,spmi:qcom,pm6150@0:qcom,qpnp-smb5/power_supply/main: failed to send uevent
+[    6.326152] power_supply main: uevent: failed to send synthetic uevent
+[    6.401248] audit: type=1400 audit(1159.819:4): avc:  denied  { write } for  pid=1 comm="init" name="brightness" dev="sysfs" ino=61263 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[    6.401262] audit: type=1400 audit(1159.819:5): avc:  denied  { open } for  pid=1 comm="init" path="/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/backlight/panel0-backlight/brightness" dev="sysfs" ino=61263 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[    6.407908] file system registered
+[    6.421199] audit: type=1400 audit(1159.839:6): avc:  denied  { read } for  pid=523 comm="vndservicemanag" name="vndbinder" dev="binder" ino=6 scontext=u:r:recovery:s0 tcontext=u:object_r:vndbinder_device:s0 tclass=chr_file permissive=1
+[    6.421244] audit: type=1400 audit(1159.839:7): avc:  denied  { write } for  pid=523 comm="vndservicemanag" name="vndbinder" dev="binder" ino=6 scontext=u:r:recovery:s0 tcontext=u:object_r:vndbinder_device:s0 tclass=chr_file permissive=1
+[    6.421272] audit: type=1400 audit(1159.839:8): avc:  denied  { open } for  pid=523 comm="vndservicemanag" path="/dev/binderfs/vndbinder" dev="binder" ino=6 scontext=u:r:recovery:s0 tcontext=u:object_r:vndbinder_device:s0 tclass=chr_file permissive=1
+[    6.421341] audit: type=1400 audit(1159.839:9): avc:  denied  { ioctl } for  pid=523 comm="vndservicemanag" path="/dev/binderfs/vndbinder" dev="binder" ino=6 ioctlcmd=0x6209 scontext=u:r:recovery:s0 tcontext=u:object_r:vndbinder_device:s0 tclass=chr_file permissive=1
+[    6.421344] binder: 523:523 ioctl 40046210 7ff63154b4 returned -22
+[    6.421640] audit: type=1400 audit(1159.839:10): avc:  denied  { map } for  pid=523 comm="vndservicemanag" path="/dev/binderfs/vndbinder" dev="binder" ino=6 scontext=u:r:recovery:s0 tcontext=u:object_r:vndbinder_device:s0 tclass=chr_file permissive=1
+[    6.422344] audit: type=1400 audit(1159.839:11): avc:  denied  { create } for  pid=523 comm="vndservicemanag" scontext=u:r:recovery:s0 tcontext=u:r:recovery:s0 tclass=netlink_selinux_socket permissive=1
+[    6.448615] binder: 522:522 ioctl 40046210 7fef271654 returned -22
+[    6.482431] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[    6.482555] aw8697x_ram_loaded enter
+[    6.482561] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[    6.482567] aw8697x_ram_loaded:start hrtimer:load_cont1
+[    6.491796] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[    6.491915] aw8697_ram_loaded enter
+[    6.491921] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[    6.491927] aw8697_ram_loaded:start hrtimer:load_cont1
+[    6.515456] power_supply main: driver failed to report `flash_trigger' property: -1
+[    6.528970] EXT4-fs (dm-0): mounted filesystem without journal. Opts: 
+[    6.539828] EXT4-fs (dm-1): mounted filesystem without journal. Opts: 
+[    6.552089] EXT4-fs (dm-3): mounted filesystem without journal. Opts: 
+[    6.563357] EXT4-fs (dm-2): mounted filesystem without journal. Opts: 
+[    6.582123] ontim_hwinfo_debug_core: loading out-of-tree module taints kernel.
+[    6.594126] nvt_touch_i2c: no symbol version for ontim_dev_debug_file_exist
+[    6.596002] [NVT-ts] nvt_driver_init 1904: start
+[    6.596334] [NVT-ts] nvt_ts_probe 1220: start, addr:0x62
+[    6.596346] [NVT-ts] nvt_parse_dt 781: novatek,irq-gpio=9
+[    6.610054] [NVT-ts] nvt_bootloader_reset 264: start
+[    6.660075] [NVT-ts] nvt_bootloader_reset 274: end
+[    6.710587] [NVT-ts] nvt_ts_check_chip_ver_trim 1162: buf[1]=0x0C, buf[2]=0x00, buf[3]=0x00, buf[4]=0x72, buf[5]=0x66, buf[6]=0x03
+[    6.710593] [NVT-ts] nvt_ts_check_chip_ver_trim 1188: This is NVT touch IC
+[    6.710597] [NVT-ts] nvt_bootloader_reset 264: start
+[    6.760087] [NVT-ts] nvt_bootloader_reset 274: end
+[    6.782013] [NVT-ts] nvt_read_pid 416: PID=11A0
+[    6.782020] nvt_get_fw_info(475) ts->fw_ver:0x09 end
+[    6.782331] input: NVTCapacitiveTouchScreen as /devices/virtual/input/input3
+[    6.782396] [NVT-ts] nvt_ts_probe 1344: int_trigger_type=1
+[    6.782979] [NVT-ts] nvt_irq_enable 132: enable=0, desc->depth=1
+[    6.782984] [NVT-ts] nvt_ts_probe 1353: request irq 235 succeed
+[    6.782989] this direction is not exist 
+[    6.783084] [NVT-ts] nvt_get_i2c_info 40: ILI cmdline Read 1321 bytes, cmdline_info:rcupdate.rcu_expedited=1 rcu_nocbs=0-7 console=ttyMSM0,115200n8 androidboot.hardware=qcom androidboot.console=ttyMSM0 androidboot.memcg=1 lpm_levels.sleep_disabled=1 video=vfb:640x400,bpp=32,memsize=3072000 msm_rtb.filter=0x237 service_locator.enable=1 swiotlb=1 androidboot.usbcontroller=a600000.dwc3 androidboot.selinux=permissive earlycon=msm_geni_serial,0xa88000 loop.max_part=7 buildvariant=user buildvariant=eng androidboot.verifiedbootstate=orange androidboot.keymaster=1 androidboot.vbmeta.device=PARTUUID=29614738-ca79-74f9-b4a1-719b3f031cb4 androidboot.vbmeta.avb_version=1.0 androidboot.vbmeta.device_state=unlocked androidboot.vbmeta.hash_alg=sha256 androidboot.vbmeta.size=7424 androidboot.vbmeta.digest=85d238b2856e52b2587ba8910d1fa852abdc08042329bd238b1ace95dd596868 androidboot.vbmeta.invalidate_on_error=yes androidboot.veritymode=enforcing androidboot.bootdevice=1d84000.ufshc androidboot.fstab_suff
+[    6.783109] [NVT-ts] nvt_get_i2c_info 46: nvt_get_i2c_info  dsi_display0=dsi_nt36672c_tianma_dphy_video_display: androidboot.slot_suffix=_a rootwait ro init=/init androidboot.dtbo_idx=4 androidboot.dtb_idx=9 androidboot.secureboot=true androidboot.securefuse=true androidboot.securerpmb=true androidboot.psn=8S007203H004ZN6011C008L\x0a
+[    6.783117] [NVT-ts] nvt_get_i2c_info 56: Get novtek devices info ok
+[    6.783293] [NVT-ts] nvt_ts_probe 1382: NVT_TOUCH_ESD_PROTECT is 0
+[    6.783303] [NVT-ts] nvt_flash_proc_init 628: Succeeded!
+[    6.783307] [NVT-ts] nvt_flash_proc_init 631: ============================================================
+[    6.783312] [NVT-ts] nvt_flash_proc_init 632: Create /proc/NVTflash
+[    6.783316] [NVT-ts] nvt_flash_proc_init 633: ============================================================
+[    6.783324] [NVT-ts] nvt_extra_proc_init 530: create proc/nvt_fw_version Succeeded!
+[    6.783330] [NVT-ts] nvt_extra_proc_init 538: create proc/nvt_baseline Succeeded!
+[    6.783335] [NVT-ts] nvt_extra_proc_init 546: create proc/nvt_raw Succeeded!
+[    6.783341] [NVT-ts] nvt_extra_proc_init 554: create proc/nvt_diff Succeeded!
+[    6.783354] [NVT-ts] nvt_mp_proc_init 1611: create /proc/nvt_selftest Succeeded!
+[    6.783359] [NVT-ts] nvt_ts_probe 1448: end
+[    6.783372] [NVT-ts] nvt_irq_enable 132: enable=1, desc->depth=0
+[    6.783491] [NVT-ts] nvt_driver_init 1912: finished
+[    6.930516] adc_drm_notifier_callback  event=2, blank=0
+[    6.934897] firmware iris6.fw: _request_firmware_load: firmware state wait timeout: rc = -2
+[    6.934986] IRIS_LOG E _iris_request_firmware(), failed to request firmware: iris6.fw, rc: -11
+[    6.934992] IRIS_LOG E iris_parse_lut_cmds(), failed to request iris6.fw, do not load other FWs
+[    6.934997] IRIS_LOG I iris_parse_lut_cmds(), load firmware fail, state 0x0
+[    6.935004] IRIS_LOG I iris_alloc_seq_space(), dtsi cmd count: 309, lut cmd count: 0
+[    6.935221] IRIS_LOG I iris_alloc_seq_space()2946, alloc 00000000e1f524cc
+[    6.935282] IRIS_LOG I iris_alloc_seq_space()2957, alloc 00000000fdb082a2
+[    6.935287] IRIS_LOG W iris_pq_parameter_init(), doesn't parse iris param
+[    6.935292] IRIS_LOG I iris_alloc_update_ipopt_space(), ip opt count: 306
+[    6.935297] IRIS_LOG I iris_alloc_update_ipopt_space(), alloc 000000007b598522
+[    6.935397] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[    6.935611] sde_backlight_device_update_status(113) set_backlight, power_status:0,brightness:200, bl_lvl:2980,brightness_deping:0
+[    6.935620] adc_drm_notifier_callback event=1
+[    6.935627] [NVT-ts] nvt_drm_notifier_callback 1808: event=1, *blank=0
+[    6.935632] [NVT-ts] nvt_ts_resume 1746: Touch is already resume
+[    6.950754] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[    6.960130] power_supply main: driver failed to report `flash_trigger' property: -1
+[    6.970931] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[    7.000145] at ontim_bq2589x_set_charger_current line 1336 chg_current=350
+[    7.000561] at bq2589x_thermal_callback line 1762 temp=21870 ret.intval=4 charger_current=350 voltage=4400 line_lmit_current=350
+[    7.009662] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[    7.020238] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.020243] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.020368] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.020370] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.020546] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.020549] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.020672] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.020674] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.025214] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.025219] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.025341] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.025343] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.025505] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.025507] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.025627] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.025629] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.033409] EXT4-fs (dm-0): couldn't mount RDWR because of unsupported optional features (4000)
+[    7.033578] EXT4-fs (dm-0): couldn't mount RDWR because of unsupported optional features (4000)
+[    7.040846] EXT4-fs (dm-3): couldn't mount RDWR because of unsupported optional features (4000)
+[    7.041096] EXT4-fs (dm-3): couldn't mount RDWR because of unsupported optional features (4000)
+[    7.045529] sde_connector_backlight_set_work, time taken: 105ms
+[    7.053092] EXT4-fs (dm-0): mounted filesystem without journal. Opts: 
+[    7.064518] EXT4-fs (dm-1): mounted filesystem without journal. Opts: 
+[    7.075346] EXT4-fs (dm-3): mounted filesystem without journal. Opts: 
+[    7.085412] EXT4-fs (dm-2): mounted filesystem without journal. Opts: 
+[    7.094541] EXT4-fs (sda11): mounted filesystem with ordered data mode. Opts: 
+[    7.102257] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.102269] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.102431] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.102438] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.102681] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.102688] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.102847] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.102852] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.110343] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.110354] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.110518] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.110524] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.110773] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.110780] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.110935] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.110940] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.475930] binder: 524:553 ioctl 40046210 7199d765a4 returned -22
+[    7.493872] EXT4-fs (dm-0): mounted filesystem without journal. Opts: 
+[    7.502231] EXT4-fs (dm-1): mounted filesystem without journal. Opts: 
+[    7.510993] EXT4-fs (dm-3): mounted filesystem without journal. Opts: 
+[    7.518963] EXT4-fs (dm-2): mounted filesystem without journal. Opts: 
+[    7.520076] aw8697_ram_work_routine enter
+[    7.520088] aw8697x_ram_work_routine enter
+[    7.523192] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[    7.523330] aw8697_ram_loaded enter
+[    7.523336] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[    7.523342] aw8697_ram_loaded:start hrtimer:load_cont2
+[    7.524205] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[    7.524278] aw8697x_ram_loaded enter
+[    7.524284] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[    7.524289] aw8697x_ram_loaded:start hrtimer:load_cont2
+[    7.525130] EXT4-fs (sda11): mounted filesystem with ordered data mode. Opts: 
+[    7.530615] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.530619] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.530740] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.530742] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.530903] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.530905] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.531024] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.531026] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.535758] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.535762] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.535883] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.535885] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.536035] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.536037] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.536155] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.536157] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.542927] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.542932] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.543052] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.543054] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.543205] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.543207] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.543326] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.543328] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.549942] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.549946] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.550074] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.550076] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.550230] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.550232] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.550351] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.550353] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.554807] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.554811] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.554930] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.554932] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.555081] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.555084] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.555202] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.555203] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.559629] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.559632] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.559759] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.559761] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.559910] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x2046bd0c)
+[    7.559912] F2FS-fs (sda14): Can't find valid F2FS filesystem in 1th superblock
+[    7.560041] F2FS-fs (sda14): Magic Mismatch, valid(0xf2f52010) - read(0x659dc94b)
+[    7.560042] F2FS-fs (sda14): Can't find valid F2FS filesystem in 2th superblock
+[    7.571083] EXT4-fs (dm-0): couldn't mount RDWR because of unsupported optional features (4000)
+[    7.571243] EXT4-fs (dm-0): couldn't mount RDWR because of unsupported optional features (4000)
+[    7.579349] EXT4-fs (dm-0): couldn't mount RDWR because of unsupported optional features (4000)
+[    7.579564] EXT4-fs (dm-0): couldn't mount RDWR because of unsupported optional features (4000)
+[    7.601613] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[    8.000048] of_batterydata_get_best_profile: 4908262_Ontim_Q7203_3500mAH_averaged_MasterSlave_Dec24th2020 found
+[    8.481275] healthd: Unknown power supply type 'BMS'
+[    8.481445] healthd: Unknown power supply type 'BMS'
+[    8.481512] healthd: Unknown power supply type 'Main'
+[    8.481703] healthd: batteryCapacityLevelPath not found
+[    8.560094] aw8697x_ram_work_routine enter
+[    8.560103] aw8697_ram_work_routine enter
+[    8.564376] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[    8.564455] aw8697x_ram_loaded enter
+[    8.564460] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[    8.564465] aw8697x_ram_loaded:start hrtimer:load_cont3
+[    8.567811] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[    8.567900] aw8697_ram_loaded enter
+[    8.567906] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[    8.567911] aw8697_ram_loaded:start hrtimer:load_cont3
+[    8.680693] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[    9.320744] bq27426- fg_dump_registers: Reg[00] = 0x0202
+[    9.340739] bq27426- fg_dump_registers: Reg[02] = 0x0B95
+[    9.360747] bq27426- fg_dump_registers: Reg[04] = 0x107E
+[    9.380742] bq27426- fg_dump_registers: Reg[06] = 0x01C8
+[    9.394181] aw8697_duration_store: 2962, rc:1, aw_data:80
+[    9.395309] aw8697_activate_store: value=1
+[    9.395312] aw8697_op_clean_status enter
+[    9.395314] aw8697x_op_clean_status enter
+[    9.396958] aw8697_haptic_upload_lra f0_cali_lra=0
+[    9.397084] aw8697x_haptic_upload_lra f0_cali_lra=0
+[    9.400767] bq27426- fg_dump_registers: Reg[08] = 0x0C25
+[    9.420199] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[    9.420722] bq27426- fg_dump_registers: Reg[0A] = 0x0D40
+[    9.440693] bq27426- fg_dump_registers: Reg[0C] = 0x0BB9
+[    9.460696] bq27426- fg_dump_registers: Reg[0E] = 0x0CD4
+[    9.480694] bq27426- fg_dump_registers: Reg[10] = 0x00F0
+[    9.500753] bq27426- fg_dump_registers: Reg[16] = 0x0E11
+[    9.520746] bq27426- fg_dump_registers: Reg[18] = 0x03F5
+[    9.540825] bq27426- fg_dump_registers: Reg[1A] = 0x0778
+[    9.546658] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[    9.555152] aw8697_haptic_upload_lra f0_cali_lra=0
+[    9.557826] aw8697x_haptic_upload_lra f0_cali_lra=0
+[    9.560759] bq27426- fg_dump_registers: Reg[1C] = 0x005C
+[    9.580735] bq27426- fg_dump_registers: Reg[1E] = 0x0B95
+[    9.600065] aw8697_ram_work_routine enter
+[    9.600075] aw8697x_ram_work_routine enter
+[    9.600709] bq27426- fg_dump_registers: Reg[20] = 0x0063
+[    9.604271] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[    9.604347] aw8697_ram_loaded enter
+[    9.604352] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[    9.604358] aw8697_ram_loaded:start hrtimer:load_cont4
+[    9.608309] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[    9.608446] aw8697x_ram_loaded enter
+[    9.608452] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[    9.608458] aw8697x_ram_loaded:start hrtimer:load_cont4
+[    9.614039] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[    9.620724] bq27426- fg_dump_registers: Reg[28] = 0x0BB9
+[    9.640722] bq27426- fg_dump_registers: Reg[2A] = 0x0BB9
+[    9.660734] bq27426- fg_dump_registers: Reg[2C] = 0x0CD4
+[    9.680634] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[    9.680732] bq27426- fg_dump_registers: Reg[2E] = 0x0CD4
+[    9.700720] bq27426- fg_dump_registers: Reg[30] = 0x005C
+[    9.720735] bq27426- fg_dump_registers: Reg[66] = 0x07A0
+[    9.740716] bq27426- fg_dump_registers: Reg[68] = 0x0270
+[    9.747102] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[    9.760755] bq27426- fg_dump_registers: Reg[6C] = 0x0000
+[    9.780728] bq27426- fg_dump_registers: Reg[6E] = 0x0124
+[    9.800721] bq27426- fg_dump_registers: Reg[70] = 0x3CD7
+[    9.800727] bq27426- fg_irq_thread: itpor=0, cfg_mode = 0, seal_state=2, batt_present=1
+[    9.802503] lxf_ontim: soc = 92, vol = 4222
+[    9.805097] bq27426- fg_irq_thread: RSOC:92, Volt:4222, Current:240, Temperature:235
+[    9.808214] lxf_ontim: qcom_current
+[    9.808220] lxf_ontim: qcom_current is -270000
+[    9.810696] lxf_ontim: soc = 92, vol = 4222
+[    9.814065] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[    9.880435] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[    9.947070] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   10.013651] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   10.080693] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   10.147179] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   10.213737] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   10.280492] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   10.347144] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   10.413775] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   10.480428] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   10.486521] healthd: Unknown power supply type 'BMS'
+[   10.486647] healthd: Unknown power supply type 'BMS'
+[   10.486700] healthd: Unknown power supply type 'Main'
+[   10.486840] healthd: batteryCapacityLevelPath not found
+[   10.547413] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   10.563102] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   10.564268] aw8697_activate_store: value=1
+[   10.564271] aw8697_op_clean_status enter
+[   10.564273] aw8697x_op_clean_status enter
+[   10.565851] aw8697_haptic_upload_lra f0_cali_lra=0
+[   10.565976] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   10.620337] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   10.640067] aw8697x_ram_work_routine enter
+[   10.640082] aw8697_ram_work_routine enter
+[   10.644387] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   10.644474] aw8697x_ram_loaded enter
+[   10.644479] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[   10.644485] aw8697x_ram_loaded:start hrtimer:load_cont5
+[   10.648020] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   10.648171] aw8697_ram_loaded enter
+[   10.648177] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[   10.648183] aw8697_ram_loaded:start hrtimer:load_cont5
+[   10.649620] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   10.724295] aw8697_haptic_upload_lra f0_cali_lra=0
+[   10.726960] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   11.360086] lxf_ontim: power_supply_changed
+[   11.362734] lxf_ontim: soc = 92, vol = 4228
+[   11.364542] lxf_ontim: soc = 92, vol = 4228
+[   11.367583] lxf_ontim: qcom_current
+[   11.367588] lxf_ontim: qcom_current is -270000
+[   11.370068] lxf_ontim: soc = 92, vol = 4228
+[   11.416655] init: starting service 'adbd'...
+[   11.417207] init: Created socket '/dev/socket/adbd', mode 660, user 1000, group 1000
+[   11.457473] read descriptors
+[   11.457553] read strings
+[   11.458289] init: processing action (sys.usb.config=adb && sys.usb.configfs=1 && sys.usb.ffs.ready=1) from (/system/etc/init/hw/init.rc:201)
+[   11.463573] android_work: did not send uevent (0 0 0000000000000000)
+[   11.502912] kauditd_printk_skb: 517 callbacks suppressed
+[   11.502915] audit: type=1400 audit(1164.919:529): avc:  denied  { read } for  pid=524 comm="recovery" name="activate" dev="sysfs" ino=51874 scontext=u:r:recovery:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   11.502931] audit: type=1400 audit(1164.919:530): avc:  denied  { open } for  pid=524 comm="recovery" path="/sys/devices/platform/soc/888000.i2c/i2c-2/2-005a/leds/vibrator/activate" dev="sysfs" ino=51874 scontext=u:r:recovery:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   11.502938] audit: type=1400 audit(1164.919:531): avc:  denied  { write } for  pid=524 comm="recovery" name="duration" dev="sysfs" ino=51869 scontext=u:r:recovery:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   11.502942] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   11.502948] audit: type=1400 audit(1164.919:532): avc:  denied  { getattr } for  pid=524 comm="recovery" path="/sys/devices/platform/soc/888000.i2c/i2c-2/2-005a/leds/vibrator/duration" dev="sysfs" ino=51869 scontext=u:r:recovery:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   11.504079] aw8697_activate_store: value=1
+[   11.504083] aw8697_op_clean_status enter
+[   11.504084] aw8697x_op_clean_status enter
+[   11.505661] aw8697_haptic_upload_lra f0_cali_lra=0
+[   11.505786] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   11.515614] msm-dwc3 a600000.ssusb: Avail curr from USB = 100
+[   11.528896] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   11.621521] android_work: sent uevent USB_STATE=CONNECTED
+[   11.624456] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   11.644483] configfs-gadget gadget: super-speed config #1: b
+[   11.644608] msm-dwc3 a600000.ssusb: Avail curr from USB = 900
+[   11.644906] android_work: sent uevent USB_STATE=CONFIGURED
+[   11.663562] aw8697_haptic_upload_lra f0_cali_lra=0
+[   11.666258] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   11.680083] aw8697_ram_work_routine enter
+[   11.680092] aw8697x_ram_work_routine enter
+[   11.683966] ueventd: firmware: loading 'aw8697_haptic.bin' for '/devices/platform/soc/888000.i2c/i2c-2/2-005a/firmware/aw8697_haptic.bin'
+[   11.684364] ueventd: firmware: could not find firmware for aw8697_haptic.bin
+[   11.684381] ueventd: firmware: attempted /etc/firmware/aw8697_haptic.bin, open failed: No such file or directory
+[   11.684394] ueventd: firmware: attempted /odm/firmware/aw8697_haptic.bin, open failed: No such file or directory
+[   11.684407] ueventd: firmware: attempted /vendor/firmware/aw8697_haptic.bin, open failed: No such file or directory
+[   11.684419] ueventd: firmware: attempted /firmware/image/aw8697_haptic.bin, open failed: No such file or directory
+[   11.684466] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   11.684484] ueventd: loading /devices/platform/soc/888000.i2c/i2c-2/2-005a/firmware/aw8697_haptic.bin took 0ms
+[   11.684540] aw8697_ram_loaded enter
+[   11.684545] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[   11.684552] aw8697_ram_loaded:start hrtimer:load_cont6
+[   11.687396] ueventd: firmware: loading 'aw8697x_haptic.bin' for '/devices/platform/soc/890000.i2c/i2c-3/3-005a/firmware/aw8697x_haptic.bin'
+[   11.687791] ueventd: firmware: could not find firmware for aw8697x_haptic.bin
+[   11.687808] ueventd: firmware: attempted /etc/firmware/aw8697x_haptic.bin, open failed: No such file or directory
+[   11.687869] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   11.687955] aw8697x_ram_loaded enter
+[   11.687961] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[   11.687967] aw8697x_ram_loaded:start hrtimer:load_cont6
+[   11.729062] power_supply main: driver failed to report `flash_trigger' property: -1
+[   11.877508] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   11.878391] aw8697_activate_store: value=1
+[   11.878393] aw8697_op_clean_status enter
+[   11.878395] aw8697x_op_clean_status enter
+[   11.879998] aw8697_haptic_upload_lra f0_cali_lra=0
+[   11.880122] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   11.923911] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   11.990557] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   12.038829] aw8697_haptic_upload_lra f0_cali_lra=0
+[   12.041500] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   12.491474] healthd: Unknown power supply type 'BMS'
+[   12.491595] healthd: Unknown power supply type 'BMS'
+[   12.492031] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   12.642466] lxf_ontim: soc = 92, vol = 4228
+[   12.720093] aw8697x_ram_work_routine enter
+[   12.720102] aw8697_ram_work_routine enter
+[   12.724766] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   12.724845] aw8697x_ram_loaded enter
+[   12.724850] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[   12.724856] aw8697x_ram_loaded:start hrtimer:load_cont7
+[   12.728266] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   12.728357] aw8697_ram_loaded enter
+[   12.728363] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[   12.728369] aw8697_ram_loaded:start hrtimer:load_cont7
+[   12.810891] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   12.812202] aw8697_activate_store: value=1
+[   12.812211] aw8697_op_clean_status enter
+[   12.812215] aw8697x_op_clean_status enter
+[   12.813984] aw8697_haptic_upload_lra f0_cali_lra=0
+[   12.814129] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   12.852655] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   12.949478] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   12.971539] aw8697_haptic_upload_lra f0_cali_lra=0
+[   12.974274] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   13.069336] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   13.070223] aw8697_activate_store: value=1
+[   13.070227] aw8697_op_clean_status enter
+[   13.070228] aw8697x_op_clean_status enter
+[   13.071793] aw8697_haptic_upload_lra f0_cali_lra=0
+[   13.071915] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   13.116119] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   13.216923] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   13.230594] aw8697_haptic_upload_lra f0_cali_lra=0
+[   13.233267] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   13.294023] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   13.294902] aw8697_activate_store: value=1
+[   13.294905] aw8697_op_clean_status enter
+[   13.294907] aw8697x_op_clean_status enter
+[   13.296505] aw8697_haptic_upload_lra f0_cali_lra=0
+[   13.296627] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   13.320959] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   13.416654] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   13.455063] aw8697_haptic_upload_lra f0_cali_lra=0
+[   13.457757] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   13.485996] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   13.486876] aw8697_activate_store: value=1
+[   13.486879] aw8697_op_clean_status enter
+[   13.486881] aw8697x_op_clean_status enter
+[   13.488446] aw8697_haptic_upload_lra f0_cali_lra=0
+[   13.488567] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   13.518317] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   13.616225] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   13.647304] aw8697_haptic_upload_lra f0_cali_lra=0
+[   13.649977] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   13.677372] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   13.678252] aw8697_activate_store: value=1
+[   13.678255] aw8697_op_clean_status enter
+[   13.678257] aw8697x_op_clean_status enter
+[   13.679843] aw8697_haptic_upload_lra f0_cali_lra=0
+[   13.679965] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   13.716335] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   13.760057] aw8697_ram_work_routine enter
+[   13.760068] aw8697x_ram_work_routine enter
+[   13.765155] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   13.765284] aw8697_ram_loaded enter
+[   13.765290] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[   13.765298] aw8697_ram_loaded:start hrtimer:load_cont8
+[   13.769097] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   13.769199] aw8697x_ram_loaded enter
+[   13.769205] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[   13.769212] aw8697x_ram_loaded:start hrtimer:load_cont8
+[   13.783148] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   13.838730] aw8697_haptic_upload_lra f0_cali_lra=0
+[   13.841404] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   14.302904] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   14.304018] aw8697_activate_store: value=1
+[   14.304021] aw8697_op_clean_status enter
+[   14.304023] aw8697x_op_clean_status enter
+[   14.305586] aw8697_haptic_upload_lra f0_cali_lra=0
+[   14.305707] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   14.351358] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   14.372699] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   14.463445] aw8697_haptic_upload_lra f0_cali_lra=0
+[   14.466135] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   14.496385] healthd: Unknown power supply type 'BMS'
+[   14.496506] healthd: Unknown power supply type 'BMS'
+[   14.496557] healthd: Unknown power supply type 'Main'
+[   14.496693] healthd: batteryCapacityLevelPath not found
+[   14.496914] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   14.800065] aw8697x_ram_work_routine enter
+[   14.800077] aw8697_ram_work_routine enter
+[   14.804422] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   14.804499] aw8697x_ram_loaded enter
+[   14.804504] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[   14.804510] aw8697x_ram_loaded:start hrtimer:load_cont9
+[   14.807908] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   14.807999] aw8697_ram_loaded enter
+[   14.808005] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[   14.808012] aw8697_ram_loaded:start hrtimer:load_cont9
+[   15.840099] aw8697_ram_work_routine enter
+[   15.840114] aw8697x_ram_work_routine enter
+[   15.844257] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   15.844334] aw8697_ram_loaded enter
+[   15.844339] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[   15.844345] aw8697_ram_loaded:start hrtimer:load_cont10
+[   15.847717] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   15.847809] aw8697x_ram_loaded enter
+[   15.847815] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[   15.847821] aw8697x_ram_loaded:start hrtimer:load_cont10
+[   16.500293] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   16.501222] healthd: Unknown power supply type 'BMS'
+[   16.501341] healthd: Unknown power supply type 'BMS'
+[   16.501392] healthd: Unknown power supply type 'Main'
+[   16.501527] healthd: batteryCapacityLevelPath not found
+[   16.880085] aw8697x_ram_work_routine enter
+[   16.880095] aw8697_ram_work_routine enter
+[   16.884174] ueventd: firmware: loading 'aw8697x_haptic.bin' for '/devices/platform/soc/890000.i2c/i2c-3/3-005a/firmware/aw8697x_haptic.bin'
+[   16.884521] ueventd: firmware: could not find firmware for aw8697x_haptic.bin
+[   16.884539] ueventd: firmware: attempted /etc/firmware/aw8697x_haptic.bin, open failed: No such file or directory
+[   16.884552] ueventd: firmware: attempted /odm/firmware/aw8697x_haptic.bin, open failed: No such file or directory
+[   16.884565] ueventd: firmware: attempted /vendor/firmware/aw8697x_haptic.bin, open failed: No such file or directory
+[   16.884577] ueventd: firmware: attempted /firmware/image/aw8697x_haptic.bin, open failed: No such file or directory
+[   16.884623] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   16.884641] ueventd: loading /devices/platform/soc/890000.i2c/i2c-3/3-005a/firmware/aw8697x_haptic.bin took 0ms
+[   16.884699] aw8697x_ram_loaded enter
+[   16.884705] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[   16.884710] aw8697x_ram_loaded:start hrtimer:load_cont11
+[   16.887641] ueventd: firmware: loading 'aw8697_haptic.bin' for '/devices/platform/soc/888000.i2c/i2c-2/2-005a/firmware/aw8697_haptic.bin'
+[   16.888031] ueventd: firmware: could not find firmware for aw8697_haptic.bin
+[   16.888047] ueventd: firmware: attempted /etc/firmware/aw8697_haptic.bin, open failed: No such file or directory
+[   16.888108] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   16.888198] aw8697_ram_loaded enter
+[   16.888203] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[   16.888209] aw8697_ram_loaded:start hrtimer:load_cont11
+[   17.920109] aw8697_ram_work_routine enter
+[   17.920121] aw8697x_ram_work_routine enter
+[   17.924516] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   17.924595] aw8697_ram_loaded enter
+[   17.924601] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[   17.924606] aw8697_ram_loaded:start hrtimer:load_cont12
+[   17.927994] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   17.928086] aw8697x_ram_loaded enter
+[   17.928092] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[   17.928098] aw8697x_ram_loaded:start hrtimer:load_cont12
+[   18.505222] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   18.506140] healthd: Unknown power supply type 'BMS'
+[   18.506259] healthd: Unknown power supply type 'BMS'
+[   18.544647] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   18.545923] aw8697_activate_store: value=1
+[   18.545932] aw8697_op_clean_status enter
+[   18.545936] aw8697x_op_clean_status enter
+[   18.547680] aw8697_haptic_upload_lra f0_cali_lra=0
+[   18.547814] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   18.586728] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   18.617169] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   18.705058] aw8697_haptic_upload_lra f0_cali_lra=0
+[   18.707753] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   18.960060] aw8697x_ram_work_routine enter
+[   18.960071] aw8697_ram_work_routine enter
+[   18.964213] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   18.964292] aw8697x_ram_loaded enter
+[   18.964298] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[   18.964304] aw8697x_ram_loaded:start hrtimer:load_cont13
+[   18.967666] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   18.967758] aw8697_ram_loaded enter
+[   18.967764] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[   18.967770] aw8697_ram_loaded:start hrtimer:load_cont13
+[   20.000107] aw8697_ram_work_routine enter
+[   20.000120] aw8697x_ram_work_routine enter
+[   20.004276] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   20.004354] aw8697_ram_loaded enter
+[   20.004359] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[   20.004365] aw8697_ram_loaded:start hrtimer:load_cont14
+[   20.007709] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   20.007803] aw8697x_ram_loaded enter
+[   20.007808] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[   20.007814] aw8697x_ram_loaded:start hrtimer:load_cont14
+[   20.511079] healthd: Unknown power supply type 'BMS'
+[   20.511202] healthd: Unknown power supply type 'BMS'
+[   20.511253] healthd: Unknown power supply type 'Main'
+[   20.511389] healthd: batteryCapacityLevelPath not found
+[   20.511611] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   20.819777] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   20.820912] aw8697_activate_store: value=1
+[   20.820915] aw8697_op_clean_status enter
+[   20.820917] aw8697x_op_clean_status enter
+[   20.822483] aw8697_haptic_upload_lra f0_cali_lra=0
+[   20.822605] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   20.859337] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   20.931326] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   20.960061] [NVT-ts] update_firmware_request 75: filename is novatek_ts_fw.bin
+[   20.964870] [NVT-ts] nvt_get_fw_need_write_size 51: fw_need_write_size = 131072(0x20000)
+[   20.981438] aw8697_haptic_upload_lra f0_cali_lra=0
+[   20.984103] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   21.030043] [NVT-ts] Resume_PD 206: Resume PD OK
+[   21.040059] aw8697x_ram_work_routine enter
+[   21.040067] aw8697_ram_work_routine enter
+[   21.044707] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   21.044785] aw8697x_ram_loaded enter
+[   21.044791] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[   21.044796] aw8697x_ram_loaded:start hrtimer:load_cont15
+[   21.048226] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   21.048303] aw8697_ram_loaded enter
+[   21.048308] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[   21.048314] aw8697_ram_loaded:start hrtimer:load_cont15
+[   21.210626] [NVT-ts] Check_CheckSum 303: firmware checksum match
+[   21.260281] [NVT-ts] Init_BootLoader 355: Init OK 
+[   21.330042] [NVT-ts] Resume_PD 206: Resume PD OK
+[   21.410372] [NVT-ts] nvt_check_flash_end_flag 970: nvt_end_flag=NVT (4E 56 54)
+[   21.410379] [NVT-ts] nvt_bootloader_reset 264: start
+[   21.460081] [NVT-ts] nvt_bootloader_reset 274: end
+[   21.600079] lxf_ontim: power_supply_changed
+[   21.602748] lxf_ontim: soc = 92, vol = 4245
+[   21.604517] lxf_ontim: soc = 92, vol = 4245
+[   21.607564] lxf_ontim: qcom_current
+[   21.607569] lxf_ontim: qcom_current is 252000
+[   21.607573] lxf_ontim: set the ti charger term current to 64mA
+[   21.610192] lxf_ontim: soc = 92, vol = 4245
+[   22.080094] aw8697_ram_work_routine enter
+[   22.080106] aw8697x_ram_work_routine enter
+[   22.083566] ueventd: firmware: loading 'aw8697_haptic.bin' for '/devices/platform/soc/888000.i2c/i2c-2/2-005a/firmware/aw8697_haptic.bin'
+[   22.083929] ueventd: firmware: could not find firmware for aw8697_haptic.bin
+[   22.083946] ueventd: firmware: attempted /etc/firmware/aw8697_haptic.bin, open failed: No such file or directory
+[   22.083959] ueventd: firmware: attempted /odm/firmware/aw8697_haptic.bin, open failed: No such file or directory
+[   22.083972] ueventd: firmware: attempted /vendor/firmware/aw8697_haptic.bin, open failed: No such file or directory
+[   22.083984] ueventd: firmware: attempted /firmware/image/aw8697_haptic.bin, open failed: No such file or directory
+[   22.084031] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   22.084050] ueventd: loading /devices/platform/soc/888000.i2c/i2c-2/2-005a/firmware/aw8697_haptic.bin took 0ms
+[   22.084107] aw8697_ram_loaded enter
+[   22.084112] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[   22.084118] aw8697_ram_loaded:start hrtimer:load_cont16
+[   22.086964] ueventd: firmware: loading 'aw8697x_haptic.bin' for '/devices/platform/soc/890000.i2c/i2c-3/3-005a/firmware/aw8697x_haptic.bin'
+[   22.087365] ueventd: firmware: could not find firmware for aw8697x_haptic.bin
+[   22.087381] ueventd: firmware: attempted /etc/firmware/aw8697x_haptic.bin, open failed: No such file or directory
+[   22.087442] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   22.087529] aw8697x_ram_loaded enter
+[   22.087534] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[   22.087540] aw8697x_ram_loaded:start hrtimer:load_cont16
+[   22.276251] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   22.277374] aw8697_activate_store: value=1
+[   22.277377] aw8697_op_clean_status enter
+[   22.277379] aw8697x_op_clean_status enter
+[   22.278949] aw8697_haptic_upload_lra f0_cali_lra=0
+[   22.279070] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   22.320094] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   22.385106] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   22.437472] aw8697_haptic_upload_lra f0_cali_lra=0
+[   22.440166] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   22.515004] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   22.515946] healthd: Unknown power supply type 'BMS'
+[   22.516063] healthd: Unknown power supply type 'BMS'
+[   22.516114] healthd: Unknown power supply type 'Main'
+[   22.516250] healthd: batteryCapacityLevelPath not found
+[   22.867470] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   22.868583] aw8697_activate_store: value=1
+[   22.868586] aw8697_op_clean_status enter
+[   22.868588] aw8697x_op_clean_status enter
+[   22.870153] aw8697_haptic_upload_lra f0_cali_lra=0
+[   22.870274] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   22.882373] lxf_ontim: soc = 92, vol = 4245
+[   22.888667] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   22.986438] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   23.029035] aw8697_haptic_upload_lra f0_cali_lra=0
+[   23.031709] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   23.120058] aw8697x_ram_work_routine enter
+[   23.120068] aw8697_ram_work_routine enter
+[   23.124534] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   23.124610] aw8697x_ram_loaded enter
+[   23.124615] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[   23.124621] aw8697x_ram_loaded:start hrtimer:load_cont17
+[   23.127980] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   23.128067] aw8697_ram_loaded enter
+[   23.128072] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[   23.128078] aw8697_ram_loaded:start hrtimer:load_cont17
+[   23.417526] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   23.418645] aw8697_activate_store: value=1
+[   23.418648] aw8697_op_clean_status enter
+[   23.418650] aw8697x_op_clean_status enter
+[   23.420229] aw8697_haptic_upload_lra f0_cali_lra=0
+[   23.420351] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   23.453314] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   23.551848] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   23.578730] aw8697_haptic_upload_lra f0_cali_lra=0
+[   23.581427] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   24.160090] aw8697_ram_work_routine enter
+[   24.160100] aw8697x_ram_work_routine enter
+[   24.164692] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   24.164772] aw8697_ram_loaded enter
+[   24.164777] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[   24.164783] aw8697_ram_loaded:start hrtimer:load_cont18
+[   24.168133] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   24.168226] aw8697x_ram_loaded enter
+[   24.168232] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[   24.168238] aw8697x_ram_loaded:start hrtimer:load_cont18
+[   24.519986] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   24.520930] healthd: Unknown power supply type 'BMS'
+[   24.521050] healthd: Unknown power supply type 'BMS'
+[   25.136466] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   25.137587] aw8697_activate_store: value=1
+[   25.137591] aw8697_op_clean_status enter
+[   25.137592] aw8697x_op_clean_status enter
+[   25.139164] aw8697_haptic_upload_lra f0_cali_lra=0
+[   25.139288] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   25.151309] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   25.200057] aw8697x_ram_work_routine enter
+[   25.200068] aw8697_ram_work_routine enter
+[   25.204482] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   25.204561] aw8697x_ram_loaded enter
+[   25.204566] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[   25.204572] aw8697x_ram_loaded:start hrtimer:load_cont19
+[   25.207952] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   25.208042] aw8697_ram_loaded enter
+[   25.208048] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[   25.208054] aw8697_ram_loaded:start hrtimer:load_cont19
+[   25.257984] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   25.297725] aw8697_haptic_upload_lra f0_cali_lra=0
+[   25.300391] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   26.240097] aw8697_ram_work_routine enter
+[   26.240109] aw8697x_ram_work_routine enter
+[   26.244081] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   26.244160] aw8697_ram_loaded enter
+[   26.244166] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[   26.244171] aw8697_ram_loaded:start hrtimer:load_cont20
+[   26.247541] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   26.247634] aw8697x_ram_loaded enter
+[   26.247639] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[   26.247646] aw8697x_ram_loaded:start hrtimer:load_cont20
+[   26.525053] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   26.525955] healthd: Unknown power supply type 'BMS'
+[   26.526074] healthd: Unknown power supply type 'BMS'
+[   26.526125] healthd: Unknown power supply type 'Main'
+[   26.526261] healthd: batteryCapacityLevelPath not found
+[   27.280091] aw8697x_ram_work_routine enter
+[   27.280101] aw8697_ram_work_routine enter
+[   27.284137] ueventd: firmware: loading 'aw8697x_haptic.bin' for '/devices/platform/soc/890000.i2c/i2c-3/3-005a/firmware/aw8697x_haptic.bin'
+[   27.284488] ueventd: firmware: could not find firmware for aw8697x_haptic.bin
+[   27.284505] ueventd: firmware: attempted /etc/firmware/aw8697x_haptic.bin, open failed: No such file or directory
+[   27.284519] ueventd: firmware: attempted /odm/firmware/aw8697x_haptic.bin, open failed: No such file or directory
+[   27.284532] ueventd: firmware: attempted /vendor/firmware/aw8697x_haptic.bin, open failed: No such file or directory
+[   27.284544] ueventd: firmware: attempted /firmware/image/aw8697x_haptic.bin, open failed: No such file or directory
+[   27.284588] firmware aw8697x_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   27.284608] ueventd: loading /devices/platform/soc/890000.i2c/i2c-3/3-005a/firmware/aw8697x_haptic.bin took 0ms
+[   27.284662] aw8697x_ram_loaded enter
+[   27.284667] aw8697x_ram_loaded: failed to read aw8697x_haptic.bin
+[   27.287535] ueventd: firmware: loading 'aw8697_haptic.bin' for '/devices/platform/soc/888000.i2c/i2c-2/2-005a/firmware/aw8697_haptic.bin'
+[   27.287922] ueventd: firmware: could not find firmware for aw8697_haptic.bin
+[   27.287938] ueventd: firmware: attempted /etc/firmware/aw8697_haptic.bin, open failed: No such file or directory
+[   27.288000] firmware aw8697_haptic.bin: _request_firmware_load: firmware state wait timeout: rc = -2
+[   27.288085] aw8697_ram_loaded enter
+[   27.288090] aw8697_ram_loaded: failed to read aw8697_haptic.bin
+[   28.529735] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   28.530644] healthd: Unknown power supply type 'BMS'
+[   28.530764] healthd: Unknown power supply type 'BMS'
+[   28.530815] healthd: Unknown power supply type 'Main'
+[   28.530952] healthd: batteryCapacityLevelPath not found
+[   28.778100] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   28.779398] aw8697_activate_store: value=1
+[   28.779406] aw8697_op_clean_status enter
+[   28.779410] aw8697x_op_clean_status enter
+[   28.781186] aw8697_haptic_upload_lra f0_cali_lra=0
+[   28.781333] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   28.816507] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   28.875570] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   28.910069] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   28.938574] aw8697_haptic_upload_lra f0_cali_lra=0
+[   28.941255] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   29.680189] power_supply main: driver failed to report `flash_trigger' property: -1
+[   30.534515] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   30.535447] healthd: Unknown power supply type 'BMS'
+[   30.535568] healthd: Unknown power supply type 'BMS'
+[   30.601131] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   31.175272] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   31.840089] lxf_ontim: power_supply_changed
+[   31.842784] lxf_ontim: soc = 92, vol = 4246
+[   31.844555] lxf_ontim: soc = 92, vol = 4246
+[   31.847602] lxf_ontim: qcom_current
+[   31.847607] lxf_ontim: qcom_current is 250000
+[   31.850090] lxf_ontim: soc = 92, vol = 4246
+[   32.539314] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   32.540390] healthd: Unknown power supply type 'BMS'
+[   32.540511] healthd: Unknown power supply type 'BMS'
+[   32.540562] healthd: Unknown power supply type 'Main'
+[   32.540700] healthd: batteryCapacityLevelPath not found
+[   32.919961] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   32.921094] aw8697_activate_store: value=1
+[   32.921098] aw8697_op_clean_status enter
+[   32.921099] aw8697x_op_clean_status enter
+[   32.922674] aw8697_haptic_upload_lra f0_cali_lra=0
+[   32.922798] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   32.938134] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   33.007488] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   33.080832] aw8697_haptic_upload_lra f0_cali_lra=0
+[   33.083524] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   33.122324] lxf_ontim: soc = 92, vol = 4246
+[   34.544267] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   34.545212] healthd: Unknown power supply type 'BMS'
+[   34.545333] healthd: Unknown power supply type 'BMS'
+[   34.545384] healthd: Unknown power supply type 'Main'
+[   34.545522] healthd: batteryCapacityLevelPath not found
+[   36.548700] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   36.549538] healthd: Unknown power supply type 'BMS'
+[   36.549656] healthd: Unknown power supply type 'BMS'
+[   38.553119] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   38.554051] healthd: Unknown power supply type 'BMS'
+[   38.554171] healthd: Unknown power supply type 'BMS'
+[   38.554222] healthd: Unknown power supply type 'Main'
+[   38.554359] healthd: batteryCapacityLevelPath not found
+[   40.557521] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   40.558375] healthd: Unknown power supply type 'BMS'
+[   40.558496] healthd: Unknown power supply type 'BMS'
+[   40.558548] healthd: Unknown power supply type 'Main'
+[   40.558687] healthd: batteryCapacityLevelPath not found
+[   41.104771] power_supply main: driver failed to report `flash_trigger' property: -1
+[   42.080059] lxf_ontim: power_supply_changed
+[   42.082809] lxf_ontim: soc = 92, vol = 4246
+[   42.084580] lxf_ontim: soc = 92, vol = 4246
+[   42.087614] lxf_ontim: qcom_current
+[   42.087619] lxf_ontim: qcom_current is 373000
+[   42.090110] lxf_ontim: soc = 92, vol = 4246
+[   42.498333] audit: type=1400 audit(1195.909:533): avc:  denied  { read } for  pid=524 comm="recovery" scontext=u:r:recovery:s0 tcontext=u:r:recovery:s0 tclass=netlink_kobject_uevent_socket permissive=1
+[   42.562371] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   42.563276] healthd: Unknown power supply type 'BMS'
+[   42.563401] healthd: Unknown power supply type 'BMS'
+[   43.362530] lxf_ontim: soc = 92, vol = 4246
+[   44.566849] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   44.567660] healthd: Unknown power supply type 'BMS'
+[   44.567780] healthd: Unknown power supply type 'BMS'
+[   44.567831] healthd: Unknown power supply type 'Main'
+[   44.567968] healthd: batteryCapacityLevelPath not found
+[   45.228535] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   45.229823] aw8697_activate_store: value=1
+[   45.229831] aw8697_op_clean_status enter
+[   45.229836] aw8697x_op_clean_status enter
+[   45.251758] aw8697_haptic_upload_lra f0_cali_lra=0
+[   45.251895] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   45.275640] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   45.409298] aw8697_haptic_upload_lra f0_cali_lra=0
+[   45.411994] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   46.571488] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   46.572362] healthd: Unknown power supply type 'BMS'
+[   46.572482] healthd: Unknown power supply type 'BMS'
+[   46.572534] healthd: Unknown power supply type 'Main'
+[   46.572669] healthd: batteryCapacityLevelPath not found
+[   46.728286] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   46.729415] aw8697_activate_store: value=1
+[   46.729419] aw8697_op_clean_status enter
+[   46.729421] aw8697x_op_clean_status enter
+[   46.731018] aw8697_haptic_upload_lra f0_cali_lra=0
+[   46.731146] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   46.750311] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   46.809861] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   46.830656] audit: type=1400 audit(1200.249:534): avc:  denied  { getattr } for  pid=524 comm="recovery" path="/linkerconfig" dev="tmpfs" ino=1340 scontext=u:r:recovery:s0 tcontext=u:object_r:linkerconfig_file:s0 tclass=dir permissive=1
+[   46.830685] audit: type=1400 audit(1200.249:535): avc:  denied  { getattr } for  pid=524 comm="recovery" path="/system/bin/init" dev="rootfs" ino=9991 scontext=u:r:recovery:s0 tcontext=u:object_r:init_exec:s0 tclass=file permissive=1
+[   46.846352] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   46.889651] aw8697_haptic_upload_lra f0_cali_lra=0
+[   46.892343] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   48.326684] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   48.360113] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   48.393161] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   48.426462] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   48.459855] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   48.493241] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   48.526471] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   48.559969] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   48.576504] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   48.577371] healthd: Unknown power supply type 'BMS'
+[   48.577490] healthd: Unknown power supply type 'BMS'
+[   48.593544] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   48.626787] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   48.659999] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   48.693467] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   48.726591] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   48.759787] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   48.793146] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   48.826448] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   48.859799] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   49.576703] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   49.610155] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   49.643356] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   49.676592] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   49.709874] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   49.743228] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   49.776511] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   49.809826] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   49.843259] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   49.876437] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   49.909763] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   50.581604] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   50.582514] healthd: Unknown power supply type 'BMS'
+[   50.582633] healthd: Unknown power supply type 'BMS'
+[   50.582683] healthd: Unknown power supply type 'Main'
+[   50.582819] healthd: batteryCapacityLevelPath not found
+[   51.260084] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   51.377750] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   51.378912] aw8697_activate_store: value=1
+[   51.378916] aw8697_op_clean_status enter
+[   51.378917] aw8697x_op_clean_status enter
+[   51.380497] aw8697_haptic_upload_lra f0_cali_lra=0
+[   51.380624] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   51.395861] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   51.539320] aw8697_haptic_upload_lra f0_cali_lra=0
+[   51.541993] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   52.320087] lxf_ontim: power_supply_changed
+[   52.322780] lxf_ontim: soc = 92, vol = 4246
+[   52.324560] lxf_ontim: soc = 92, vol = 4246
+[   52.327595] lxf_ontim: qcom_current
+[   52.327599] lxf_ontim: qcom_current is 373000
+[   52.330090] lxf_ontim: soc = 92, vol = 4246
+[   52.586457] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   52.587416] healthd: Unknown power supply type 'BMS'
+[   52.587537] healthd: Unknown power supply type 'BMS'
+[   52.587589] healthd: Unknown power supply type 'Main'
+[   52.587727] healthd: batteryCapacityLevelPath not found
+[   52.959365] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   53.036413] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   53.037560] aw8697_activate_store: value=1
+[   53.037564] aw8697_op_clean_status enter
+[   53.037566] aw8697x_op_clean_status enter
+[   53.039134] aw8697_haptic_upload_lra f0_cali_lra=0
+[   53.039256] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   53.064587] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   53.197553] aw8697_haptic_upload_lra f0_cali_lra=0
+[   53.200236] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   53.602469] lxf_ontim: soc = 92, vol = 4246
+[   54.444959] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   54.446077] aw8697_activate_store: value=1
+[   54.446080] aw8697_op_clean_status enter
+[   54.446082] aw8697x_op_clean_status enter
+[   54.447690] aw8697_haptic_upload_lra f0_cali_lra=0
+[   54.447814] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   54.463655] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   54.561637] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   54.591497] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   54.592436] healthd: Unknown power supply type 'BMS'
+[   54.592554] healthd: Unknown power supply type 'BMS'
+[   54.606235] aw8697_haptic_upload_lra f0_cali_lra=0
+[   54.608926] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   56.487041] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   56.488160] aw8697_activate_store: value=1
+[   56.488164] aw8697_op_clean_status enter
+[   56.488165] aw8697x_op_clean_status enter
+[   56.489734] aw8697_haptic_upload_lra f0_cali_lra=0
+[   56.489859] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   56.507199] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   56.574583] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   56.596374] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   56.597411] healthd: Unknown power supply type 'BMS'
+[   56.597535] healthd: Unknown power supply type 'BMS'
+[   56.597586] healthd: Unknown power supply type 'Main'
+[   56.597724] healthd: batteryCapacityLevelPath not found
+[   56.648696] aw8697_haptic_upload_lra f0_cali_lra=0
+[   56.651369] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   58.601272] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   58.602185] healthd: Unknown power supply type 'BMS'
+[   58.602306] healthd: Unknown power supply type 'BMS'
+[   58.602357] healthd: Unknown power supply type 'Main'
+[   58.602496] healthd: batteryCapacityLevelPath not found
+[   60.605617] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   60.606457] healthd: Unknown power supply type 'BMS'
+[   60.606573] healthd: Unknown power supply type 'BMS'
+[   62.560065] lxf_ontim: power_supply_changed
+[   62.562790] lxf_ontim: soc = 92, vol = 4247
+[   62.564564] lxf_ontim: soc = 92, vol = 4247
+[   62.567596] lxf_ontim: qcom_current
+[   62.567601] lxf_ontim: qcom_current is 365000
+[   62.570087] lxf_ontim: soc = 92, vol = 4247
+[   62.610006] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   62.610956] healthd: Unknown power supply type 'BMS'
+[   62.611076] healthd: Unknown power supply type 'BMS'
+[   62.611127] healthd: Unknown power supply type 'Main'
+[   62.611263] healthd: batteryCapacityLevelPath not found
+[   63.842486] lxf_ontim: soc = 92, vol = 4247
+[   64.604099] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   64.605365] aw8697_activate_store: value=1
+[   64.605374] aw8697_op_clean_status enter
+[   64.605378] aw8697x_op_clean_status enter
+[   64.607078] aw8697_haptic_upload_lra f0_cali_lra=0
+[   64.607213] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   64.615543] healthd: Unknown power supply type 'BMS'
+[   64.615660] healthd: Unknown power supply type 'BMS'
+[   64.615711] healthd: Unknown power supply type 'Main'
+[   64.615734] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   64.615845] healthd: batteryCapacityLevelPath not found
+[   64.659023] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   64.678996] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   64.764488] aw8697_haptic_upload_lra f0_cali_lra=0
+[   64.769858] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   66.078499] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   66.079622] aw8697_activate_store: value=1
+[   66.079625] aw8697_op_clean_status enter
+[   66.079627] aw8697x_op_clean_status enter
+[   66.081260] aw8697_haptic_upload_lra f0_cali_lra=0
+[   66.081388] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   66.093473] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   66.166030] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   66.240209] aw8697_haptic_upload_lra f0_cali_lra=0
+[   66.242881] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   66.619495] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   66.620440] healthd: Unknown power supply type 'BMS'
+[   66.620560] healthd: Unknown power supply type 'BMS'
+[   66.678598] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   66.679714] aw8697_activate_store: value=1
+[   66.679717] aw8697_op_clean_status enter
+[   66.679719] aw8697x_op_clean_status enter
+[   66.681335] aw8697_haptic_upload_lra f0_cali_lra=0
+[   66.681459] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   66.706979] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   66.793168] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   66.827940] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   66.839727] aw8697_haptic_upload_lra f0_cali_lra=0
+[   66.842395] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   67.776331] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   68.624448] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   68.625404] healthd: Unknown power supply type 'BMS'
+[   68.625524] healthd: Unknown power supply type 'BMS'
+[   68.625576] healthd: Unknown power supply type 'Main'
+[   68.625711] healthd: batteryCapacityLevelPath not found
+[   70.628928] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   70.629776] healthd: Unknown power supply type 'BMS'
+[   70.629895] healthd: Unknown power supply type 'BMS'
+[   70.629946] healthd: Unknown power supply type 'Main'
+[   70.630133] healthd: batteryCapacityLevelPath not found
+[   72.562209] aw8697_duration_store: 2962, rc:1, aw_data:80
+[   72.563491] aw8697_activate_store: value=1
+[   72.563500] aw8697_op_clean_status enter
+[   72.563505] aw8697x_op_clean_status enter
+[   72.565258] aw8697_haptic_upload_lra f0_cali_lra=0
+[   72.565406] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   72.602393] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   72.633692] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   72.634684] healthd: Unknown power supply type 'BMS'
+[   72.634803] healthd: Unknown power supply type 'BMS'
+[   72.703750] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   72.722694] aw8697_haptic_upload_lra f0_cali_lra=0
+[   72.725388] aw8697x_haptic_upload_lra f0_cali_lra=0
+[   72.770837] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[   72.800054] lxf_ontim: power_supply_changed
+[   72.802626] lxf_ontim: soc = 92, vol = 4247
+[   72.804301] lxf_ontim: soc = 92, vol = 4247
+[   72.807328] lxf_ontim: qcom_current
+[   72.807332] lxf_ontim: qcom_current is 350000
+[   72.809634] lxf_ontim: soc = 92, vol = 4247
+[   74.082518] lxf_ontim: soc = 92, vol = 4247
+[   74.638527] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   74.639492] healthd: Unknown power supply type 'BMS'
+[   74.639613] healthd: Unknown power supply type 'BMS'
+[   74.639664] healthd: Unknown power supply type 'Main'
+[   74.639801] healthd: batteryCapacityLevelPath not found
+[   76.643053] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   76.643955] healthd: Unknown power supply type 'BMS'
+[   76.644074] healthd: Unknown power supply type 'BMS'
+[   76.644126] healthd: Unknown power supply type 'Main'
+[   76.644264] healthd: batteryCapacityLevelPath not found
+[   78.647433] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   78.648343] healthd: Unknown power supply type 'BMS'
+[   78.648463] healthd: Unknown power supply type 'BMS'
+[   80.651991] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   80.652922] healthd: Unknown power supply type 'BMS'
+[   80.653042] healthd: Unknown power supply type 'BMS'
+[   80.653094] healthd: Unknown power supply type 'Main'
+[   80.653231] healthd: batteryCapacityLevelPath not found
+[   82.656346] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   82.657251] healthd: Unknown power supply type 'BMS'
+[   82.657371] healthd: Unknown power supply type 'BMS'
+[   82.657423] healthd: Unknown power supply type 'Main'
+[   82.657558] healthd: batteryCapacityLevelPath not found
+[   83.040088] lxf_ontim: power_supply_changed
+[   83.042825] lxf_ontim: soc = 92, vol = 4247
+[   83.044603] lxf_ontim: soc = 92, vol = 4247
+[   83.047633] lxf_ontim: qcom_current
+[   83.047638] lxf_ontim: qcom_current is 342000
+[   83.050122] lxf_ontim: soc = 92, vol = 4247
+[   84.322481] lxf_ontim: soc = 92, vol = 4247
+[   84.660912] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   84.661846] healthd: Unknown power supply type 'BMS'
+[   84.661966] healthd: Unknown power supply type 'BMS'
+[   86.665304] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   86.666199] healthd: Unknown power supply type 'BMS'
+[   86.666317] healthd: Unknown power supply type 'BMS'
+[   86.666369] healthd: Unknown power supply type 'Main'
+[   86.666505] healthd: batteryCapacityLevelPath not found
+[   88.669803] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   88.670762] healthd: Unknown power supply type 'BMS'
+[   88.670883] healthd: Unknown power supply type 'BMS'
+[   88.670934] healthd: Unknown power supply type 'Main'
+[   88.671071] healthd: batteryCapacityLevelPath not found
+[   90.674157] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   90.675045] healthd: Unknown power supply type 'BMS'
+[   90.675163] healthd: Unknown power supply type 'BMS'
+[   92.678418] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   92.679311] healthd: Unknown power supply type 'BMS'
+[   92.679431] healthd: Unknown power supply type 'BMS'
+[   92.679483] healthd: Unknown power supply type 'Main'
+[   92.679619] healthd: batteryCapacityLevelPath not found
+[   93.280087] lxf_ontim: power_supply_changed
+[   93.282827] lxf_ontim: soc = 92, vol = 4248
+[   93.284598] lxf_ontim: soc = 92, vol = 4248
+[   93.287626] lxf_ontim: qcom_current
+[   93.287631] lxf_ontim: qcom_current is 342000
+[   93.290120] lxf_ontim: soc = 92, vol = 4248
+[   94.562475] lxf_ontim: soc = 92, vol = 4248
+[   94.683032] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   94.683969] healthd: Unknown power supply type 'BMS'
+[   94.684089] healthd: Unknown power supply type 'BMS'
+[   94.684141] healthd: Unknown power supply type 'Main'
+[   94.684278] healthd: batteryCapacityLevelPath not found
+[   96.687572] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   96.688518] healthd: Unknown power supply type 'BMS'
+[   96.688639] healthd: Unknown power supply type 'BMS'
+[   98.691984] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[   98.692846] healthd: Unknown power supply type 'BMS'
+[   98.692965] healthd: Unknown power supply type 'BMS'
+[   98.693016] healthd: Unknown power supply type 'Main'
+[   98.693151] healthd: batteryCapacityLevelPath not found
+[  100.697745] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[  100.698603] healthd: Unknown power supply type 'BMS'
+[  100.698720] healthd: Unknown power supply type 'BMS'
+[  100.698771] healthd: Unknown power supply type 'Main'
+[  100.698907] healthd: batteryCapacityLevelPath not found
+[  102.702040] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[  102.702922] healthd: Unknown power supply type 'BMS'
+[  102.703041] healthd: Unknown power supply type 'BMS'
+[  103.520089] lxf_ontim: power_supply_changed
+[  103.522830] lxf_ontim: soc = 92, vol = 4248
+[  103.524607] lxf_ontim: soc = 92, vol = 4248
+[  103.527645] lxf_ontim: qcom_current
+[  103.527650] lxf_ontim: qcom_current is 341000
+[  103.530143] lxf_ontim: soc = 92, vol = 4248
+[  104.708665] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[  104.709623] healthd: Unknown power supply type 'BMS'
+[  104.709743] healthd: Unknown power supply type 'BMS'
+[  104.709795] healthd: Unknown power supply type 'Main'
+[  104.709933] healthd: batteryCapacityLevelPath not found
+[  104.802526] lxf_ontim: soc = 92, vol = 4248
+[  106.713194] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[  106.714116] healthd: Unknown power supply type 'BMS'
+[  106.714243] healthd: Unknown power supply type 'BMS'
+[  106.714298] healthd: Unknown power supply type 'Main'
+[  106.714440] healthd: batteryCapacityLevelPath not found
+[  107.404118] IRIS_LOG W iris_kickoff(), doesn't parse iris param
+[  108.719898] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[  108.720903] healthd: Unknown power supply type 'BMS'
+[  108.721024] healthd: Unknown power supply type 'BMS'
+[  110.724435] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[  110.725289] healthd: Unknown power supply type 'BMS'
+[  110.725407] healthd: Unknown power supply type 'BMS'
+[  110.725458] healthd: Unknown power supply type 'Main'
+[  110.725594] healthd: batteryCapacityLevelPath not found
+[  112.729713] init: Control message: Could not find 'android.hardware.health@2.0::IHealth/default' for ctl.interface_start from pid: 522 (/system/bin/hwservicemanager)
+[  112.730690] healthd: Unknown power supply type 'BMS'
+[  112.730812] healthd: Unknown power supply type 'BMS'
+[  112.730865] healthd: Unknown power supply type 'Main'
+[  112.731008] healthd: batteryCapacityLevelPath not found
