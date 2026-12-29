@@ -20,6 +20,8 @@
 /zelda-twrp/test-twrp-eea/*.img
 /zelda-twrp/upstream-zelda/
 /zelda-twrp/reference-teamwin-recovery/
+/zelda-twrp/flashable-work/
+/zelda-twrp/output/**/*.zip
 
 # EDL tooling/reference repositories and scratch captures
 /edl-readback/edl-src/

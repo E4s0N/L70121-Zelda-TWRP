@@ -14,4 +14,7 @@ zelda-twrp/eea-inputs/kernel binary
 zelda-twrp/row615-inputs/kernel binary
 zelda-twrp/test-twrp-eea/recovery-*.log -text
 zelda-twrp/test-twrp-eea/dmesg-*.txt -text
+zelda-twrp/test-twrp-eea/flashable-package/*.log -text
+zelda-twrp/test-twrp-eea/flashable-package/*.txt -text
 zelda-twrp/build-eea.log -text
+zelda-twrp/build-updater.log -text
