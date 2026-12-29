@@ -1,0 +1,3 @@
+/dtbo emmc /dev/block/by-name/dtbo flags=backup;flashimg
+/recovery emmc /dev/block/by-name/recovery flags=backup;flashimg
+/vbmeta emmc /dev/block/by-name/vbmeta flags=backup;flashimg

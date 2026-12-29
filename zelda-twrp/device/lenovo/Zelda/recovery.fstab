@@ -1,0 +1,19 @@
+# Android fstab for Zelda_eea 14.0.693_210630 recovery.
+# Logical partitions are resolved from super for the active slot.
+system /system ext4 ro wait,slotselect,logical
+system_ext /system_ext ext4 ro wait,slotselect,logical
+vendor /vendor ext4 ro wait,slotselect,logical
+product /product ext4 ro wait,slotselect,logical
+
+# Keep the stock EEA UFS encryption policy and inlinecrypt mount options.
+/dev/block/by-name/metadata /metadata ext4 noatime,nosuid,nodev,discard wait
+/dev/block/by-name/userdata /data f2fs noatime,nosuid,nodev,discard,reserve_root=32768,resgid=1065,fsync_mode=nobarrier,inlinecrypt wait,fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0,metadata_encryption=aes-256-xts:wrappedkey_v0,keydirectory=/metadata/vold/metadata_encryption,quota,reservedsize=128M,checkpoint=fs
+/dev/block/by-name/misc /misc emmc defaults defaults
+/dev/block/by-name/boot /boot emmc defaults slotselect
+/dev/block/by-name/dtbo /dtbo emmc defaults slotselect
+/dev/block/by-name/recovery /recovery emmc defaults slotselect
+/dev/block/by-name/vbmeta /vbmeta emmc defaults slotselect
+
+# Portable storage uses the stock platform paths.
+/devices/platform/soc/8804000.sdhci/mmc_host* /external_sd vfat nosuid,nodev wait,voldmanaged=sdcard1:auto
+/devices/platform/soc/a600000.ssusb/a600000.dwc3/xhci-hcd.0.auto* /usb_otg vfat nosuid,nodev wait,voldmanaged=usbotg:auto
