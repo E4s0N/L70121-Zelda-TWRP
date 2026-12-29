@@ -1,0 +1,22 @@
+[DT2team]_L70121_ROW_SECURE_USER_Q00013.1_R_ZUI_14.0.615_ST_210601.zip
+boot.img header 2 page 4096 kernel unknown
+kernel_sha256 b9a178631fc5ee0605029b52a11326ffca9e98542277567b527ae470a08325de DTB_sha256 801673b3afabeb5e391b8605b674c60bee365e4c6c4d972dc8178c48b8f9d3ea dtb_bytes 1358408 embedded_recovery_dtbo_bytes 0
+addresses 0x8000 0x1000000 0x0 0x100 dtb_address 0x1f00000
+cmdline console=ttyMSM0,115200n8 androidboot.hardware=qcom androidboot.console=ttyMSM0 androidboot.memcg=1 lpm_levels.sleep_disabled=1 video=vfb:640x400,bpp=32,memsize=3072000 msm_rtb.filter=0x237 service_locator.enable=1 swiotlb=1 androidboot.usbcontroller=a600000.dwc3 earlycon=msm_geni_serial,0xa88000 loop.max_part=7 buildvariant=user
+recovery.img header 2 page 4096 kernel unknown
+kernel_sha256 b9a178631fc5ee0605029b52a11326ffca9e98542277567b527ae470a08325de DTB_sha256 801673b3afabeb5e391b8605b674c60bee365e4c6c4d972dc8178c48b8f9d3ea dtb_bytes 1358408 embedded_recovery_dtbo_bytes 1817025
+addresses 0x8000 0x1000000 0x0 0x100 dtb_address 0x1f00000
+cmdline console=ttyMSM0,115200n8 androidboot.hardware=qcom androidboot.console=ttyMSM0 androidboot.memcg=1 lpm_levels.sleep_disabled=1 video=vfb:640x400,bpp=32,memsize=3072000 msm_rtb.filter=0x237 service_locator.enable=1 swiotlb=1 androidboot.usbcontroller=a600000.dwc3 earlycon=msm_geni_serial,0xa88000 loop.max_part=7 buildvariant=user
+dtbo.img SHA256 782c89affd3248d6f3cf35f07f8f4a8c676eff7dc168ac163b1013321753d711 DTBO entries 11 page 4096
+DTBO[4] 0x299ab 0x8a140 0x0 0x0 0x0 0x0 0x0 0x0
+[DT2team]_L70121_UD_14.0.296_210608_SIGN_SMT.zip
+boot.img header 2 page 4096 kernel unknown
+kernel_sha256 f999ef961a275d8172b7b54b2a7028f2b4a1aa51cb083de9d9559774d92cb6cc DTB_sha256 8a6c51d6b220cf033e37c7ae30c3e776318d9b109c6acc20a99c56060713052f dtb_bytes 1358408 embedded_recovery_dtbo_bytes 0
+addresses 0x8000 0x1000000 0x0 0x100 dtb_address 0x1f00000
+cmdline console=ttyMSM0,115200n8 androidboot.hardware=qcom androidboot.console=ttyMSM0 androidboot.memcg=1 lpm_levels.sleep_disabled=1 video=vfb:640x400,bpp=32,memsize=3072000 msm_rtb.filter=0x237 service_locator.enable=1 swiotlb=1 androidboot.usbcontroller=a600000.dwc3 earlycon=msm_geni_serial,0xa88000 loop.max_part=7 androidboot.selinux=permissive buildvariant=userdebug
+recovery.img header 2 page 4096 kernel unknown
+kernel_sha256 f999ef961a275d8172b7b54b2a7028f2b4a1aa51cb083de9d9559774d92cb6cc DTB_sha256 8a6c51d6b220cf033e37c7ae30c3e776318d9b109c6acc20a99c56060713052f dtb_bytes 1358408 embedded_recovery_dtbo_bytes 1817025
+addresses 0x8000 0x1000000 0x0 0x100 dtb_address 0x1f00000
+cmdline console=ttyMSM0,115200n8 androidboot.hardware=qcom androidboot.console=ttyMSM0 androidboot.memcg=1 lpm_levels.sleep_disabled=1 video=vfb:640x400,bpp=32,memsize=3072000 msm_rtb.filter=0x237 service_locator.enable=1 swiotlb=1 androidboot.usbcontroller=a600000.dwc3 earlycon=msm_geni_serial,0xa88000 loop.max_part=7 androidboot.selinux=permissive buildvariant=userdebug
+dtbo.img SHA256 3b8c56c7c8b581fcad32c487849dbb074c55a2cff7a6661eba55bacae68cf420 DTBO entries 11 page 4096
+DTBO[4] 0x26e0f 0xaaac1 0x0 0x0 0x0 0x0 0x0 0x0

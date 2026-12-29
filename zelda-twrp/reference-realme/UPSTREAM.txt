@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/realme-atoll/android_device_realme_sm7125-TWRP/447e0110bcd2c9d5afdcdda9ee10c43374045eb3/BoardConfigCommon.mk

@@ -1,0 +1,9 @@
+TWRP ROW 413 base DTB entries 11
+DTB[9] {'model': 'Qualcomm Technologies, Inc. ATOLL-AB SoC', 'compatible': 'qcom,atoll', 'qcom,msm-id': ['0x1bb', '0x0'], 'qcom,board-id': ['0x0', '0x0']} 146f9c83feb34a5a8e632a287287da224b0a57131cc58bf4866c6de63180b9c2
+DTBO[4] 170318 bytes 8d43ee0b5404e2cb9022de584d2efd9814329ec9c06fc75e3736273fe6b80fc3
+[DT2team]_L70121_ROW_SECURE_USER_Q00013.1_R_ZUI_14.0.615_ST_210601.zip base DTB entries 11
+DTB[9] {'model': 'Qualcomm Technologies, Inc. ATOLL-AB SoC', 'compatible': 'qcom,atoll', 'qcom,msm-id': ['0x1bb', '0x0'], 'qcom,board-id': ['0x0', '0x0']} 964fe71113ce5d0b615291737dbfbaaead3673120aeb615ae765d1181458a09d
+DTBO[4] 170411 bytes 2324cd0567a10ac5adc3a12a7185172f48a5f303c016f5f8b4e669aa249ca625
+[DT2team]_L70121_UD_14.0.296_210608_SIGN_SMT.zip base DTB entries 11
+DTB[9] {'model': 'Qualcomm Technologies, Inc. ATOLL-AB SoC', 'compatible': 'qcom,atoll', 'qcom,msm-id': ['0x1bb', '0x0'], 'qcom,board-id': ['0x0', '0x0']} 964fe71113ce5d0b615291737dbfbaaead3673120aeb615ae765d1181458a09d
+DTBO[4] 159247 bytes 188927bf5eea21f5fbb656424452f30f7c3caa8b1c46d73833afba941bdb08a3

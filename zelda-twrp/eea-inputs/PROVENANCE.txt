@@ -1,0 +1,12 @@
+Experimental EEA payloads for the next TWRP rebuild.
+Source: Zelda_eea stock partitions read through EDL from device 8S007203H004ZN6011C008L (build 14.0.693_210630).
+boot_a.img sha256: c1cdc01fec51884e6fddbd3415365d30684a862f17e372b8bf23d570c33e311d
+recovery_a.img sha256: c698263f52b68bb6573a7868aa18e07955e206f4b46be1d9125d5667377a3eb7
+
+f2cb2df72246cb2ba3f9859f55784ad489c66f0eb21b960eec1a3d6730a02826  kernel
+fc207c4760b42a607041a9971a1cbfd854066477b06cd119cb31d69e114579d3  dtb.img
+44fd3f6a26142f951018d1b1574b58623f719d64d288bb8ab893690752e199c6  recovery-dtbo.img
+
+kernel: gzip-compressed Android boot kernel from boot_a/recovery_a; Linux 4.14.190-perf+ built 2021-06-30.
+dtb.img: DTB from boot_a/recovery_a (same in both).
+recovery-dtbo.img: Recovery DTBO from stock recovery_a; identical to the ROW615 recovery DTBO.
