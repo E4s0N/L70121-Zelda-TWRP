@@ -1,0 +1,11 @@
+--- a/bootable/recovery/partitionmanager.cpp
++++ b/bootable/recovery/partitionmanager.cpp
+@@ -593,6 +593,8 @@
+ 			if (!Key_Directory_Partition->Is_Mounted())
+ 				Mount_By_Path(Decrypt_Data->Key_Directory, false);
+ 		if (!Decrypt_Data->Key_Directory.empty()) {
++			// The stock vendor partition is available by this point.
++			android::base::SetProperty("twrp.crypto.start", "1");
+ 			Set_Crypto_Type("file");
+ #ifdef TW_INCLUDE_FBE_METADATA_DECRYPT
+ #ifdef USE_FSCRYPT

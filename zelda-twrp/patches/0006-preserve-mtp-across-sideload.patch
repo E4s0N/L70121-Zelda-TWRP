@@ -1,0 +1,80 @@
+--- a/bootable/recovery/twrpinstall/adb_install.cpp
++++ b/bootable/recovery/twrpinstall/adb_install.cpp
+@@ -38,6 +38,7 @@
+ #include <android-base/logging.h>
+ #include <android-base/memory.h>
+ #include <android-base/properties.h>
++#include <android-base/scopeguard.h>
+ #include <android-base/strings.h>
+ #include <android-base/unique_fd.h>
+ 
+@@ -278,7 +279,10 @@
+ static void CreateMinadbdServiceAndExecuteCommands(
+     const std::map<MinadbdCommand, CommandFunction>& command_map,
+     bool rescue_mode __unused, std::string install_file __unused) {
+-  signal(SIGPIPE, SIG_IGN);
++  auto old_sigpipe = signal(SIGPIPE, SIG_IGN);
++  auto restore_sigpipe = android::base::make_scope_guard([old_sigpipe] {
++    if (old_sigpipe != SIG_ERR) signal(SIGPIPE, old_sigpipe);
++  });
+ 
+   android::base::unique_fd recovery_socket;
+   android::base::unique_fd minadbd_socket;
+@@ -331,8 +335,6 @@
+       LOG(ERROR) << "\n(adbd status " << WEXITSTATUS(status) << ")";
+     }
+   }
+-
+-  signal(SIGPIPE, SIG_DFL);
+ }
+ 
+   int twrp_sideload(const char* install_file, Device::BuiltinAction* reboot_action) {
+--- a/bootable/recovery/twrp-functions.cpp
++++ b/bootable/recovery/twrp-functions.cpp
+@@ -1156,7 +1156,10 @@
+ 		if (!PartitionManager.Enable_MTP())
+ 			PartitionManager.Disable_MTP();
+ 	} else {
+-		was_enabled = DataManager::GetIntValue("tw_mtp_enabled");
++		if (android::base::GetBoolProperty("sys.usb.configfs", false))
++			was_enabled = android::base::GetProperty("sys.usb.state", "") == "mtp,adb";
++		else
++			was_enabled = DataManager::GetIntValue("tw_mtp_enabled");
+ 		PartitionManager.Disable_MTP();
+ 		usleep(500);
+ 	}
+--- a/bootable/recovery/etc/init.recovery.usb.rc
++++ b/bootable/recovery/etc/init.recovery.usb.rc
+@@ -1,4 +1,4 @@
+-on fs
++on fs && property:sys.usb.configfs=0
+     write /sys/class/android_usb/android0/enable 0
+     write /sys/class/android_usb/android0/idVendor 18D1
+     write /sys/class/android_usb/android0/idProduct D001
+@@ -8,22 +8,22 @@
+     write /sys/class/android_usb/android0/iProduct ${ro.product.model}
+     write /sys/class/android_usb/android0/iSerial ${ro.serialno}
+ 
+-on property:sys.usb.config=none
++on property:sys.usb.config=none && property:sys.usb.configfs=0
+     write /sys/class/android_usb/android0/enable 0
+     write /sys/class/android_usb/android0/bDeviceClass 0
+ 
+-on property:sys.usb.config=mass_storage,adb
++on property:sys.usb.config=mass_storage,adb && property:sys.usb.configfs=0
+     write /sys/class/android_usb/android0/enable 0
+     write /sys/class/android_usb/android0/functions ${sys.usb.config}
+     write /sys/class/android_usb/android0/enable 1
+ 
+-on property:sys.usb.config=mtp,adb
++on property:sys.usb.config=mtp,adb && property:sys.usb.configfs=0
+     write /sys/class/android_usb/android0/enable 0
+     write /sys/class/android_usb/android0/functions ${sys.usb.config}
+     write /sys/class/android_usb/android0/enable 1
+     start adbd
+ 
+-on property:sys.usb.config=adb
++on property:sys.usb.config=adb && property:sys.usb.configfs=0
+     write /sys/class/android_usb/android0/enable 0
+     write /sys/class/android_usb/android0/functions ${sys.usb.config}
+     write /sys/class/android_usb/android0/enable ${service.adb.root}
