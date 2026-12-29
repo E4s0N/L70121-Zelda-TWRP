@@ -1,0 +1,17 @@
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.patch text eol=lf
+*.mk text eol=lf
+*.rc text eol=lf
+*.fstab text eol=lf
+*.md text eol=lf
+*.ko binary
+*.bin binary
+*.img binary
+*.png binary
+zelda-twrp/eea-inputs/kernel binary
+zelda-twrp/row615-inputs/kernel binary
+zelda-twrp/test-twrp-eea/recovery-*.log -text
+zelda-twrp/test-twrp-eea/dmesg-*.txt -text
+zelda-twrp/build-eea.log -text

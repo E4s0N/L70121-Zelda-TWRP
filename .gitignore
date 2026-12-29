@@ -1,0 +1,37 @@
+# Local repositories, tools and large backup artifacts (not part of source history)
+/.repo/
+/port_trace.txt
+/magisk-patch/
+/stock-app-backup/14.0.693_210630/files/
+/stock-partition-backup/**/*.img
+/stock-partition-backup/**/*.bin
+/stock-partition-backup/**/*.log
+/stock-partition-backup/**/*.err
+/stock-partition-backup/**/*.xml
+
+# TWRP build workspace and generated outputs
+/zelda-twrp/twrp-work.sparse.ext4
+/zelda-twrp/build-root/
+/zelda-twrp/apt-build.log
+/zelda-twrp/build-row615.log
+/zelda-twrp/session.md
+/zelda-twrp/output/**/*.img
+/zelda-twrp/output/*.img
+/zelda-twrp/test-twrp-eea/*.img
+/zelda-twrp/upstream-zelda/
+/zelda-twrp/reference-teamwin-recovery/
+
+# EDL tooling/reference repositories and scratch captures
+/edl-readback/edl-src/
+/edl-readback/row615-tools/
+/edl-readback/bootlun-test/
+/edl-readback/firehose-read/
+/edl-readback/firehose-verify/
+/edl-readback/gpt-fix/
+/edl-readback/output/
+/edl-readback/read-test/
+/edl-readback/row615-gpt-factory/
+
+# Python/build caches
+__pycache__/
+*.pyc
