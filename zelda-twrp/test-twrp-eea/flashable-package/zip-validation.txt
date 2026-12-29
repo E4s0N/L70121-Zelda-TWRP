@@ -1,0 +1,43 @@
+=== 7-Zip test ===
+7-Zip 26.06 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-11-06
+
+Scanning the drive for archives:
+1 file, 1158092360 bytes (1105 MiB)
+
+Testing archive: D:\Code\Android\L70121-Zelda\zelda-twrp\output\eea\L70121-Zelda-EEA-14.0.693_210630-A-magisk-root-TWRP.zip
+--
+Path = D:\Code\Android\L70121-Zelda\zelda-twrp\output\eea\L70121-Zelda-EEA-14.0.693_210630-A-magisk-root-TWRP.zip
+Type = zip
+Physical Size = 1158092360
+
+Everything is Ok
+
+Folders: 6
+Files: 10
+Size:       6536920863
+Compressed: 1158092360
+7z_exit=0
+
+=== Python zipfile inspection ===
+zip_sha256=21a205575949c8fc550587537e504f9af0a81ed1a6ae32fdcc7e893c13cd4bbb
+testzip=None
+flash-info.txt                                       uncompressed=        3470 compressed=        1648 method=8 crc32=eff3f6af
+images/                                              uncompressed=           0 compressed=           0 method=0 crc32=00000000
+images/boot.img                                      uncompressed=    67108864 compressed=    16079500 method=8 crc32=8ab7f854
+images/dtbo.img                                      uncompressed=    25165824 compressed=      402565 method=8 crc32=f5958b47
+images/super.img                                     uncompressed=  6442450944 compressed=  1140650041 method=8 crc32=5b96951c
+images/vbmeta.img                                    uncompressed=       65536 compressed=        3049 method=8 crc32=4ef575de
+images/vbmeta_system.img                             uncompressed=       65536 compressed=        1548 method=8 crc32=91a76a44
+META-INF/                                            uncompressed=           0 compressed=           0 method=0 crc32=00000000
+META-INF/com/                                        uncompressed=           0 compressed=           0 method=0 crc32=00000000
+META-INF/com/android/                                uncompressed=           0 compressed=           0 method=0 crc32=00000000
+META-INF/com/android/metadata                        uncompressed=         282 compressed=         133 method=8 crc32=e6a04dd6
+META-INF/com/google/                                 uncompressed=           0 compressed=           0 method=0 crc32=00000000
+META-INF/com/google/android/                         uncompressed=           0 compressed=           0 method=0 crc32=00000000
+META-INF/com/google/android/update-binary            uncompressed=     2058376 compressed=      950581 method=8 crc32=68e58796
+META-INF/com/google/android/updater-script           uncompressed=        1561 compressed=         542 method=8 crc32=26ab7d0d
+verify.sha256                                        uncompressed=         470 compressed=         259 method=8 crc32=400f0aae
+images/super.img extra_hex=0100080000000080010000000a0020000000000001001800e6fd5ca37d97dd0100000000000000000000000000000000
+META-INF/com/google/android/update-binary extra_hex=0a00200000000000010018009c9b6475a197dd0100000000000000000000000000000000
+update-binary_sha256=ec0f73e4735f1adc559ca3ea730c8e9a5f8b661d085d4144ddd12660c52164e7 bytes=2058376
+updater-script_crlf=False

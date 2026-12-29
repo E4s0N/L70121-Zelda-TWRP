@@ -1,0 +1,3 @@
+Installing zip file '/sdcard/Download/L70121-Zelda-EEA-14.0.693_210630-A-magisk-root-TWRP.zip'
+================================================== Lenovo L70121 Zelda_eea 14.0.693_210630 system restore (slot A) super: stock EEA  boot_a: Magisk-patched recovery / misc / data are NOT touched==================================================Writing super (6.4 GB) - this takes a few minutes...super written.Writing boot_a...Writing dtbo_a...Writing vbmeta_a...Writing vbmeta_system_a...Boot chain written.Verifying SHA-256 of all written images...All images verified successfully.Done. Do NOT wipe data; select Reboot -> System now.script succeeded: result was [Done. Do NOT wipe data; select Reboot -> System now.]Done processing script file
+EXIT=0

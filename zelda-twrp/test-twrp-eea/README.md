@@ -2,7 +2,7 @@
 
 测试设备：Lenovo L70121 `Zelda_eea`，Android 11 `14.0.693_210630`，A 槽，bootloader 解锁，Magisk 30.6 root，序列号 `8S007203H004ZN6011C008L`。
 
-当前 FBE/MTP 新版镜像不在本目录，而在 [`../output/eea/twrp-Zelda-EEA-14.0.693-fbe-mtp.img`](../output/eea/twrp-Zelda-EEA-14.0.693-fbe-mtp.img)（SHA-256 `6254e4dc612148c3feab62ed1386cd8a0608334de741729c5ce8fe88182898a9`）；用于回退的 ADB 基线镜像为 [`../output/eea/twrp-Zelda-EEA-14.0.693-experimental.img`](../output/eea/twrp-Zelda-EEA-14.0.693-experimental.img)（SHA-256 `4e8334e1eb0c495a901768e1eb6d8c53a73053ef5d54db49c70c436d2c333c83`）。本目录保存基线排障过程中的中间镜像、日志和证据；当前新版的 FBE/MTP/OTG 验收记录见下文“FBE 与 MTP 新版”。
+当前 FBE/MTP 新版镜像不在本目录，而在 [`../output/eea/twrp-Zelda-EEA-14.0.693-fbe-mtp.img`](../output/eea/twrp-Zelda-EEA-14.0.693-fbe-mtp.img)（SHA-256 `6254e4dc612148c3feab62ed1386cd8a0608334de741729c5ce8fe88182898a9`）；用于回退的 ADB 基线镜像为 [`../output/eea/twrp-Zelda-EEA-14.0.693-experimental.img`](../output/eea/twrp-Zelda-EEA-14.0.693-experimental.img)（SHA-256 `4e8334e1eb0c495a901768e1eb6d8c53a73053ef5d54db49c70c436d2c333c83`）。本目录保存基线排障过程中的中间镜像、日志和证据；当前新版的 FBE/MTP/OTG 验收记录见下文“FBE 与 MTP 新版”。当前系统卡刷包的真机刷入验证见 [flashable-package/README.md](./flashable-package/README.md)。
 
 完整的适配经过、源码根因分析、每个问题的复现与修复方法见 [docs/twrp-porting-troubleshooting.md](../../docs/twrp-porting-troubleshooting.md)。
 
@@ -72,3 +72,12 @@ recovery.log                            -> Modules Loaded: 2 / Set page: 'main2'
 | 返回 Android | `adb reboot` 后原厂 `14.0.693_210630` 从 A 槽正常启动，`sys.boot_completed=1`，`/data` 的加密状态仍为 `encrypted`。Boot 完成后复核了 `recovery_a` 和 `misc` 的校验值。 |
 
 备份完整性已通过读回校验。实际覆盖分区的恢复、带锁屏凭据的解密、microSD 和系统更新包留作单独回归。此次 Data 备份沿用 TWRP 的默认行为，排除 `/data/media`。
+
+## 当前系统卡刷包验证
+
+2026-12-29 22:44–22:48 对 `L70121-Zelda-EEA-14.0.693_210630-A-magisk-root-TWRP.zip`（1,158,092,360 字节，SHA-256 `21a205575949c8fc550587537e504f9af0a81ed1a6ae32fdcc7e893c13cd4bbb`）完成了真机刷入与重启回归：
+
+- 通过 TWRP `twrp install /sdcard/Download/…zip` 安装：updater `RC=0`，`Install took 91 second(s)`；写入后 `sha256sum -c` 校验 5 个目标镜像全部 `OK`。
+- `adb reboot` 后 36 秒进入 Android，`sys.boot_completed=1`；Magisk `su` 正常；`super`、`boot_a`、`dtbo_a`、`vbmeta_a`、`vbmeta_system_a`、`recovery_a`、`misc` 校验值与刷前一致；`/data` 和 `/sdcard/Download` 中的 ZIP 保留。
+- 本次为原样回归（卡刷包内容与刷前设备一致），验证了 ZIP64/大文件入口、块设备直写、脚本门禁、自动校验和重启链路。未写 `recovery`/`misc`/`data`；包内 `images/boot.img` 为当前 Magisk 修补版 `boot_a`。
+- 详细日志、哈希对比和限制说明：[flashable-package/README.md](./flashable-package/README.md)。构建与包结构见 [zelda-twrp/README.md](../README.md#卡刷包twrp-可刷当前系统a-槽)。

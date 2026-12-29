@@ -1,0 +1,32 @@
+# Lenovo L70121 (Zelda_eea) current-system restore, slot A
+# Android 11 / 14.0.693_210630 / Magisk-patched boot_a
+assert(getprop("ro.product.device") == "Zelda");
+assert(getprop("ro.boot.slot_suffix") == "_a");
+
+ui_print("==================================================");
+ui_print(" Lenovo L70121 Zelda_eea");
+ui_print(" 14.0.693_210630 system restore (slot A)");
+ui_print(" super: stock EEA  boot_a: Magisk-patched");
+ui_print(" recovery / misc / data are NOT touched");
+ui_print("==================================================");
+ui_print("");
+ui_print("Writing super (6.4 GB) - this takes a few minutes...");
+assert(package_extract_file("images/super.img", "/dev/block/by-name/super"));
+ui_print("super written.");
+
+ui_print("Writing boot_a...");
+assert(package_extract_file("images/boot.img", "/dev/block/by-name/boot_a"));
+ui_print("Writing dtbo_a...");
+assert(package_extract_file("images/dtbo.img", "/dev/block/by-name/dtbo_a"));
+ui_print("Writing vbmeta_a...");
+assert(package_extract_file("images/vbmeta.img", "/dev/block/by-name/vbmeta_a"));
+ui_print("Writing vbmeta_system_a...");
+assert(package_extract_file("images/vbmeta_system.img", "/dev/block/by-name/vbmeta_system_a"));
+ui_print("Boot chain written.");
+
+ui_print("Verifying SHA-256 of all written images...");
+assert(package_extract_file("verify.sha256", "/tmp/verify.sha256"));
+assert(run_program("/system/bin/sha256sum", "-c", "/tmp/verify.sha256") == 0);
+ui_print("All images verified successfully.");
+ui_print("");
+ui_print("Done. Do NOT wipe data; select Reboot -> System now.");

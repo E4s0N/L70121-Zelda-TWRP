@@ -1,0 +1,949 @@
+Starting TWRP 3.7.1_12-0-5c3d206a-dirty on Thu Jan  1 02:38:38 1970
+ (pid 521)
+RECOVERY_SDCARD_ON_DATA := true
+I:Lun file '/config/usb_gadget/g1/functions/mass_storage.0/lun.0/file' does not exist, USB storage mode disabled
+PRODUCT_USE_DYNAMIC_PARTITIONS := true
+TW_INCLUDE_CRYPTO := true
+I:Found brightness file at '/sys/devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-05/c440000.qcom,spmi:qcom,pm6150l@5:qcom,wled@d800/backlight/backlight/brightness'
+I:Got max brightness 4095 from '/sys/devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-05/c440000.qcom,spmi:qcom,pm6150l@5:qcom,wled@d800/backlight/backlight/max_brightness'
+I:TWFunc::Set_Brightness: Setting brightness control to 4095
+I:TW_EXCLUDE_ENCRYPTED_BACKUPS := true
+I:LANG: en
+I:AB_OTA_UPDATER := true
+boot command: boot-recovery
+I:Startup Commands: 
+=> Linking mtab
+=> Processing /etc/recovery.fstab
+I:Reading /etc/twrp.flags
+I:Reading /etc/recovery.fstab
+I:Processing '/system'
+I:Created '/system_root' folder.
+I:Trying to prepare system from super partition
+I:Symlinking /dev/block/dm-0 => /dev/block/bootdevice/by-name/system 
+I:Processing '/system_ext'
+I:Created '/system_ext' folder.
+I:Trying to prepare system_ext from super partition
+I:Symlinking /dev/block/dm-1 => /dev/block/bootdevice/by-name/system_ext 
+I:Processing '/vendor'
+I:Trying to prepare vendor from super partition
+I:Symlinking /dev/block/dm-3 => /dev/block/bootdevice/by-name/vendor 
+I:Processing '/product'
+I:Created '/product' folder.
+I:Trying to prepare product from super partition
+I:Symlinking /dev/block/dm-2 => /dev/block/bootdevice/by-name/product 
+I:Processing '/metadata'
+I:Processing '/data'
+I:FBE contents 'aes-256-xts', filenames 'aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0'
+I:Metadata contents 'aes-256-xts', filenames 'wrappedkey_v0'
+I:setting Key_Directory to: /metadata/vold/metadata_encryption
+I:Unhandled flag: 'reservedsize=128M'
+I:Unhandled flag: 'checkpoint=fs'
+I:Processing '/misc'
+I:Processing '/boot'
+I:Processing '/dtbo'
+I:Processing '/recovery'
+I:Processing '/vbmeta'
+I:Processing '/external_sd'
+I:Created '/external_sd' folder.
+I:Processing '/usb_otg'
+I:Created '/usb_otg' folder.
+I:Processing remaining twrp.flags
+I:Attempting to load modules
+I:Checking mounted /vendor
+I:Checking directory: /vendor/lib/modules
+I:number of modules loaded by init: 0
+I:mounting /tmp/vendor/lib/modules on /vendor/lib/modules
+I:Modules Loaded: 2
+I:Skipping Additional Fstab Processing
+I:Property ro.boot.product.vendor.sku not found, trying to get vintf manifest file name from ro.board.platform
+I:Keymaster_Ver::Unable to find vendor manifest on the device, and no default value set. Checking the ramdisk manifest
+I:Property ro.boot.product.vendor.sku not found, trying to get vintf manifest file name from ro.board.platform
+I:Separate manifest doesn't exist for 'android.hardware.keymaster'
+I:/vendor/etc/vintf/manifest_atoll.xml not found. Using default path for manifest.xml
+I:Keymaster_Ver::Using keymaster version '' for decryption
+Starting the UI...
+Skipping adf graphics -- not present in build tree
+width: 1080, height: 1920
+setting DRM_FORMAT_XBGR8888 and GGL_PIXEL_FORMAT_RGBA_8888
+setting DRM_FORMAT_XBGR8888 and GGL_PIXEL_FORMAT_RGBA_8888
+number of lms in topology 1
+Atomic Commit succeedUsing drm graphics.
+I:TWFunc::Set_Brightness: Setting brightness control to 4095
+I:Loading package: splash (/twres/splash.xml)
+I:Load XML directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/splash.xml' directly
+I:Checking resolution...
+I:Scaling theme width 0.562500x and height 1.600000x, offsets x: 0 y: 0 w: 0 h: 0
+I:Loading resources...
+I:Loading variables...
+I:Loading mouse cursor...
+I:Loading pages...
+I:Loading page splash
+I:Switching packages (splash)
+I:Can't probe device /dev/block/sda14
+I:Unable to mount '/data'
+I:Actual block device: '/dev/block/sda14', current file system: 'f2fs'
+I:Setting up '/data' as data/media emulated storage.
+I:Can't probe device /dev/block/sda14
+I:Unable to mount '/data'
+I:Actual block device: '/dev/block/sda14', current file system: 'f2fs'
+I:Bind mounting flattened apex directory
+I:Backup folder set to '/data/media/TWRP/BACKUPS/8S007203H004ZN6011C008L'
+I:Successfully decrypted metadata encrypted data partition with new block device: '/dev/block/dm-4'
+I:File Based Encryption is present
+Attempting to initialize DE keys
+SELinux: Loaded file_contexts
+Unable to locate gatekeeper password file '/data/system/gatekeeper.pattern.key'
+I:PageManager::LoadFileToBuffer loading filename: '/data/system/users/0.xml' directly
+Unable to locate gatekeeper password file '/data/system/gatekeeper.pattern.key'
+I:User 0 is not decrypted.
+Attempting to decrypt FBE for user 0...
+Attempting to decrypt user
+Unable to locate gatekeeper password file '/data/system/gatekeeper.pattern.key'
+Attempting to unlock user storage
+Attempting to prepare user storage
+SELinux: Loaded file_contexts
+User 0 Decrypted Successfully!
+User 0 Decrypted Successfully
+I:All found users are decrypted.
+Data successfully decrypted
+I:No recovery folder found. Using default folder.
+I:Backup folder set to '/data/media/0/TWRP/BACKUPS/8S007203H004ZN6011C008L'
+I:New storage path after decryption: /data/media/0
+I:No recovery folder found. Using default folder.
+Updating partition details...
+I:checking for twrp app
+I:Data backup size is 1215MB, free: 41296MB.
+...done
+/data | /dev/block/dm-4 | Size: 43871MB Used: 1215MB Free: 41296MB Backup Size: 1215MB
+   Flags: Can_Be_Mounted Can_Be_Wiped Can_Be_Backed_Up Wipe_During_Factory_Reset Wipe_Available_in_GUI IsPresent Can_Be_Encrypted Is_Encrypted Is_Decrypted Has_Data_Media Can_Encrypt_Backup Use_Userdata_Encryption Is_Storage Is_Settings_Storage 
+   Symlink_Path: /data/media/0
+   Symlink_Mount_Point: /sdcard
+   Primary_Block_Device: /dev/block/sda14
+   Decrypted_Block_Device: /dev/block/dm-4
+   Display_Name: Data
+   Storage_Name: Internal Storage
+   Backup_Path: /data
+   Backup_Name: data
+   Backup_Display_Name: Data
+   Storage_Path: /data/media/0
+   Current_File_System: f2fs
+   Fstab_File_System: f2fs
+   Backup_Method: files
+   Mount_Flags: 1030, Mount_Options: discard,reserve_root=32768,resgid=1065,fsync_mode=nobarrier,inlinecrypt
+   MTP_Storage_ID: 65537
+   Metadata Key Directory: /metadata/vold/metadata_encryption
+
+Successfully decrypted with default password.
+I:Decrypt adopted storage starting
+I:PageManager::LoadFileToBuffer loading filename: '/data/system/storage.xml' directly
+I:No /data/system/storage.xml for adopted storage
+Updating partition details...
+I:checking for twrp app
+I:Data backup size is 1215MB, free: 41296MB.
+...done
+/super | /dev/block/by-name/super | Size: 0MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img 
+   Alternate_Block_Device: /dev/block/by-name/super
+   Display_Name: super
+   Backup_Path: /super
+   Backup_Name: super
+   Backup_Display_Name: Super (system system_ext vendor product)
+   Current_File_System: emmc
+   Backup_Method: dd
+
+I:Unmounting main partitions...
+I:Unable to unmount '/vendor'
+I:Loading package: TWRP (/data/recovery/theme/ui.zip)
+I:Loading zip theme
+I:Loading package: TWRP (/twres/ui.xml)
+I:Load XML directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/zh_TW.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/zh_CN.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/uk.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/tr.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/sv.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/sl.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/sk.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/ru.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/pt_PT.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/pt_BR.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/pl.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/nl.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/lk.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/ja.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/it.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/id.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/hu.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/fr.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/es.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/en.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/el.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/de.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/cz.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/en.xml' directly
+parsing languageFile
+parsing languageFile done
+I:PageManager::LoadFileToBuffer loading filename: '/twres/ui.xml' directly
+I:Checking resolution...
+I:Scaling theme width 0.562500x and height 1.600000x, offsets x: 0 y: 0 w: 0 h: 0
+I:Loading resources...
+I:Failed to load image from indeterminate013, error -1
+I:Loading variables...
+I:Loading mouse cursor...
+I:Loading pages...
+I:Including file: /twres/landscape.xml...
+I:PageManager::LoadFileToBuffer loading filename: '/twres/landscape.xml' directly
+I:Loading resources...
+I:Loading variables...
+I:Loading mouse cursor...
+I:Loading pages...
+I:Loading page main
+I:Loading page main2
+I:Loading page install
+I:Loading page flash_confirm
+I:Loading page flash_zip
+I:Loading page flash_done
+I:Loading page flash_sleep_and_reboot
+I:Loading page flashimage_confirm
+I:Loading page clear_vars
+I:Loading page reboot_system_routine
+I:Loading page confirm_action
+I:Loading page action_page
+I:Loading page singleaction_page
+I:Loading page action_complete
+I:Loading page filecheck
+I:Loading page rebootcheck
+I:Loading page wipe
+I:Loading page advancedwipe
+I:Loading page formatdata
+I:Loading page formatdata_confirm
+I:Loading page checkpartitionlist
+I:Loading page partitionoptions
+I:Loading page refreshfilesystem
+I:Loading page selectfilesystem
+I:Loading page backup
+I:Loading page multiuser_warning
+I:Loading page backupname1
+I:Loading page backupname2
+I:Loading page backupencryption
+I:Loading page backupencryption2
+I:Loading page checkbackuppassword
+I:Loading page backup_run
+I:Loading page restore
+I:Unable to open '/data/media/0/TWRP/BACKUPS/8S007203H004ZN6011C008L'
+I:Loading page restore_force
+I:Unable to open '/data/media/0/TWRP/BACKUPS'
+I:Loading page restore_read
+I:Loading page restore_decrypt
+I:Loading page try_restore_decrypt
+I:Loading page restore_select
+I:Loading page renamebackup
+I:Loading page restore_run
+I:Loading page mount
+I:Loading page usb_mount
+I:Loading page usb_umount
+I:Loading page system_readonly_check
+I:Loading page fastbootreboot
+I:Loading page reboot
+I:Loading page installapp
+I:Loading page system_readonly
+I:Loading page settings
+I:Loading page settings_timezone
+I:Loading page settings_screen
+I:Loading page settings_vibration
+I:Loading page settings_language
+I:Loading page copylog
+I:Loading page advanced
+I:Loading page partsdcardsel
+I:Loading page partsdcardcheck
+I:Loading page partsdcard
+I:Loading page repackselect
+I:Loading page repackconfirm
+I:Loading page lock
+I:Loading page filemanagerlist
+I:Loading page filemanageroptions
+I:Loading page choosedestinationfolder
+I:Loading page filemanagerrenamefile
+I:Loading page filemanagerrenamefolder
+I:Loading page filemanagerchmod
+I:Loading page filemanagerconfirm
+I:Loading page filemanageraction
+I:Loading page decrypt
+I:Loading page decrypt_pattern
+I:Loading page decrypt_pin
+I:Loading page trydecrypt
+I:Loading page canceldecrypt
+I:Loading page terminalcommand
+I:Loading page fastboot
+I:Loading page sideload
+I:Loading page fixcontexts
+I:Loading page slideout
+I:Loading page select_storage
+I:Loading page select_language
+I:Loading page decrypt_users
+I:Loading page changeTwrpFolder
+I:Loading page restore_keymaster
+I:Set page: 'clear_vars'
+I:Set page: 'main2'
+I:Switching packages (TWRP)
+ro.boot.psn=8S007203H004ZN6011C008L
+ro.boot.memcg=1
+ro.boot.vbmeta.size=7424
+ro.boot.vbmeta.digest=85d238b2856e52b2587ba8910d1fa852abdc08042329bd238b1ace95dd596868
+ro.boot.vbmeta.hash_alg=sha256
+ro.boot.vbmeta.avb_version=1.0
+ro.boot.vbmeta.device_state=unlocked
+ro.boot.vbmeta.invalidate_on_error=yes
+ro.boot.console=ttyMSM0
+ro.boot.dtb_idx=9
+ro.boot.selinux=permissive
+ro.boot.baseband=apq
+ro.boot.dtbo_idx=4
+ro.boot.hardware=qcom
+ro.boot.keymaster=1
+ro.boot.bootdevice=1d84000.ufshc
+ro.boot.secureboot=true
+ro.boot.securefuse=true
+ro.boot.securerpmb=true
+ro.boot.veritymode=enforcing
+ro.boot.boot_devices=soc/1d84000.ufshc
+ro.boot.usbcontroller=a600000.dwc3
+ro.boot.verifiedbootstate=orange
+ro.baseband=apq
+ro.bootmode=unknown
+ro.hardware=qcom
+ro.revision=0
+ro.bootloader=unknown
+ro.boottime.adbd=8561521402
+ro.boottime.init=6248712080
+ro.boottime.init.selinux=53023959
+ro.boottime.init.first_stage=2045880207
+ro.boottime.init.cold_boot_wait=167
+ro.boottime.logd=8543379110
+ro.boottime.ueventd=8371118381
+ro.boottime.recovery=8558234110
+ro.boottime.keystore2=9519893641
+ro.boottime.servicemanager=8549090516
+ro.boottime.zelda-boot-hal=9515353745
+ro.boottime.zelda-qseecomd=9500597391
+ro.boottime.zelda-keymaster=9505312443
+ro.boottime.hwservicemanager=8546646141
+ro.boottime.zelda-gatekeeper=9510506818
+ro.boottime.vndservicemanager=8551572964
+ro.boottime.init.mount.data=52
+ro.odm.build.date=Tue Dec 29 15:18:48 CST 2026
+ro.odm.build.date.utc=1798528728
+ro.odm.build.version.incremental=eng.tk.20261229.152447
+ro.odm.build.fingerprint=Lenovo/twrp_Zelda/Zelda:12/SP2A.220405.004/tk12291518:eng/test-keys
+ro.product.odm.name=twrp_Zelda
+ro.product.odm.brand=Lenovo
+ro.product.odm.model=Lenovo L70121
+ro.product.odm.device=Zelda
+ro.product.odm.manufacturer=lenovo
+ro.build.id=SP2A.220405.004
+ro.build.date=Tue Dec 29 15:18:48 CST 2026
+ro.build.date.utc=1798528728
+ro.build.host=TK-WinPC
+ro.build.tags=test-keys
+ro.build.type=eng
+ro.build.user=tk
+ro.build.flavor=twrp_Zelda-eng
+ro.build.display.id=twrp_Zelda-eng 12 SP2A.220405.004 eng.tk.20261229.152447 test-keys
+ro.build.product=Zelda
+ro.build.version.sdk=32
+ro.build.version.base_os=
+ro.build.version.release=12
+ro.build.version.codename=REL
+ro.build.version.incremental=eng.tk.20261229.152447
+ro.build.version.preview_sdk=0
+ro.build.version.all_codenames=REL
+ro.build.version.security_patch=2022-04-05
+ro.build.version.release_or_codename=12
+ro.build.version.preview_sdk_fingerprint=REL
+ro.build.version.min_supported_target_sdk=23
+ro.build.description=twrp_Zelda-eng 12 SP2A.220405.004 eng.tk.20261229.152447 test-keys
+ro.build.characteristics=default
+ro.secure=0
+ro.system.build.id=SP2A.220405.004
+ro.system.build.date=Tue Dec 29 20:39:29 CST 2026
+ro.system.build.date.utc=1798547969
+ro.system.build.tags=test-keys
+ro.system.build.type=eng
+ro.system.build.version.sdk=32
+ro.system.build.version.release=12
+ro.system.build.version.incremental=eng.tk.20261229.204036
+ro.system.build.version.release_or_codename=12
+ro.system.build.fingerprint=Lenovo/twrp_Zelda/Zelda:12/SP2A.220405.004/tk12292039:eng/test-keys
+ro.treble.enabled=true
+ro.product.cpu.abi=arm64-v8a
+ro.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.product.cpu.abilist32=armeabi-v7a,armeabi
+ro.product.cpu.abilist64=arm64-v8a
+ro.product.name=twrp_Zelda
+ro.product.brand=Lenovo
+ro.product.build.id=SP2A.220405.004
+ro.product.build.date=Tue Dec 29 20:39:29 CST 2026
+ro.product.build.date.utc=1798547969
+ro.product.build.tags=test-keys
+ro.product.build.type=eng
+ro.product.build.version.sdk=32
+ro.product.build.version.release=12
+ro.product.build.version.incremental=eng.tk.20261229.204036
+ro.product.build.version.release_or_codename=12
+ro.product.build.fingerprint=Lenovo/twrp_Zelda/Zelda:12/SP2A.220405.004/tk12292039:eng/test-keys
+ro.product.model=Lenovo L70121
+ro.product.device=Zelda
+ro.product.system.name=twrp_Zelda
+ro.product.system.brand=Lenovo
+ro.product.system.model=Lenovo L70121
+ro.product.system.device=Zelda
+ro.product.system.manufacturer=lenovo
+ro.product.product.name=twrp_Zelda
+ro.product.product.brand=Lenovo
+ro.product.product.model=Lenovo L70121
+ro.product.product.device=Zelda
+ro.product.product.manufacturer=lenovo
+ro.product.system_ext.name=twrp_Zelda
+ro.product.system_ext.brand=Lenovo
+ro.product.system_ext.model=Lenovo L70121
+ro.product.system_ext.device=Zelda
+ro.product.system_ext.manufacturer=lenovo
+ro.product.manufacturer=lenovo
+ro.debuggable=1
+ro.system_ext.build.id=SP2A.220405.004
+ro.system_ext.build.date=Tue Dec 29 15:18:48 CST 2026
+ro.system_ext.build.date.utc=1798528728
+ro.system_ext.build.tags=test-keys
+ro.system_ext.build.type=eng
+ro.system_ext.build.version.sdk=32
+ro.system_ext.build.version.release=12
+ro.system_ext.build.version.incremental=eng.tk.20261229.152447
+ro.system_ext.build.version.release_or_codename=12
+ro.system_ext.build.fingerprint=Lenovo/twrp_Zelda/Zelda:12/SP2A.220405.004/tk12291518:eng/test-keys
+ro.actionable_compatible_property.enabled=true
+ro.vendor.build.id=SP2A.220405.004
+ro.vendor.build.date=Tue Dec 29 20:58:27 CST 2026
+ro.vendor.build.date.utc=1798549107
+ro.vendor.build.tags=test-keys
+ro.vendor.build.type=eng
+ro.vendor.build.version.sdk=32
+ro.vendor.build.version.release=12
+ro.vendor.build.version.incremental=eng.tk.20261229.205933
+ro.vendor.build.version.release_or_codename=12
+ro.vendor.build.fingerprint=Lenovo/twrp_Zelda/Zelda:12/SP2A.220405.004/tk12292058:eng/test-keys
+ro.vendor.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.vendor.product.cpu.abilist32=armeabi-v7a,armeabi
+ro.vendor.product.cpu.abilist64=arm64-v8a
+ro.product.board=atoll
+ro.product.vendor.name=twrp_Zelda
+ro.product.vendor.brand=Lenovo
+ro.product.vendor.model=Lenovo L70121
+ro.product.vendor.device=Zelda
+ro.product.vendor.manufacturer=lenovo
+ro.product.first_api_level=30
+ro.cold_boot_done=true
+ro.bionic.arch=arm64
+ro.bionic.2nd_arch=arm
+ro.bionic.cpu_variant=generic
+ro.bionic.2nd_cpu_variant=cortex-a9
+ro.dalvik.vm.native.bridge=0
+ro.zygote=zygote64_32
+dalvik.vm.isa.arm.variant=cortex-a9
+dalvik.vm.isa.arm.features=default
+dalvik.vm.isa.arm64.variant=generic
+dalvik.vm.isa.arm64.features=default
+dalvik.vm.dexopt.secondary=true
+dalvik.vm.dexopt.thermal-cutoff=2
+dalvik.vm.usejit=true
+dalvik.vm.madvise.artfile.size=4294967295
+dalvik.vm.madvise.odexfile.size=104857600
+dalvik.vm.madvise.vdexfile.size=104857600
+dalvik.vm.lockprof.threshold=500
+dalvik.vm.dex2oat-Xms=64m
+dalvik.vm.dex2oat-Xmx=512m
+dalvik.vm.minidebuginfo=true
+dalvik.vm.appimageformat=lz4
+dalvik.vm.usejitprofiles=true
+dalvik.vm.image-dex2oat-Xms=64m
+dalvik.vm.image-dex2oat-Xmx=64m
+dalvik.vm.image-dex2oat-filter=extract
+dalvik.vm.dex2oat-minidebuginfo=true
+dalvik.vm.dex2oat-max-image-block-size=524288
+dalvik.vm.dex2oat-resolve-startup-strings=true
+dalvik.vm.dex2oat-updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt
+persist.sys.dalvik.vm.lib.2=libart.so
+debug.atrace.tags.enableflags=0
+ro.twrp.boot=1
+ro.twrp.version=3.7.1_12-0
+ro.twrp.fastbootd=0
+ro.wifi.channels=
+ro.allow.mock.location=1
+ro.build.selinux=1
+ro.iorapd.enable=true
+ro.kernel.android.checkjni=1
+ro.kernel.version=4.14
+ro.system.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.system.product.cpu.abilist32=armeabi-v7a,armeabi
+ro.system.product.cpu.abilist64=arm64-v8a
+ro.product.locale=en-US
+ro.postinstall.fstab.prefix=/system
+fbe.contents=aes-256-xts
+fbe.filenames=aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0
+twrp.all.users.decrypted=true
+twrp.apex.loaded=true
+twrp.apex.flattened=true
+twrp.user.0.decrypt=1
+twrp.super.symlinks_created=true
+twrp.crypto.start=1
+twrp.decrypt.done=true
+twrp.modules.loaded=true
+twrp.crash_counter=0
+twrp.action_complete=0
+twrp.mount_to_decrypt=1
+fstab.additional=0
+metadata.contents=aes-256-xts
+metadata.filenames=wrappedkey_v0
+keymaster_ver=
+ro.boot.slot_suffix=_a
+ro.boot.fstab_suffix=default
+ro.boot.dynamic_partitions=true
+ro.hwui.use_vulkan=
+ro.board.platform=atoll
+ro.build.ab_update=true
+ro.carrier=unknown
+pm.dexopt.ab-ota=speed-profile
+pm.dexopt.shared=speed
+pm.dexopt.cmdline=verify
+pm.dexopt.install=speed-profile
+pm.dexopt.inactive=verify
+pm.dexopt.bg-dexopt=speed-profile
+pm.dexopt.first-boot=extract
+pm.dexopt.install-bulk=speed-profile
+pm.dexopt.install-fast=skip
+pm.dexopt.install-bulk-secondary=verify
+pm.dexopt.install-bulk-downgraded=verify
+pm.dexopt.install-bulk-secondary-downgraded=extract
+sys.usb.ffs.ready=1
+ro.build.fingerprint=Lenovo/twrp_Zelda/Zelda:12/SP2A.220405.004/eng.tk.20261229.152447:eng/test-keys
+ro.gsid.image_running=0
+gsid.image_installed=0
+hwservicemanager.ready=true
+sys.init.perf_lsm_hooks=1
+init.svc.logd=running
+init.svc.ueventd=running
+init.svc.recovery=running
+init.svc.keystore2=running
+init.svc.servicemanager=running
+init.svc.zelda-boot-hal=running
+init.svc.zelda-qseecomd=running
+init.svc.zelda-keymaster=running
+init.svc.hwservicemanager=running
+init.svc.zelda-gatekeeper=running
+init.svc.vndservicemanager=running
+init.svc.adbd=running
+init.svc_debug_pid.adbd=599
+init.svc_debug_pid.logd=517
+init.svc_debug_pid.ueventd=505
+init.svc_debug_pid.recovery=521
+init.svc_debug_pid.keystore2=560
+init.svc_debug_pid.servicemanager=519
+init.svc_debug_pid.zelda-boot-hal=559
+init.svc_debug_pid.zelda-qseecomd=556
+init.svc_debug_pid.zelda-keymaster=557
+init.svc_debug_pid.hwservicemanager=518
+init.svc_debug_pid.zelda-gatekeeper=558
+init.svc_debug_pid.vndservicemanager=520
+keystore.crash_count=0
+log.tag.stats_log=I
+ro.logd.size.stats=64K
+ro.logd.kernel=true
+ro.product.ab_ota_partitions=boot,dtbo,recovery,vbmeta,vbmeta_system,system,system_ext,product,vendor
+persist.debug.dalvik.vm.core_platform_api_policy=just-warn
+pm.dexopt.post-boot=extract
+pm.dexopt.boot-after-ota=extract
+ro.property_service.version=2
+ro.minui.pixel_format=RGBX_8888
+ro.minui.overscan_percent=0
+selinux.restorecon_recursive=/data/misc_ce/0
+ro.boot.serialno=8S007203H004ZN6011C008L
+ro.serialno=8S007203H004ZN6011C008L
+service.adb.root=1
+ro.sf.lcd_density=320
+dev.mnt.blk.apex=dm-0
+dev.mnt.blk.data=dm-4
+dev.mnt.blk.sdcard=dm-4
+dev.mnt.blk.vendor=dm-3
+dev.mnt.blk.vendor.firmware_mnt=sde
+dev.mnt.blk.metadata=sda
+dev.mnt.blk.system_root=
+net.bt.name=Android
+persist.sys.usb.config=adb
+persist.sys.disable_rescue=true
+ro.config.ringtone=Ring_Synth_04.ogg
+ro.config.alarm_alert=Alarm_Classic.ogg
+ro.config.notification_sound=OnTheHunt.ogg
+tombstoned.max_tombstone_count=50
+persist.traced.enable=1
+sys.usb.state=adb
+sys.usb.config=adb
+sys.usb.configfs=1
+sys.usb.controller=a600000.dwc3
+ro.odm.build.id=SP2A.220405.004
+ro.odm.build.tags=test-keys
+ro.odm.build.type=eng
+ro.odm.build.version.sdk=32
+ro.odm.build.version.release=12
+ro.odm.build.version.release_or_codename=12
+ro.odm.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.odm.product.cpu.abilist32=armeabi-v7a,armeabi
+ro.odm.product.cpu.abilist64=arm64-v8a
+vendor.sys.listeners.registered=true
+ro.vendor.build.security_patch=2021-05-05
+ro.vndk.version=32
+ro.product.vndk.version=32
+ro.crypto.metadata.enabled=true
+ro.crypto.fs_crypto_blkdev=/dev/block/dm-4
+ro.crypto.uses_fs_ioc_add_encryption_key=true
+ro.crypto.type=file
+ro.crypto.state=encrypted
+
+I:Overriding ro.build.date.utc with value: "0"
+I:Overriding ro.bootimage.build.date.utc with value: "0"
+I:Overriding ro.vendor.build.date.utc with value: "0"
+I:Overriding ro.system.build.date.utc with value: "0"
+I:Overriding ro.system_ext.build.date.utc with value: "0"
+I:Overriding ro.product.build.date.utc with value: "0"
+I:Overriding ro.odm.build.date.utc with value: "0"
+copying '/data/misc/keystore/persistent.sqlite' to '/tmp/misc/keystore/persistent.sqlite'
+Updating partition details...
+I:checking for twrp app
+I:Data backup size is 1215MB, free: 41296MB.
+...done
+tw_get_context got selinux context: u:object_r:media_rw_data_file:s0, file: /data/media/0
+I:Got default contexts and file mode for storage files.
+SELinux contexts loaded from /file_contexts
+Full SELinux support is present.
+I:Switching packages (TWRP)
+
+
+Partition Logs:
+/system_root | /dev/block/dm-0 | Size: 1317MB Used: 1313MB Free: 4MB Backup Size: 1313MB
+   Flags: Can_Be_Mounted IsPresent SlotSelect Mount_Read_Only Is_Super 
+   Primary_Block_Device: /dev/block/dm-0
+   Display_Name: System
+   Storage_Name: System
+   Backup_Path: /system_root
+   Backup_Name: system
+   Backup_Display_Name: System
+   Storage_Path: /system_root
+   Current_File_System: ext4
+   Fstab_File_System: ext4
+   Backup_Method: files
+
+/system_ext | /dev/block/dm-1 | Size: 323MB Used: 322MB Free: 0MB Backup Size: 322MB
+   Flags: Can_Be_Mounted IsPresent SlotSelect Mount_Read_Only Is_Super 
+   Primary_Block_Device: /dev/block/dm-1
+   Display_Name: System_EXT
+   Storage_Name: System_EXT
+   Backup_Path: /system_ext
+   Backup_Name: System_EXT
+   Backup_Display_Name: System_EXT
+   Storage_Path: /system_ext
+   Current_File_System: ext4
+   Fstab_File_System: ext4
+   Backup_Method: files
+
+/vendor | /dev/block/dm-3 | Size: 590MB Used: 589MB Free: 1MB Backup Size: 589MB
+   Flags: Can_Be_Mounted IsPresent SlotSelect Mount_Read_Only Is_Super 
+   Primary_Block_Device: /dev/block/dm-3
+   Display_Name: Vendor
+   Storage_Name: Vendor
+   Backup_Path: /vendor
+   Backup_Name: vendor
+   Backup_Display_Name: Vendor
+   Storage_Path: /vendor
+   Current_File_System: ext4
+   Fstab_File_System: ext4
+   Backup_Method: files
+
+/product | /dev/block/dm-2 | Size: 153MB Used: 153MB Free: 0MB Backup Size: 153MB
+   Flags: Can_Be_Mounted IsPresent SlotSelect Mount_Read_Only Is_Super 
+   Primary_Block_Device: /dev/block/dm-2
+   Display_Name: Product
+   Storage_Name: Product
+   Backup_Path: /product
+   Backup_Name: Product
+   Backup_Display_Name: Product
+   Storage_Path: /product
+   Current_File_System: ext4
+   Fstab_File_System: ext4
+   Backup_Method: files
+
+/metadata | /dev/block/sda11 | Size: 11MB Used: 0MB Free: 11MB Backup Size: 0MB
+   Flags: Can_Be_Mounted Can_Be_Wiped IsPresent 
+   Primary_Block_Device: /dev/block/sda11
+   Display_Name: Metadata
+   Storage_Name: Metadata
+   Backup_Path: /metadata
+   Backup_Name: metadata
+   Backup_Display_Name: Metadata
+   Storage_Path: /metadata
+   Current_File_System: ext4
+   Fstab_File_System: ext4
+   Backup_Method: files
+   Mount_Flags: 1030, Mount_Options: discard
+
+/data | /dev/block/dm-4 | Size: 43871MB Used: 1215MB Free: 41296MB Backup Size: 1215MB
+   Flags: Can_Be_Mounted Can_Be_Wiped Can_Be_Backed_Up Wipe_During_Factory_Reset Wipe_Available_in_GUI IsPresent Can_Be_Encrypted Is_Encrypted Is_Decrypted Has_Data_Media Can_Encrypt_Backup Use_Userdata_Encryption Is_Storage Is_Settings_Storage 
+   Symlink_Path: /data/media/0
+   Symlink_Mount_Point: /sdcard
+   Primary_Block_Device: /dev/block/sda14
+   Decrypted_Block_Device: /dev/block/dm-4
+   Display_Name: Data
+   Storage_Name: Internal Storage
+   Backup_Path: /data
+   Backup_Name: data
+   Backup_Display_Name: Data
+   Storage_Path: /data/media/0
+   Current_File_System: f2fs
+   Fstab_File_System: f2fs
+   Backup_Method: files
+   Mount_Flags: 1030, Mount_Options: discard,reserve_root=32768,resgid=1065,fsync_mode=nobarrier,inlinecrypt
+   MTP_Storage_ID: 65537
+   Metadata Key Directory: /metadata/vold/metadata_encryption
+
+/misc | /dev/block/sda3 | Size: 1MB
+   Flags: IsPresent 
+   Primary_Block_Device: /dev/block/sda3
+   Display_Name: misc
+   Storage_Name: misc
+   Backup_Path: /misc
+   Backup_Name: misc
+   Backup_Display_Name: misc
+   Storage_Path: /misc
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/boot | /dev/block/by-name/boot_a | Size: 64MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img SlotSelect 
+   Primary_Block_Device: /dev/block/by-name/boot
+   Display_Name: Boot
+   Storage_Name: boot
+   Backup_Path: /boot
+   Backup_Name: boot
+   Backup_Display_Name: Boot
+   Storage_Path: /boot
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/dtbo | /dev/block/by-name/dtbo_a | Size: 24MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img SlotSelect 
+   Primary_Block_Device: /dev/block/by-name/dtbo
+   Display_Name: dtbo
+   Storage_Name: dtbo
+   Backup_Path: /dtbo
+   Backup_Name: dtbo
+   Backup_Display_Name: dtbo
+   Storage_Path: /dtbo
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/recovery | /dev/block/by-name/recovery_a | Size: 96MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img SlotSelect 
+   Primary_Block_Device: /dev/block/by-name/recovery
+   Display_Name: Recovery
+   Storage_Name: recovery
+   Backup_Path: /recovery
+   Backup_Name: recovery
+   Backup_Display_Name: Recovery
+   Storage_Path: /recovery
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/vbmeta | /dev/block/by-name/vbmeta_a | Size: 0MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img SlotSelect 
+   Primary_Block_Device: /dev/block/by-name/vbmeta
+   Display_Name: vbmeta
+   Storage_Name: vbmeta
+   Backup_Path: /vbmeta
+   Backup_Name: vbmeta
+   Backup_Display_Name: vbmeta
+   Storage_Path: /vbmeta
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/external_sd |  | Size: 0MB Used: 0MB Free: 0MB Backup Size: 0MB
+   Flags: Can_Be_Mounted Can_Be_Wiped Wipe_Available_in_GUI Removable Is_Storage 
+   Display_Name: external_sd
+   Storage_Name: external_sd
+   Backup_Path: /external_sd
+   Backup_Name: external_sd
+   Backup_Display_Name: external_sd
+   Storage_Path: /external_sd
+   Current_File_System: vfat
+   Fstab_File_System: vfat
+   Backup_Method: files
+   Mount_Flags: 6, Mount_Options: 
+   MTP_Storage_ID: 65538
+
+/usb_otg |  | Size: 0MB Used: 0MB Free: 0MB Backup Size: 0MB
+   Flags: Can_Be_Mounted Can_Be_Wiped Wipe_Available_in_GUI Removable Is_Storage 
+   Display_Name: usb_otg
+   Storage_Name: usb_otg
+   Backup_Path: /usb_otg
+   Backup_Name: usb_otg
+   Backup_Display_Name: usb_otg
+   Storage_Path: /usb_otg
+   Current_File_System: vfat
+   Fstab_File_System: vfat
+   Backup_Method: files
+   Mount_Flags: 6, Mount_Options: 
+   MTP_Storage_ID: 65539
+
+/super | /dev/block/by-name/super | Size: 6144MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img 
+   Alternate_Block_Device: /dev/block/by-name/super
+   Display_Name: super
+   Backup_Path: /super
+   Backup_Name: super
+   Backup_Display_Name: Super (system system_ext vendor product)
+   Current_File_System: emmc
+   Backup_Method: dd
+
+I:No recovery folder found. Using default folder.
+I:Attempt to load settings from settings file...
+I:InfoManager file '/data/recovery/.twrps' not found.
+I:No recovery folder found. Using default folder.
+I:Backup folder set to '/data/media/0/TWRP/BACKUPS/8S007203H004ZN6011C008L'
+I:Version number saved to '/data/recovery/.version'
+I:Unable to mount '/external_sd'
+I:Actual block device: '', current file system: 'vfat'
+I:Unable to mount '/usb_otg'
+I:Actual block device: '', current file system: 'vfat'
+I:TWFunc::Set_Brightness: Setting brightness control to 4095
+I:Starting MTP
+I:Cannot find file /sys/class/android_usb/android0/idVendor
+I:Cannot find file /sys/class/android_usb/android0/idProduct
+I:[MTP] Starting MTP
+I:[MTP] created new mtpserver object
+I:sending message to add 65537 '/data/media/0' 'Internal Storage'
+I:Message sent, add storage ID: 65537 '/data/media/0'
+MTP Enabled
+I:[MTP] mtppipe add storage 65537 '/data/media/0'
+I:Attempt to load settings from settings file...
+I:InfoManager file '/data/recovery/.twrps' not found.
+I:No recovery folder found. Using default folder.
+I:Backup folder set to '/data/media/0/TWRP/BACKUPS/8S007203H004ZN6011C008L'
+I:Version number saved to '/data/recovery/.version'
+I:Unable to mount '/external_sd'
+I:Actual block device: '', current file system: 'vfat'
+I:Unable to mount '/usb_otg'
+I:Actual block device: '', current file system: 'vfat'
+I:TWFunc::Set_Brightness: Setting brightness control to 4095
+I:Starting Adb Backup FIFO
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/en.xml' directly
+parsing languageFile
+parsing languageFile done
+I:Translating partition display names
+I:No recovery folder found. Using default folder.
+I:Backup folder set to '/data/media/0/TWRP/BACKUPS/8S007203H004ZN6011C008L'
+I:checking for twrp app
+I:App not installed
+I:Switching packages (TWRP)
+I:Set page: 'main'
+I:Set page: 'clear_vars'
+I:Set page: 'main2'
+I:TWFunc::Set_Brightness: Setting brightness control to 5
+I:TWFunc::Set_Brightness: Setting brightness control to 0
+Atomic Commit succeedI:Command 'install /tmp/mini-test.zip' received
+I:Set page: 'singleaction_page'
+I:operation_start: 'TWRP CLI Command'
+I:Inserting 'install /tmp/mini-test.zip'
+I:command is: 'install'
+I:value is: '/tmp/mini-test.zip'
+Installing zip file '/tmp/mini-test.zip'
+I:Update binary zip
+Verifying package compatibility...
+Package doesn't contain compatibility.zip entry
+I:Extracting updater binary 'META-INF/com/google/android/update-binary'
+Atomic commit failed ret=-22
+I:Zip does not contain SELinux file_contexts file in its root.
+SELinux: Loaded file_contexts
+mini updater test start
+about to run program [/system/bin/sha256sum] with 4 args
+mini updater test start/dev/block/by-name/boot_a: OK
+mini updater test OK
+mini updater test OKscript succeeded: result was [mini updater test OK]I:Updater process ended with RC=0
+I:Install took 0 second(s).
+Done processing script file
+I:Done reading ORS command from command line
+Atomic Commit succeedI:TWFunc::Set_Brightness: Setting brightness control to 4095
+I:operation_end - status=0
+I:Set page: 'main2'
+I:Set overlay: ''
+I:Set overlay: 'slideout'
+I:TWFunc::Set_Brightness: Setting brightness control to 5
+I:TWFunc::Set_Brightness: Setting brightness control to 0
+Atomic Commit succeedI:Command 'install /tmp/mini-fail.zip' received
+I:Set page: 'singleaction_page'
+I:operation_start: 'TWRP CLI Command'
+I:Inserting 'install /tmp/mini-fail.zip'
+I:command is: 'install'
+I:value is: '/tmp/mini-fail.zip'
+Installing zip file '/tmp/mini-fail.zip'
+I:Update binary zip
+Verifying package compatibility...
+Package doesn't contain compatibility.zip entry
+I:Extracting updater binary 'META-INF/com/google/android/update-binary'
+Atomic commit failed ret=-22
+I:Zip does not contain SELinux file_contexts file in its root.
+SELinux: Loaded file_contexts
+mini fail test start
+about to run program [/system/bin/sha256sum] with 4 args
+mini fail test start/dev/block/by-name/boot_a: OK
+SHOULD NOT PRINT
+SHOULD NOT PRINTscript succeeded: result was [SHOULD NOT PRINT]I:Updater process ended with RC=0
+I:Install took 1 second(s).
+Done processing script file
+I:Done reading ORS command from command line
+Atomic Commit succeedI:TWFunc::Set_Brightness: Setting brightness control to 4095
+I:operation_end - status=0
+I:Set page: 'main2'
+I:Set overlay: ''
+I:Set overlay: ''
+I:Command 'install /tmp/mini-fail.zip' received
+I:Set page: 'singleaction_page'
+I:operation_start: 'TWRP CLI Command'
+I:Inserting 'install /tmp/mini-fail.zip'
+I:command is: 'install'
+I:value is: '/tmp/mini-fail.zip'
+Installing zip file '/tmp/mini-fail.zip'
+I:Update binary zip
+Verifying package compatibility...
+Package doesn't contain compatibility.zip entry
+I:Extracting updater binary 'META-INF/com/google/android/update-binary'
+I:Zip does not contain SELinux file_contexts file in its root.
+SELinux: Loaded file_contexts
+mini fail test start
+about to run program [/system/bin/sha256sum] with 4 args
+mini fail test start/dev/block/by-name/boot_a: FAILED
+run_program: child exited with status 1
+script aborted: assert failed: run_program("/system/bin/sha256sum", "-c", "/tmp/verify-fail.sha256") == 0
+assert failed: run_program("/system/bin/sha256sum", "-c", "/tmp/verify-fail.sha256") == 0error: 25
+Updater process ended with ERROR: 1
+I:Install took 1 second(s).
+Error installing zip file '/tmp/mini-fail.zip'
+Done processing script file
+I:Done reading ORS command from command line
+I:operation_end - status=0
+I:Set page: 'main2'
+I:TWFunc::Set_Brightness: Setting brightness control to 5
+I:TWFunc::Set_Brightness: Setting brightness control to 0
+Atomic Commit succeedAtomic Commit succeedI:TWFunc::Set_Brightness: Setting brightness control to 4095
+I:Set overlay: ''

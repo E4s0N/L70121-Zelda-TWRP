@@ -1,0 +1,57 @@
+Lenovo L70121 (Zelda_eea) current-system restore package
+=====================================================================
+Built:               2026-12-29 22:37:17
+Target device:       Lenovo L70121 / Zelda_eea (product device: Zelda)
+Build:               Android 11 / 14.0.693_210630
+Fingerprint:         Lenovo/Zelda_eea/Zelda:11/RKQ1.210209.002/14.0.693_210630:user/release-keys
+Active slot:         A (_a) ONLY
+Boot image:          Magisk-patched boot_a (root preserved)
+Recovery:            NOT included or modified (keeps your TWRP)
+Data / misc:         NOT included or modified (keeps user data)
+
+Contents written by the package
+---------------------------------------------------------------------
+  super.img            -> /dev/block/by-name/super               6,442,450,944 bytes  e605de3cde1b6a37ac8df5de09756fb42c96f7b71d32f03e21aafa1fca0994b6
+  boot.img             -> /dev/block/by-name/boot_a                67,108,864 bytes  2ed08426e6f0fa011de4c36ca8d8f677b7e5f7aab6ddf057b223d6f7e79d4a2d
+  dtbo.img             -> /dev/block/by-name/dtbo_a                25,165,824 bytes  5df194fc986041e0455e69e7257119a389a8c21680dcd1f8bfffdc7865e30344
+  vbmeta.img           -> /dev/block/by-name/vbmeta_a                  65,536 bytes  fdae341301164dac3aa0328d8cd432f8f56a2fda03ac37f4480aa7f76bb3411d
+  vbmeta_system.img    -> /dev/block/by-name/vbmeta_system_a           65,536 bytes  bacc63cb95d1552298fbd476a427e8aef8d0db9bef23834ef3eedb9761e9e545
+
+SHA-256 of the ZIP itself is in the adjacent .sha256 file.
+
+Requirements
+---------------------------------------------------------------------
+- Current slot must be A (_a), device codename Zelda.
+- TWRP must support ZIP64 and libziparchive (the current Zelda TWRP
+  build, SHA-256 6254e4dc612148c3feab62ed1386cd8a0608334de741729c5ce8fe88182898a9,
+  is the validated recovery).
+- Sufficient free space for the ZIP on internal storage, microSD or
+  USB OTG. The updater writes images straight to block devices and
+  only needs a tiny temporary file for the checksum list.
+- Battery at least 30-50%.
+
+How to flash
+---------------------------------------------------------------------
+1. Copy this ZIP to microSD, USB OTG or /sdcard/Download.
+2. Boot the device into TWRP (see current TWRP status).
+3. TWRP -> Install -> choose the ZIP -> Swipe to confirm.
+   The updater shows progress and verifies SHA-256 of every image
+   after writing. Wait for "All images verified successfully".
+4. Do not wipe data. Select Reboot -> System.
+   TWRP's ZIP installer logs to recovery.log; the updater output is
+   appended there.
+
+Notes
+---------------------------------------------------------------------
+- The package does not unmount TWRP's read-only /vendor and /apex
+  mounts; it writes the exact stock super.img that is already on this
+  device. On a device whose super has been changed, the raw write still
+  replaces all dynamic-partition metadata and data, and the first
+  reboot makes the new super visible. Do not interrupt flashing and do
+  not manually unmap partitions while the ZIP is running.
+- To build an unrooted stock-boot variant, replace images/boot.img with
+  stock-partition-backup/14.0.693_210630/edl/boot_a.img (SHA-256
+  c1cdc01fec51884e6fddbd3415365d30684a862f17e372b8bf23d570c33e311d,
+  identical to boot_b) and update the boot_a line in verify.sha256.
+  The default package keeps the current Magisk-patched boot_a.
+- Source snapshot and TWRP port: https://github.com/E4s0N/L70121-Zelda-TWRP
