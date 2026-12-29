@@ -1,0 +1,21 @@
+From: Zelda TWRP bring-up
+Subject: [PATCH] logical partitions: mount read-only
+
+Android dynamic partitions are read-only ext4 images (shared_blocks).
+TWRP's default Mount_Read_Only=false makes the first mount attempt RW,
+which ext4 rejects on this device; TWRP then gives up and logs mount
+failures for /system_root and /vendor.  Mark logical partitions read-only
+so TWRP mounts them successfully in read-only mode.
+
+--- a/bootable/recovery/partition.cpp
++++ b/bootable/recovery/partition.cpp
+@@ -1074,6 +1074,9 @@
+ 			break;
+ 		case TWFLAG_LOGICAL:
+ 			Is_Super = true;
++			// TW_LOGICAL_RO: dynamic partitions are read-only ext4 images
++			// (shared_blocks); mount them read-only instead of failing RW mounts.
++			Mount_Read_Only = true;
+ 			break;
+ 		case TWFLAG_FS_COMPRESS:
+ 			#ifdef TW_ENABLE_FS_COMPRESSION

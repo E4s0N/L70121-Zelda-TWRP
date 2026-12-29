@@ -1,0 +1,60 @@
+From: Zelda TWRP bring-up
+Subject: [PATCH] bootloader_message: fall back to by-name/misc in recovery
+
+TWRP writes /etc/fstab from its own partition list, and Write_Fstab() only
+emits mountable filesystems.  On this device /misc is an emmc image
+partition, so ReadDefaultFstab() either fails to find a "/misc" entry or may
+fail to read the generated fstab altogether.  clear_bootloader_message() then
+fails and the bootloader keeps re-entering recovery because the BCB command
+is never cleared.
+
+Prefer the normal fstab lookup, but always fall back to the standard by-name
+node so BCB clearing works in recovery even when the generated /etc/fstab is
+unusable.
+
+--- a/bootable/recovery/bootloader_message/bootloader_message.cpp
++++ b/bootable/recovery/bootloader_message/bootloader_message.cpp
+@@ -19,6 +19,7 @@
+ #include <errno.h>
+ #include <fcntl.h>
+ #include <string.h>
++#include <unistd.h>
+ 
+ #include <optional>
+ #include <string>
+@@ -53,14 +54,24 @@
+   Fstab fstab;
+-  if (!ReadDefaultFstab(&fstab)) {
+-    *err = "failed to read default fstab";
+-    return "";
+-  }
+-  for (const auto& entry : fstab) {
+-    if (entry.mount_point == "/misc") {
+-      return entry.blk_device;
+-    }
+-  }
+-
+-  *err = "failed to find /misc partition";
++  bool have_fstab = ReadDefaultFstab(&fstab);
++  if (have_fstab) {
++    for (const auto& entry : fstab) {
++      if (entry.mount_point == "/misc") {
++        return entry.blk_device;
++      }
++    }
++  }
++
++  // TW_MISC_FALLBACK: TWRP's /etc/fstab only lists mountable filesystems, so
++  // the emmc /misc image partition is absent there.  Use the standard
++  // by-name node so clear_bootloader_message() still works in recovery.
++  if (access("/dev/block/by-name/misc", F_OK) == 0) {
++    return "/dev/block/by-name/misc";
++  }
++
++  if (!have_fstab) {
++    *err = "failed to read default fstab";
++  } else {
++    *err = "failed to find /misc partition";
++  }
+   return "";
+ }
