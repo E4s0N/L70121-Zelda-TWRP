@@ -1,0 +1,1 @@
+adb: error: failed to stat remote object '/dev/block/by-name/vbmeta_a': Permission denied

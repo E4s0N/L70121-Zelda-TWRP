@@ -1,0 +1,84 @@
+﻿Category,Package,Label,Version name,Version code,Original APK,Local APK,APK has DEX,APK count,Packaged sidecar files
+"Lenovo feedback, installed under /data",com.zui.feedback,Feedback,2.6.00.0010,26000010,/data/app/FeedBack/FeedBack.apk,files/data/app/FeedBack/FeedBack.apk,True,1,0
+OEM or bundled partner,com.baidu.map.location,NetworkLocation,5.2.0,52,/system/priv-app/ZuiBaiduMap_PRC/ZuiBaiduMap_PRC.apk,files/system/priv-app/ZuiBaiduMap_PRC/ZuiBaiduMap_PRC.apk,True,1,2
+OEM or bundled partner,com.lenovo.browser.hd,联想浏览器HD,1.0.0.4_hd_rls,100000004,/system/priv-app/GreenTeaBrowser/GreenTeaBrowser.apk,files/system/priv-app/GreenTeaBrowser/GreenTeaBrowser.apk,True,1,2
+OEM or bundled partner,com.lenovo.lsf,联想帐号,V4.4.7.0012p,10080012,/system/priv-app/LenovoID_PRC/LenovoID_PRC.apk,files/system/priv-app/LenovoID_PRC/LenovoID_PRC.apk,True,1,2
+OEM or bundled partner,com.lenovo.lsf.device,Device Service,V5.0.2.0114tn,500020114,/system/priv-app/LSFDevice_PRC/LSFDevice_PRC.apk,files/system/priv-app/LSFDevice_PRC/LSFDevice_PRC.apk,True,1,3
+OEM or bundled partner,com.motorola.motocit,CQATest,6.0.3,303,/system/priv-app/CQATest/CQATest.apk,files/system/priv-app/CQATest/CQATest.apk,True,1,2
+OEM or bundled partner,com.ontim.cit,CIT Tool,0.1_2006011451,4,/system/app/OntimCit/OntimCit.apk,files/system/app/OntimCit/OntimCit.apk,True,1,2
+OEM or bundled partner,com.ontim.controllercali,Controller Calibration,0.1_202012011000,4,/system/app/ControllerCali/ControllerCali.apk,files/system/app/ControllerCali/ControllerCali.apk,True,1,2
+OEM or bundled partner,com.ontim.countrycode,CountryCode,11,30,/system/app/CountryCode/CountryCode.apk,files/system/app/CountryCode/CountryCode.apk,True,1,0
+OEM or bundled partner,com.ontim.gamepad,GamepadMapping,11,30,/system/priv-app/GamepadMapping/GamepadMapping.apk,files/system/priv-app/GamepadMapping/GamepadMapping.apk,True,1,0
+OEM or bundled partner,com.ontim.joystickcalibration,JoystickCalibration,11,30,/system/app/JoyStickCali/JoyStickCali.apk,files/system/app/JoyStickCali/JoyStickCali.apk,True,1,2
+OEM or bundled partner,com.ontim.ontimlog,LogTool,11,30,/system/priv-app/LogTool/LogTool.apk,files/system/priv-app/LogTool/LogTool.apk,True,1,0
+OEM or bundled partner,com.sohu.inputmethod.sogou.tv,搜狗输入法,7.4.107.210514,460,/system/priv-app/Sougou_input_PRC/Sougou_input_PRC.apk,files/system/priv-app/Sougou_input_PRC/Sougou_input_PRC.apk,True,1,2
+OEM or bundled partner,com.tencent.mia.tms,TMS系统服务,2.1.0.003,2010003,/system/priv-app/TmsCore/TmsCore.apk,files/system/priv-app/TmsCore/TmsCore.apk,True,1,2
+OEM or bundled partner,com.tencent.qgamehd,企鹅电竞,1.0.0.22,22,/system/priv-app/Qgame_tx_PRC/Qgame_tx_PRC.apk,files/system/priv-app/Qgame_tx_PRC/Qgame_tx_PRC.apk,True,1,7
+OEM or bundled partner,com.tencent.southpole.appstore,App Store,2.0.0.060.0617.0f560c8f5.db,2000060,/system/app/AppStore_PRC/AppStore_PRC.apk,files/system/app/AppStore_PRC/AppStore_PRC.apk,True,1,19
+OEM or bundled partner,com.tencent.southpole.gamepad.launcher,GamePadLauncher,1.0.0.001.0625.c239159.rb.test,1000001,/system_ext/priv-app/GamePadLauncher/GamePadLauncher.apk,files/system_ext/priv-app/GamePadLauncher/GamePadLauncher.apk,True,1,2
+OEM or bundled partner,com.tencent.southpole.gamepad.quicksetting,QuickSetting,1.0.0.001.9cf1aca.eb.rtest,1000001,/system_ext/priv-app/GamePadQuickSetting/GamePadQuickSetting.apk,files/system_ext/priv-app/GamePadQuickSetting/GamePadQuickSetting.apk,True,1,2
+OEM or bundled partner,com.tencent.start.tv,START云游戏,0.10.600.5556,5342,/system/priv-app/App_tv_PRC/App_tv_PRC.apk,files/system/priv-app/App_tv_PRC/App_tv_PRC.apk,True,1,9
+OEM or bundled partner,com.zui.bugtogo,Bug2Go,1.0.0974,100974,/system/priv-app/ZuiBug2Go_PRC/ZuiBug2Go_PRC.apk,files/system/priv-app/ZuiBug2Go_PRC/ZuiBug2Go_PRC.apk,True,1,3
+OEM or bundled partner,com.zui.calendar,Calendar,6.0.1.0162.210517.2e3913d,6010162,/system/priv-app/LenovoCalendar_PRC/LenovoCalendar_PRC.apk,files/system/priv-app/LenovoCalendar_PRC/LenovoCalendar_PRC.apk,True,1,2
+OEM or bundled partner,com.zui.cloudservice,联想乐云,6.2.0.88,88060236,/system/priv-app/XuiEasySync_PRC/XuiEasySync_PRC.apk,files/system/priv-app/XuiEasySync_PRC/XuiEasySync_PRC.apk,True,1,4
+OEM or bundled partner,com.zui.deskclock,Clock,5.6.1.0763,5610763,/system/priv-app/LenovoClock_PRC/LenovoClock_PRC.apk,files/system/priv-app/LenovoClock_PRC/LenovoClock_PRC.apk,True,1,2
+OEM or bundled partner,com.zui.filemanager.pad,File Manager,6.0.0.77,77060030,/system/app/ZuiFileManager/ZuiFileManager.apk,files/system/app/ZuiFileManager/ZuiFileManager.apk,True,1,4
+OEM or bundled partner,com.zui.gallery,Gallery,13.1.0.060.210518.e24c19f,23100060,/system/priv-app/ZuiGallery_PRC/ZuiGallery_PRC.apk,files/system/priv-app/ZuiGallery_PRC/ZuiGallery_PRC.apk,True,1,2
+OEM or bundled partner,com.zui.legalinfo,LegalInfo,1.0,1,/system/app/SetupWizardPrivacy/SetupWizardPrivacy.apk,files/system/app/SetupWizardPrivacy/SetupWizardPrivacy.apk,True,1,2
+OEM or bundled partner,com.zui.ota,Sys Upd,6.6.02.00455,660200455,/system/priv-app/XuiSystemUpgrade/XuiSystemUpgrade.apk,files/system/priv-app/XuiSystemUpgrade/XuiSystemUpgrade.apk,True,1,2
+OEM or bundled partner,com.zui.otaserver,SystemUpdateServer,6.2.02.00018,620200018,/system/priv-app/XuiSystemUpgradeServer/XuiSystemUpgradeServer.apk,files/system/priv-app/XuiSystemUpgradeServer/XuiSystemUpgradeServer.apk,True,1,2
+OEM or bundled partner,com.zui.sdac,sdac,1.1.1216,111216,/system/priv-app/SDAC+_PRC/SDAC+_PRC.apk,files/system/priv-app/SDAC+_PRC/SDAC+_PRC.apk,True,1,2
+OEM or bundled partner,com.zui.xlog,Xlog,1.2.0020,120020,/system/priv-app/ZuiXlog_PRC/ZuiXlog_PRC.apk,files/system/priv-app/ZuiXlog_PRC/ZuiXlog_PRC.apk,True,1,2
+Qualcomm platform,com.qti.confuridialer,Conference URI Dialer,11,30,/system_ext/app/ConfURIDialer/ConfURIDialer.apk,files/system_ext/app/ConfURIDialer/ConfURIDialer.apk,True,1,2
+Qualcomm platform,com.qti.diagservices,,11,30,/system_ext/app/QTIDiagServices/QTIDiagServices.apk,files/system_ext/app/QTIDiagServices/QTIDiagServices.apk,True,1,2
+Qualcomm platform,com.qti.dpmserviceapp,,11,30,/system_ext/priv-app/dpmserviceapp/dpmserviceapp.apk,files/system_ext/priv-app/dpmserviceapp/dpmserviceapp.apk,True,1,2
+Qualcomm platform,com.qti.ltebc,LTE Broadcast Manager,MSDC_LA_5.4.00.00.0,5400000,/system_ext/priv-app/QAS_DVC_MSP/QAS_DVC_MSP.apk,files/system_ext/priv-app/QAS_DVC_MSP/QAS_DVC_MSP.apk,True,1,2
+Qualcomm platform,com.qti.pasrservice,,11,30,/vendor/app/pasrservice/pasrservice.apk,files/vendor/app/pasrservice/pasrservice.apk,True,1,2
+Qualcomm platform,com.qti.qualcomm.datastatusnotification,,11,30,/system_ext/app/datastatusnotification/datastatusnotification.apk,files/system_ext/app/datastatusnotification/datastatusnotification.apk,True,1,2
+Qualcomm platform,com.qti.qualcomm.deviceinfo,Device Info,11,30,/system_ext/app/DeviceInfo/DeviceInfo.apk,files/system_ext/app/DeviceInfo/DeviceInfo.apk,True,1,2
+Qualcomm platform,com.qti.service.colorservice,,1.0,1,/system_ext/app/colorservice/colorservice.apk,files/system_ext/app/colorservice/colorservice.apk,True,1,0
+Qualcomm platform,com.qti.snapdragon.qdcm_ff,QDCM-FF,1.0,1,/system_ext/app/QdcmFF/QdcmFF.apk,files/system_ext/app/QdcmFF/QdcmFF.apk,True,1,0
+Qualcomm platform,com.qti.xdivert,Smart-Divert,11,30,/system_ext/app/xdivert/xdivert.apk,files/system_ext/app/xdivert/xdivert.apk,True,1,2
+Qualcomm platform,com.qualcomm.atfwd,,11,30,/system_ext/app/atfwd/atfwd.apk,files/system_ext/app/atfwd/atfwd.apk,True,1,2
+Qualcomm platform,com.qualcomm.embms,,1.0,1,/system_ext/app/embms/embms.apk,files/system_ext/app/embms/embms.apk,True,1,2
+Qualcomm platform,com.qualcomm.qcrilmsgtunnel,,11,30,/system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk,files/system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.callfeaturessetting,CallFeatureSetting,11,30,/product/app/CallFeaturesSetting/CallFeaturesSetting.apk,files/product/app/CallFeaturesSetting/CallFeaturesSetting.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.cne,,1.0,1,/vendor/app/CneApp/CneApp.apk,files/vendor/app/CneApp/CneApp.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.confdialer,ConfDialer,11,30,/system_ext/app/ConferenceDialer/ConferenceDialer.apk,files/system_ext/app/ConferenceDialer/ConferenceDialer.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.devicestatisticsservice,,11,30,/system_ext/app/DeviceStatisticsService/DeviceStatisticsService.apk,files/system_ext/app/DeviceStatisticsService/DeviceStatisticsService.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.dynamicddsservice,,1.0,1,/system_ext/app/DynamicDDSService/DynamicDDSService.apk,files/system_ext/app/DynamicDDSService/DynamicDDSService.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.improvetouch.service,,11,30,/vendor/app/com.qualcomm.qti.improvetouch.service/com.qualcomm.qti.improvetouch.service.apk,files/vendor/app/com.qualcomm.qti.improvetouch.service/com.qualcomm.qti.improvetouch.service.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.ims,,1.0,1,/system_ext/app/imssettings/imssettings.apk,files/system_ext/app/imssettings/imssettings.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.lpa,,11,30,/system_ext/app/uimlpaservice/uimlpaservice.apk,files/system_ext/app/uimlpaservice/uimlpaservice.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.lsarservice,,11,30,/system/app/lSarService/lSarService.apk,files/system/app/lSarService/lSarService.apk,True,1,0
+Qualcomm platform,com.qualcomm.qti.performancemode,Performance Mode,11,30,/system_ext/app/PerformanceMode/PerformanceMode.apk,files/system_ext/app/PerformanceMode/PerformanceMode.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.poweroffalarm,PowerOffAlarm,11,30,/product/app/PowerOffAlarm/PowerOffAlarm.apk,files/product/app/PowerOffAlarm/PowerOffAlarm.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.qccauthmgr,QCC-AUTHMGR,11,30,/system_ext/app/QCC-AUTHMGR/QCC-AUTHMGR.apk,files/system_ext/app/QCC-AUTHMGR/QCC-AUTHMGR.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.qdma,QCC,QCC2.0-20210203-4eba9c5,6,/system_ext/app/QCC/QCC.apk,files/system_ext/app/QCC/QCC.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.qms.service.trustzoneaccess,,11,30,/vendor/app/TrustZoneAccessService/TrustZoneAccessService.apk,files/vendor/app/TrustZoneAccessService/TrustZoneAccessService.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.qtisystemservice,,11,30,/system_ext/app/QtiSystemService/QtiSystemService.apk,files/system_ext/app/QtiSystemService/QtiSystemService.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.remoteSimlockAuth,,11,30,/system_ext/app/remoteSimLockAuthentication/remoteSimLockAuthentication.apk,files/system_ext/app/remoteSimLockAuthentication/remoteSimLockAuthentication.apk,False,1,0
+Qualcomm platform,com.qualcomm.qti.seccamservice,SecCamService,2.2,2,/system_ext/priv-app/seccamservice/seccamservice.apk,files/system_ext/priv-app/seccamservice/seccamservice.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.server.wigig.tethering.rro,,1.0,1,/system_ext/app/WigigTetheringRRO/WigigTetheringRRO.apk,files/system_ext/app/WigigTetheringRRO/WigigTetheringRRO.apk,False,1,0
+Qualcomm platform,com.qualcomm.qti.services.secureui,Secure UI Service,1.0,1,/system_ext/app/com.qualcomm.qti.services.secureui/com.qualcomm.qti.services.secureui.apk,files/system_ext/app/com.qualcomm.qti.services.secureui/com.qualcomm.qti.services.secureui.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.services.systemhelper,System Helper Service,1.0,1,/system_ext/priv-app/com.qualcomm.qti.services.systemhelper/com.qualcomm.qti.services.systemhelper.apk,files/system_ext/priv-app/com.qualcomm.qti.services.systemhelper/com.qualcomm.qti.services.systemhelper.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.simcontacts,SimContacts,1.0.0,1,/system_ext/app/SimContact/SimContact.apk,files/system_ext/app/SimContact/SimContact.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.telephonyservice,,11,30,/system_ext/app/QtiTelephonyService/QtiTelephonyService.apk,files/system_ext/app/QtiTelephonyService/QtiTelephonyService.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.uceShimService,uceShimService,11,30,/system_ext/app/uceShimService/uceShimService.apk,files/system_ext/app/uceShimService/uceShimService.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.uim,,11,30,/system_ext/app/remotesimlockservice/remotesimlockservice.apk,files/system_ext/app/remotesimlockservice/remotesimlockservice.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.uimGbaApp,,11,30,/system_ext/app/uimgbaservice/uimgbaservice.apk,files/system_ext/app/uimgbaservice/uimgbaservice.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.workloadclassifier,,11,30,/system_ext/app/workloadclassifier/workloadclassifier.apk,files/system_ext/app/workloadclassifier/workloadclassifier.apk,True,1,2
+Qualcomm platform,com.qualcomm.qti.xrvd.service,XRVD,11,30,/system_ext/priv-app/xrvdservice/xrvdservice.apk,files/system_ext/priv-app/xrvdservice/xrvdservice.apk,True,1,2
+Qualcomm platform,com.qualcomm.timeservice,,11,30,/vendor/app/TimeService/TimeService.apk,files/vendor/app/TimeService/TimeService.apk,True,1,2
+Qualcomm platform,com.qualcomm.uimremoteclient,,11,30,/system_ext/app/uimremoteclient/uimremoteclient.apk,files/system_ext/app/uimremoteclient/uimremoteclient.apk,True,1,2
+Qualcomm platform,com.qualcomm.uimremoteserver,,11,30,/system_ext/app/uimremoteserver/uimremoteserver.apk,files/system_ext/app/uimremoteserver/uimremoteserver.apk,True,1,2
+Qualcomm platform,com.qualcomm.wfd.service,Wfd Service,2.0,2,/system_ext/priv-app/WfdService/WfdService.apk,files/system_ext/priv-app/WfdService/WfdService.apk,True,1,2
+Qualcomm platform,org.codeaurora.ims,,1.0,1,/system_ext/priv-app/ims/ims.apk,files/system_ext/priv-app/ims/ims.apk,True,1,2
+Qualcomm platform,vendor.qti.hardware.cacert.server,,1.0,1,/vendor/app/CACertService/CACertService.apk,files/vendor/app/CACertService/CACertService.apk,True,1,2
+Qualcomm platform,vendor.qti.iwlan,,1.0,1,/vendor/app/IWlanService/IWlanService.apk,files/vendor/app/IWlanService/IWlanService.apk,True,1,2
+Stock overlays,android.overlay.common.q7203,,11,30,/vendor/overlay/FrameworksResCommonQ7203.apk,files/vendor/overlay/FrameworksResCommonQ7203.apk,False,1,0
+Stock overlays,android.overlay.target,,11,30,/vendor/overlay/FrameworksResTarget.apk,files/vendor/overlay/FrameworksResTarget.apk,False,1,0
+Stock overlays,com.android.wifi.resources.overlay.target,,11,30,/vendor/overlay/WifiResTarget.apk,files/vendor/overlay/WifiResTarget.apk,False,1,0
+Stock system UI,com.android.settings,Settings,11,30,/system_ext/priv-app/Settings/Settings.apk,files/system_ext/priv-app/Settings/Settings.apk,True,1,2
+Stock system UI,com.android.systemui,System UI,11,30,/system_ext/priv-app/SystemUI/SystemUI.apk,files/system_ext/priv-app/SystemUI/SystemUI.apk,True,1,2
+Zelda launcher,com.android.launcher3,Quickstep,1.0.0.0067-R,1000067,/system_ext/priv-app/GamingLauncher/GamingLauncher.apk,files/system_ext/priv-app/GamingLauncher/GamingLauncher.apk,True,1,0

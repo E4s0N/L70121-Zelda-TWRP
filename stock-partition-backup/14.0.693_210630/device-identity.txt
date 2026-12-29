@@ -1,0 +1,9 @@
+uid=2000(shell) gid=2000(shell) groups=2000(shell),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid) context=u:r:shell:s0
+ro.build.fingerprint=Lenovo/Zelda_eea/Zelda:11/RKQ1.210209.002/14.0.693_210630:user/release-keys
+ro.product.model=Lenovo L70121
+ro.product.name=Zelda_eea
+ro.build.type=user
+ro.debuggable=0
+ro.boot.slot_suffix=_a
+ro.boot.dynamic_partitions=true
+su unavailable

@@ -1,0 +1,44 @@
+
+/dev/block/by-name/boot_a -> /dev/block/sde11
+brw------- 1 root root u:object_r:boot_block_device:s0  8,  75 1970-01-01 08:59 /dev/block/by-name/boot_a
+dd: /dev/block/by-name/boot_a: Permission denied
+
+/dev/block/by-name/boot_b -> /dev/block/sde31
+brw------- 1 root root u:object_r:boot_block_device:s0  259,  15 1970-01-01 08:59 /dev/block/by-name/boot_b
+dd: /dev/block/by-name/boot_b: Permission denied
+
+/dev/block/by-name/dtbo_a -> /dev/block/sde17
+brw------- 1 root root u:object_r:vendor_custom_ab_block_device:s0  259,   1 1970-01-01 08:59 /dev/block/by-name/dtbo_a
+dd: /dev/block/by-name/dtbo_a: Permission denied
+
+/dev/block/by-name/dtbo_b -> /dev/block/sde37
+brw------- 1 root root u:object_r:vendor_custom_ab_block_device:s0  259,  21 1970-01-01 08:59 /dev/block/by-name/dtbo_b
+dd: /dev/block/by-name/dtbo_b: Permission denied
+
+/dev/block/by-name/recovery_a -> /dev/block/sda7
+brw------- 1 root root u:object_r:recovery_block_device:s0  8,   7 1970-01-01 08:59 /dev/block/by-name/recovery_a
+dd: /dev/block/by-name/recovery_a: Permission denied
+
+/dev/block/by-name/recovery_b -> /dev/block/sda8
+brw------- 1 root root u:object_r:recovery_block_device:s0  8,   8 1970-01-01 08:59 /dev/block/by-name/recovery_b
+dd: /dev/block/by-name/recovery_b: Permission denied
+
+/dev/block/by-name/vbmeta_a -> /dev/block/sde16
+brw------- 1 root root u:object_r:vendor_custom_ab_block_device:s0  259,   0 1970-01-01 08:59 /dev/block/by-name/vbmeta_a
+dd: /dev/block/by-name/vbmeta_a: Permission denied
+
+/dev/block/by-name/vbmeta_b -> /dev/block/sde36
+brw------- 1 root root u:object_r:vendor_custom_ab_block_device:s0  259,  20 1970-01-01 08:59 /dev/block/by-name/vbmeta_b
+dd: /dev/block/by-name/vbmeta_b: Permission denied
+
+/dev/block/by-name/vbmeta_system_a -> /dev/block/sda9
+brw------- 1 root root u:object_r:vendor_custom_ab_block_device:s0  8,   9 1970-01-01 08:59 /dev/block/by-name/vbmeta_system_a
+dd: /dev/block/by-name/vbmeta_system_a: Permission denied
+
+/dev/block/by-name/vbmeta_system_b -> /dev/block/sda10
+brw------- 1 root root u:object_r:vendor_custom_ab_block_device:s0  8,  10 1970-01-01 08:59 /dev/block/by-name/vbmeta_system_b
+dd: /dev/block/by-name/vbmeta_system_b: Permission denied
+
+/dev/block/by-name/super -> /dev/block/sda6
+brw------- 1 root root u:object_r:super_block_device:s0  8,   6 1970-01-01 08:59 /dev/block/by-name/super
+dd: /dev/block/by-name/super: Permission denied

@@ -1,0 +1,66 @@
+getvar product
+product: atoll
+Finished. Total time: 0.001s
+
+getvar is-userspace
+is-userspace: no
+Finished. Total time: 0.001s
+
+getvar current-slot
+current-slot: a
+Finished. Total time: 0.001s
+
+getvar unlocked
+unlocked: yes
+Finished. Total time: 0.000s
+
+getvar max-fetch-size
+getvar:max-fetch-size                              FAILED (remote: 'GetVar Variable Not found')
+Finished. Total time: 0.001s
+
+getvar partition-size:boot_a
+partition-size:boot_a:  0x4000000
+Finished. Total time: 0.001s
+
+getvar partition-size:boot_b
+partition-size:boot_b:  0x4000000
+Finished. Total time: 0.001s
+
+getvar partition-size:dtbo_a
+partition-size:dtbo_a:  0x1800000
+Finished. Total time: 0.001s
+
+getvar partition-size:dtbo_b
+partition-size:dtbo_b:  0x1800000
+Finished. Total time: 0.001s
+
+getvar partition-size:recovery_a
+partition-size:recovery_a:  0x6000000
+Finished. Total time: 0.002s
+
+getvar partition-size:recovery_b
+partition-size:recovery_b:  0x6000000
+Finished. Total time: 0.002s
+
+getvar partition-size:vbmeta_a
+partition-size:vbmeta_a:  0x10000
+Finished. Total time: 0.001s
+
+getvar partition-size:vbmeta_b
+partition-size:vbmeta_b:  0x10000
+Finished. Total time: 0.001s
+
+getvar partition-size:vbmeta_system_a
+partition-size:vbmeta_system_a:  0x10000
+Finished. Total time: 0.002s
+
+getvar partition-size:vbmeta_system_b
+partition-size:vbmeta_system_b:  0x10000
+Finished. Total time: 0.002s
+
+getvar partition-size:super
+partition-size:super:  0x180000000
+Finished. Total time: 0.001s
+
+fetch vbmeta_a C:\Users\tk\AppData\Local\Temp\zelda-fetch-probe-uu6pw_s8\vbmeta_a.img 0 4096
+fastboot: error: Unable to get max-fetch-size. Device does not support fetch command.

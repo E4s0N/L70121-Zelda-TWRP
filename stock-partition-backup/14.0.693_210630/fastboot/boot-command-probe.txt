@@ -1,0 +1,20 @@
+Date: 2026-12-29
+Serial: 8S007203H004ZN6011C008L
+Image: D:\Code\Android\L70121-Zelda\zelda-twrp\output\twrp-Zelda-ROW615-experimental-NOT-BOOT-TESTED.img
+
+bootloader mode:
+  getvar is-userspace -> is-userspace: no
+  getvar current-slot  -> current-slot: a
+
+fastboot boot <image>:
+  Sending 'boot.img' (98304 KB)  OKAY [  0.252s]
+  Booting                        FAILED (remote: 'unknown command')
+  fastboot: error: Command failed
+
+fastboot oem help:
+  FAILED (remote: 'unknown command')
+fastboot oem list:
+  FAILED (remote: 'unknown command')
+
+fastbootd mode (is-userspace: yes) also rejected boot with 'unknown command'.
+The image was only downloaded to RAM and was not flashed.
